@@ -4,8 +4,8 @@
   "sadece_dogrulananlar": false,
   "tekrar_bildirim_saat": 24.0,
   "bildirim": {
-    "telegram": true,
-    "eposta": false
+    "telegram": false,
+    "eposta": true
   },
   "rotalar": [
     {
