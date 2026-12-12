@@ -17,7 +17,7 @@
           "donus": "2027-01-07",
           "havayolu": "XQ",
           "aktarma": 0,
-          "kaynak": "Aviasales (ru)",
+          "kaynak": "Aviasales (us)",
           "link": "https://www.aviasales.com/search/ADB0301SSH07011?t=XQ17989671001798972200000145ADBSSH17993211001799333400000145SSHADB_e212f36bee00ecd4ee823f4e2040d372_12261&search_date=12122026&expected_price_uuid=01a26c2e-f7d8-8031-254a-50b34d69a214&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=81U0f1ouxlQnTt4wMYVY4A&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=7559",
           "kampanya": null
         }
@@ -205,7 +205,7 @@
           "donus": "2027-01-05",
           "havayolu": "J2",
           "aktarma": 0,
-          "kaynak": "Aviasales (us)",
+          "kaynak": "Aviasales (az)",
           "link": "https://www.aviasales.com/search/ADB0301BAK05011?t=J217989803001798994700000180ADBGYD17991411001799149500000200GYDADB_911fd03ea5fe3425ae2a7bcb16ecc7c7_29171&search_date=11122026&expected_price_uuid=01a264c8-517c-8031-6782-d941d275db47&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=10toh70KWRkw7CAW4aUpsA&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=18051",
           "kampanya": null
         }
@@ -216,7 +216,7 @@
   "surum": 4,
   "radar": [],
   "kampanya": [],
-  "guncelleme": "2026-12-12T22:54:59.587122+00:00",
+  "guncelleme": "2026-12-12T23:53:09.966694+00:00",
   "ozet": {
     "02e55d60": {
       "sorgu": 192,
@@ -232,7 +232,7 @@
     },
     "fdee3fa4": {
       "sorgu": 32,
-      "incelenen": 10992
+      "incelenen": 11008
     }
   }
 }
