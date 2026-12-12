@@ -27,7 +27,9 @@
       "max_ucus_saat": 0,
       "sadece_pasaport": false,
       "max_secenek": 10,
-      "eposta_alicilari": []
+      "eposta_alicilari": [],
+      "yolculuk": "gidis_donus",
+      "havayollari": []
     },
     {
       "id": "02e55d60",
@@ -50,7 +52,9 @@
       "max_secenek": 10,
       "eposta_alicilari": [
         "Ben"
-      ]
+      ],
+      "yolculuk": "gidis_donus",
+      "havayollari": []
     }
   ],
   "pasaport_ulkeler": [
@@ -153,5 +157,36 @@
     "ZA",
     "ZM",
     "ZW"
-  ]
+  ],
+  "pazarlar": [
+    "tr",
+    "ru",
+    "us",
+    "de",
+    "gb",
+    "kz",
+    "uz",
+    "az"
+  ],
+  "google_tarama": true,
+  "google_aralik_dk": 30,
+  "google_tur_sorgu": 15,
+  "radar_aktif": true,
+  "radar_havayollari": [
+    "TK",
+    "PC",
+    "VF",
+    "XQ"
+  ],
+  "radar_aralik_dk": 30,
+  "radar_esik_tl": 0,
+  "radar_esik_doviz": 0,
+  "radar_yurtici": true,
+  "radar_yurtdisi": true,
+  "radar_fiyatsiz": false,
+  "radar_eposta_alicilari": [],
+  "kampanya_modu": true,
+  "kampanya_sure_saat": 48,
+  "kampanya_google_aralik_dk": 10,
+  "kampanya_google_sorgu": 30
 }
