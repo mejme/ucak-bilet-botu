@@ -38,21 +38,15 @@
       "varis": "SSH, HRG",
       "gidis_ilk": "2027-01-11",
       "gidis_son": "2027-03-12",
-      "tarih_modu": "gun",
-      "kalis_min": 3,
-      "kalis_max": 7,
-      "gidis_gunleri": [
-        0,
-        1
-      ],
-      "donus_gunleri": [
-        5,
-        6
-      ],
+      "tarih_modu": "kalis",
+      "kalis_min": 2,
+      "kalis_max": 8,
+      "gidis_gunleri": [],
+      "donus_gunleri": [],
       "max_aktarma": 1,
       "max_ucus_saat": 0,
       "sadece_pasaport": false,
-      "esik": 30000,
+      "esik": 40000,
       "max_secenek": 10,
       "eposta_alicilari": [
         "Ben"
