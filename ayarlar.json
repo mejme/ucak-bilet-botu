@@ -83,7 +83,7 @@
     },
     {
       "id": "58b8057f",
-      "ad": "karım deneme",
+      "ad": "karım istanbul",
       "aktif": true,
       "kalkis": "ADB",
       "varis_modu": "belirli",
@@ -104,7 +104,32 @@
       "max_aktarma": 0,
       "max_ucus_saat": 0,
       "sadece_pasaport": false,
-      "esik": 2000,
+      "esik": 2300,
+      "max_secenek": 10,
+      "eposta_alicilari": [
+        "Ben"
+      ]
+    },
+    {
+      "id": "fdee3fa4",
+      "ad": "yılbaşı",
+      "aktif": true,
+      "kalkis": "ADB",
+      "varis_modu": "dunya",
+      "varis": "",
+      "gidis_ilk": "2026-12-31",
+      "gidis_son": "2027-01-03",
+      "tarih_modu": "kalis",
+      "kalis_min": 2,
+      "kalis_max": 3,
+      "gidis_gunleri": [],
+      "donus_gunleri": [],
+      "yolculuk": "gidis_donus",
+      "havayollari": [],
+      "max_aktarma": 1,
+      "max_ucus_saat": 7,
+      "sadece_pasaport": true,
+      "esik": 6000,
       "max_secenek": 10,
       "eposta_alicilari": [
         "Ben"
@@ -161,7 +186,6 @@
     "LK",
     "MA",
     "MD",
-    "ME",
     "MG",
     "MH",
     "MK",
