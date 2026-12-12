@@ -1,21 +1,14 @@
 {
   "rotalar": [
     {
-      "id": "38aa7b0a",
-      "ad": "izmir-ist",
-      "bulundu": true,
-      "fiyat": 3344,
-      "esik": 50000.0,
-      "esik_altinda": true,
-      "kalkis": "ADB",
-      "varis": "SAW",
-      "gidis": "2027-01-01",
-      "donus": "2027-01-03",
-      "havayolu": "PC",
-      "aktarma": 0,
-      "link": "https://www.aviasales.com/search/ADB0101SAW03011?t=PC17988429001798847100000070ADBSAW17989560001798959900000065SAWADB_49827a331d6cbe7ff07b787fa4d34a8a_5422&search_date=08122026&expected_price_uuid=01a2577d-e45f-8031-6301-b1bebb7af264&static_fare_key=TY%7CP0%7CH1%7CL1_1_15%7CCH1%7CR0%7CTBC1&itinerary_key=nPQfMHq691MSSO286IVakw&origin_airports=0,1&destination_airports=0,1&expected_price_source=share&expected_price_currency=try&expected_price=3344"
+      "id": "c47c2f59",
+      "ad": "ADB ⇄ SSH/HRG",
+      "bulundu": false,
+      "esik": 30000.0,
+      "secenekler": []
     }
   ],
   "hatalar": [],
-  "guncelleme": "2026-12-12T14:37:45.441587+00:00"
+  "surum": 2,
+  "guncelleme": "2026-12-12T15:21:20.724678+00:00"
 }
