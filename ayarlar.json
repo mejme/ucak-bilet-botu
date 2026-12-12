@@ -22,6 +22,25 @@
       "donus_gunleri": [],
       "max_aktarma": 1,
       "esik": 5000
+    },
+    {
+      "id": "38aa7b0a",
+      "ad": "izmir-ist",
+      "aktif": true,
+      "kalkis": "ADB",
+      "varis": "SAW",
+      "gidis_ilk": "2027-01-01",
+      "gidis_son": "2027-03-12",
+      "kalis_min": 3,
+      "kalis_max": 7,
+      "gidis_gunleri": [
+        4
+      ],
+      "donus_gunleri": [
+        6
+      ],
+      "max_aktarma": 0,
+      "esik": 5000.0
     }
   ]
 }
