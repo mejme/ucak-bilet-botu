@@ -40,7 +40,7 @@
           "donus": "2027-01-14",
           "havayolu": "PC",
           "aktarma": 0,
-          "kaynak": "Aviasales (az)",
+          "kaynak": "Aviasales (gb)",
           "link": "https://www.aviasales.com/search/ADB1001SKP14011?t=PC17995989001799596200000075ADBSKP17999538001799965500000075SKPADB_232da42998d0e4e87313693073f57ddd_9040&search_date=06122026&expected_price_uuid=01a24c5d-3a07-8030-eed8-a7867da3ffb7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=kVvMK36I5K4mr22__7B4JA&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=5555",
           "kampanya": null
         },
@@ -55,7 +55,7 @@
           "donus": "2027-01-24",
           "havayolu": "XQ",
           "aktarma": 0,
-          "kaynak": "Aviasales (az)",
+          "kaynak": "Aviasales (gb)",
           "link": "https://www.aviasales.com/search/ADB2101SJJ24011?t=XQ18005514001800551100000115ADBSJJ18008133001800827100000110SJJADB_6a57fc44cdaf9e45b4cc1de8db9a21ca_10964&search_date=08122026&expected_price_uuid=01a2560e-1860-8030-6c10-0963f9363b31&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8dGFh_nHtPiawdiG7bURvg&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=6716",
           "kampanya": null
         },
@@ -70,7 +70,7 @@
           "donus": "2027-01-21",
           "havayolu": "PC",
           "aktarma": 0,
-          "kaynak": "Aviasales (az)",
+          "kaynak": "Aviasales (gb)",
           "link": "https://www.aviasales.com/search/ADB1601SSH21011?t=XQ18000888001800093000000130ADBSSH18005307001800543000000145SSHADB_6314252666fe75efeae45e599a7d3d58_13248&search_date=12122026&expected_price_uuid=01a26bac-50a9-8030-2173-89381ecf4a0b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=l35ssVtuxPgYoRzLIJAzOQ&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=8167",
           "kampanya": null
         },
@@ -85,7 +85,7 @@
           "donus": "2027-02-01",
           "havayolu": "PC",
           "aktarma": 1,
-          "kaynak": "Aviasales (az)",
+          "kaynak": "Aviasales (gb)",
           "link": "https://www.aviasales.com/search/ADB2501PRN01021?t=PC18008724001800915900000845ADBSAWPRN18014487001801470900000250PRNSAWADB_5713390ef1bb158b904c15ae201272ea_13334&search_date=11122026&expected_price_uuid=01a266bf-b12c-8030-a3a2-fb1de8969c9c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=tEDNttfTTCf1LUW6vdOuHw&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=8249",
           "kampanya": null
         },
@@ -100,7 +100,7 @@
           "donus": "2027-03-05",
           "havayolu": "PC",
           "aktarma": 0,
-          "kaynak": "Aviasales (kz)",
+          "kaynak": "Aviasales (gb)",
           "link": "https://www.aviasales.com/search/ADB0203TGD05031?t=PC18039753001803974100000100ADBTGD18042462001804284000000510TGDESBADB_9d4c7e27f34b043d19b7b186548fd64c_14830&search_date=10122026&expected_price_uuid=01a25ff4-b5f5-8030-a178-5832a738d58a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DsziRkj1zyyVfucYWmlFeQ&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=9199",
           "kampanya": null
         },
@@ -115,7 +115,7 @@
           "donus": "2027-02-11",
           "havayolu": "VF",
           "aktarma": 0,
-          "kaynak": "Aviasales (us)",
+          "kaynak": "Aviasales (az)",
           "link": "https://www.aviasales.com/search/ADB0702BEG11021?t=VF18020118001802011500000115ADBBEG18023607001802374500000110BEGADB_c8310f3330b0c914827b7a0df6501f4f_17233&search_date=07122026&expected_price_uuid=01a252ad-6b7b-8030-6a19-c26ff6cf28be&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bD1-zBi8rCgWoP6ZVPmn8g&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=10558",
           "kampanya": null
         },
@@ -130,7 +130,7 @@
           "donus": "2027-01-28",
           "havayolu": "TK",
           "aktarma": 1,
-          "kaynak": "Aviasales (az)",
+          "kaynak": "Aviasales (gb)",
           "link": "https://www.aviasales.com/search/ADB2401TBS28011?t=VF18008229001800846000000325ADBESBTBS18011133001801150500000680TBSESBADB_64bbb97b86b0cb48eb23d15ee9f89264_17267&search_date=09122026&expected_price_uuid=01a25cb7-e660-8030-67cc-c9f454202250&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=sJFb5Hdn2mlBDatkp7mEww&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=10739",
           "kampanya": null
         },
@@ -145,7 +145,7 @@
           "donus": "2027-02-11",
           "havayolu": "PC",
           "aktarma": 0,
-          "kaynak": "Aviasales (us)",
+          "kaynak": "Aviasales (az)",
           "link": "https://www.aviasales.com/search/ADB0602CAI11021?t=VF18018753001801878600000115ADBSPX18023565001802422500001040CAIESBADB_e0bcb9d89c11f0c2cbf889f46e92b0d4_18235&search_date=11122026&expected_price_uuid=01a2669f-4779-8031-2592-c92976453394&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nHnxK6v6PCIhOXcFtfzwrQ&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=11280",
           "kampanya": null
         },
@@ -160,7 +160,7 @@
           "donus": "2027-01-15",
           "havayolu": "PC",
           "aktarma": 1,
-          "kaynak": "Aviasales (az)",
+          "kaynak": "Aviasales (gb)",
           "link": "https://www.aviasales.com/search/ADB1001BUS15011?t=PC17995626001799596200000500ADBSAWBUS18000282001800044700000335BUSSAWADB_5f26302bf8e785f81256ad3e796c9ea1_18913&search_date=08122026&expected_price_uuid=01a25761-c88b-8030-620b-5fbc65f49668&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=y74Ubgp6PGyfrycA9w1Vrg&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=11665",
           "kampanya": null
         },
@@ -175,18 +175,25 @@
           "donus": "2027-01-21",
           "havayolu": "TK",
           "aktarma": 1,
-          "kaynak": "Aviasales (az)",
+          "kaynak": "Aviasales (gb)",
           "link": "https://www.aviasales.com/search/ADB1401BAK21011?t=VF17999676001800012900000695ADBSAWGYD18005493001800564900000320GYDESBADB_67fa98ab68e6e224440fca717a5f2b99_19644&search_date=06122026&expected_price_uuid=01a24bc6-9fbc-8030-ef81-d36a38a24403&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=RhBoUB-LReEH6p8EVXRDEw&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=12070",
           "kampanya": null
         }
       ]
+    },
+    {
+      "id": "58b8057f",
+      "ad": "karım deneme",
+      "bulundu": false,
+      "esik": 2000.0,
+      "secenekler": []
     }
   ],
   "hatalar": [],
   "surum": 4,
   "radar": [],
   "kampanya": [],
-  "guncelleme": "2026-12-12T19:55:43.574521+00:00",
+  "guncelleme": "2026-12-12T20:08:07.713131+00:00",
   "ozet": {
     "02e55d60": {
       "sorgu": 192,
@@ -195,6 +202,10 @@
     "b1948b1e": {
       "sorgu": 48,
       "incelenen": 9811
+    },
+    "58b8057f": {
+      "sorgu": 96,
+      "incelenen": 688
     }
   }
 }
