@@ -1,4 +1,4 @@
-# GitHub Actions zamanlayıcısı
+# GitHub Actions zamanlayıcısı (v2)
 # Bu dosya ayar paneli tarafından depoda ".github/workflows/kontrol.yml" yoluna yüklenir.
 # Bilgisayarın kapalı olsa bile GitHub'ın sunucularında çalışır.
 name: Bilet Kontrol
@@ -48,6 +48,7 @@ jobs:
           MAIL_ADRES: ${{ secrets.MAIL_ADRES }}
           MAIL_SIFRE: ${{ secrets.MAIL_SIFRE }}
           MAIL_ALICI: ${{ secrets.MAIL_ALICI }}
+          MAIL_ALICILAR: ${{ secrets.MAIL_ALICILAR }}
           TEST_BILDIRIM: ${{ github.event.inputs.test }}
 
       # 5) Durum dosyaları değiştiyse depoya kaydet (değişmediyse hiçbir şey yapmaz)
