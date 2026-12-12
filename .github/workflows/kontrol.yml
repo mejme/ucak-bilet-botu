@@ -1,4 +1,4 @@
-# GitHub Actions zamanlayıcısı (v2)
+# GitHub Actions zamanlayıcısı (v4)
 # Bu dosya ayar paneli tarafından depoda ".github/workflows/kontrol.yml" yoluna yüklenir.
 # Bilgisayarın kapalı olsa bile GitHub'ın sunucularında çalışır.
 name: Bilet Kontrol
@@ -23,7 +23,7 @@ concurrency:
 jobs:
   kontrol:
     runs-on: ubuntu-latest
-    timeout-minutes: 8            # Takılırsa 8 dakikada kendini kapatsın
+    timeout-minutes: 9            # Takılırsa 9 dakikada kendini kapatsın
     steps:
       # 1) Depodaki dosyaları indir
       - uses: actions/checkout@v4
