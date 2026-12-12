@@ -3,12 +3,26 @@
     {
       "id": "c47c2f59",
       "ad": "ADB ⇄ SSH/HRG",
-      "bulundu": false,
-      "esik": 30000.0,
-      "secenekler": []
+      "bulundu": true,
+      "esik": 40000.0,
+      "secenekler": [
+        {
+          "fiyat": 8734,
+          "esik_altinda": true,
+          "kalkis": "ADB",
+          "varis": "SSH",
+          "sehir": "Şarm El-Şeyh",
+          "ulke": "Mısır",
+          "gidis": "2027-01-16",
+          "donus": "2027-01-21",
+          "havayolu": "PC",
+          "aktarma": 0,
+          "link": "https://www.aviasales.com/search/ADB1601SSH21011?t=XQ18000888001800093000000130ADBSSH18005307001800543000000145SSHADB_6314252666fe75efeae45e599a7d3d58_14238&search_date=08122026&expected_price_uuid=01a252fc-b624-8030-2828-e415d2b083c3&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=l35ssVtuxPgYoRzLIJAzOQ&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=8734"
+        }
+      ]
     }
   ],
   "hatalar": [],
   "surum": 2,
-  "guncelleme": "2026-12-12T15:21:20.724678+00:00"
+  "guncelleme": "2026-12-12T15:23:06.235762+00:00"
 }
