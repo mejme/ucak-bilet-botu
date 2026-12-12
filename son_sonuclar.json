@@ -1,28 +1,28 @@
 {
   "rotalar": [
     {
-      "id": "c47c2f59",
-      "ad": "ADB ⇄ SSH/HRG",
+      "id": "02e55d60",
+      "ad": "deneme1",
       "bulundu": true,
-      "esik": 40000.0,
+      "esik": 20000.0,
       "secenekler": [
         {
-          "fiyat": 8167,
+          "fiyat": 7625,
           "esik_altinda": true,
           "kalkis": "ADB",
           "varis": "SSH",
           "sehir": "Şarm El-Şeyh",
           "ulke": "Mısır",
-          "gidis": "2027-01-16",
-          "donus": "2027-01-21",
-          "havayolu": "PC",
+          "gidis": "2027-01-03",
+          "donus": "2027-01-09",
+          "havayolu": "XQ",
           "aktarma": 0,
-          "link": "https://www.aviasales.com/search/ADB1601SSH21011?t=XQ18000888001800093000000130ADBSSH18005307001800543000000145SSHADB_6314252666fe75efeae45e599a7d3d58_13248&search_date=12122026&expected_price_uuid=01a26adb-3875-8030-2658-3a14c912dc76&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=l35ssVtuxPgYoRzLIJAzOQ&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=8167"
+          "link": "https://www.aviasales.com/search/ADB0301SSH09011?t=XQ17989671001798972200000145ADBSSH17994909001799502900000140SSHADB_0fc5805eecee489b8bd86c456e1e297d_12284&search_date=10122026&expected_price_uuid=01a260d8-dc09-8030-6375-3ed523235f98&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=c4YUzsxQJBfnajsNitdkUQ&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=7625"
         }
       ]
     }
   ],
   "hatalar": [],
   "surum": 2,
-  "guncelleme": "2026-12-12T15:37:02.535593+00:00"
+  "guncelleme": "2026-12-12T15:46:50.896384+00:00"
 }
