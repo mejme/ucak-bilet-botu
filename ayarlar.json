@@ -30,29 +30,33 @@
       "eposta_alicilari": []
     },
     {
-      "id": "38aa7b0a",
-      "ad": "izmir-ist",
+      "id": "c47c2f59",
+      "ad": "ADB ⇄ SSH/HRG",
       "aktif": true,
       "kalkis": "ADB",
-      "varis": "SAW",
-      "gidis_ilk": "2027-01-01",
+      "varis_modu": "belirli",
+      "varis": "SSH, HRG",
+      "gidis_ilk": "2027-01-11",
       "gidis_son": "2027-03-12",
-      "kalis_min": 1,
+      "tarih_modu": "gun",
+      "kalis_min": 3,
       "kalis_max": 7,
       "gidis_gunleri": [
-        4
+        0,
+        1
       ],
       "donus_gunleri": [
+        5,
         6
       ],
-      "max_aktarma": 0,
-      "esik": 50000,
-      "varis_modu": "belirli",
-      "tarih_modu": "gun",
+      "max_aktarma": 1,
       "max_ucus_saat": 0,
       "sadece_pasaport": false,
+      "esik": 30000,
       "max_secenek": 10,
-      "eposta_alicilari": []
+      "eposta_alicilari": [
+        "Ben"
+      ]
     }
   ],
   "pasaport_ulkeler": [
