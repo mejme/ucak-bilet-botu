@@ -55,6 +55,31 @@
       ],
       "yolculuk": "gidis_donus",
       "havayollari": []
+    },
+    {
+      "id": "b1948b1e",
+      "ad": "ADB ⇄ Tüm dünya",
+      "aktif": true,
+      "kalkis": "ADB",
+      "varis_modu": "dunya",
+      "varis": "",
+      "gidis_ilk": "2027-01-04",
+      "gidis_son": "2027-03-12",
+      "tarih_modu": "kalis",
+      "kalis_min": 3,
+      "kalis_max": 7,
+      "gidis_gunleri": [],
+      "donus_gunleri": [],
+      "yolculuk": "gidis_donus",
+      "havayollari": [],
+      "max_aktarma": 1,
+      "max_ucus_saat": 8,
+      "sadece_pasaport": true,
+      "esik": 5000,
+      "max_secenek": 10,
+      "eposta_alicilari": [
+        "Ben"
+      ]
     }
   ],
   "pasaport_ulkeler": [
