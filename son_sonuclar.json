@@ -9,16 +9,16 @@
         {
           "fiyat": 7577.0,
           "esik_altinda": true,
-          "kalkis": "ADB",
+          "kalkis": "IZM",
           "varis": "SSH",
           "sehir": "Şarm El-Şeyh",
           "ulke": "Mısır",
           "gidis": "2027-01-03",
           "donus": "2027-01-09",
-          "havayolu": "XQ",
+          "havayolu": "Wingie",
           "aktarma": 0,
-          "kaynak": "Aviasales (tr)",
-          "link": "https://www.aviasales.com/search/ADB0301SSH09011?t=XQ17989671001798972200000145ADBSSH17994909001799502900000140SSHADB_0fc5805eecee489b8bd86c456e1e297d_12290&search_date=12122026&expected_price_uuid=01a26aef-b8df-8030-25c9-70604e5f5fc5&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=c4YUzsxQJBfnajsNitdkUQ&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=7577",
+          "kaynak": "Aviasales (az)",
+          "link": "https://www.aviasales.com/search/IZM0301SSH09011",
           "kampanya": null
         }
       ]
@@ -28,11 +28,11 @@
   "surum": 4,
   "radar": [],
   "kampanya": [],
-  "guncelleme": "2026-12-12T16:40:24.174231+00:00",
+  "guncelleme": "2026-12-12T18:38:37.607755+00:00",
   "ozet": {
     "02e55d60": {
       "sorgu": 192,
-      "incelenen": 128
+      "incelenen": 112
     }
   }
 }
