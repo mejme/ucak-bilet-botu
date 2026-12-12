@@ -7,7 +7,7 @@
       "esik": 20000.0,
       "secenekler": [
         {
-          "fiyat": 7625,
+          "fiyat": 7577.0,
           "esik_altinda": true,
           "kalkis": "ADB",
           "varis": "SSH",
@@ -17,12 +17,22 @@
           "donus": "2027-01-09",
           "havayolu": "XQ",
           "aktarma": 0,
-          "link": "https://www.aviasales.com/search/ADB0301SSH09011?t=XQ17989671001798972200000145ADBSSH17994909001799502900000140SSHADB_0fc5805eecee489b8bd86c456e1e297d_12284&search_date=10122026&expected_price_uuid=01a260d8-dc09-8030-6375-3ed523235f98&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=c4YUzsxQJBfnajsNitdkUQ&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=7625"
+          "kaynak": "Aviasales (tr)",
+          "link": "https://www.aviasales.com/search/ADB0301SSH09011?t=XQ17989671001798972200000145ADBSSH17994909001799502900000140SSHADB_0fc5805eecee489b8bd86c456e1e297d_12290&search_date=12122026&expected_price_uuid=01a26aef-b8df-8030-25c9-70604e5f5fc5&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=c4YUzsxQJBfnajsNitdkUQ&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=7577",
+          "kampanya": null
         }
       ]
     }
   ],
   "hatalar": [],
-  "surum": 2,
-  "guncelleme": "2026-12-12T15:46:50.896384+00:00"
+  "surum": 4,
+  "radar": [],
+  "kampanya": [],
+  "guncelleme": "2026-12-12T16:40:24.174231+00:00",
+  "ozet": {
+    "02e55d60": {
+      "sorgu": 192,
+      "incelenen": 128
+    }
+  }
 }
