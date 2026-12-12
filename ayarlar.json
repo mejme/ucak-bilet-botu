@@ -80,6 +80,35 @@
       "eposta_alicilari": [
         "Ben"
       ]
+    },
+    {
+      "id": "58b8057f",
+      "ad": "karım deneme",
+      "aktif": true,
+      "kalkis": "ADB",
+      "varis_modu": "belirli",
+      "varis": "SAW",
+      "gidis_ilk": "2027-01-04",
+      "gidis_son": "2027-03-12",
+      "tarih_modu": "gun",
+      "kalis_min": 3,
+      "kalis_max": 7,
+      "gidis_gunleri": [
+        4
+      ],
+      "donus_gunleri": [
+        6
+      ],
+      "yolculuk": "gidis_donus",
+      "havayollari": [],
+      "max_aktarma": 0,
+      "max_ucus_saat": 0,
+      "sadece_pasaport": false,
+      "esik": 2000,
+      "max_secenek": 10,
+      "eposta_alicilari": [
+        "Ben"
+      ]
     }
   ],
   "pasaport_ulkeler": [
