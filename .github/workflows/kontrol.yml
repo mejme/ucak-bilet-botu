@@ -1,0 +1,63 @@
+# GitHub Actions zamanlayıcısı
+# Bu dosya ayar paneli tarafından depoda ".github/workflows/kontrol.yml" yoluna yüklenir.
+# Bilgisayarın kapalı olsa bile GitHub'ın sunucularında çalışır.
+name: Bilet Kontrol
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"       # Her 10 dakikada bir (GitHub yoğunken birkaç dakika gecikebilir)
+  workflow_dispatch:              # Panelden "Şimdi çalıştır" / "Test" butonları için
+    inputs:
+      test:
+        description: "Sadece test bildirimi gönder"
+        required: false
+        default: "false"
+
+permissions:
+  contents: write                 # durum.json ve son_sonuclar.json dosyalarını kaydedebilmek için
+
+concurrency:
+  group: bilet-kontrol            # Aynı anda iki kontrol çalışmasın
+  cancel-in-progress: false
+
+jobs:
+  kontrol:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8            # Takılırsa 8 dakikada kendini kapatsın
+    steps:
+      # 1) Depodaki dosyaları indir
+      - uses: actions/checkout@v4
+
+      # 2) Python kur (paketler önbelleğe alınır, her seferinde baştan inmez)
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: bulut/requirements.txt
+
+      # 3) Gerekli paketleri kur
+      - run: pip install -r bulut/requirements.txt
+
+      # 4) Botu çalıştır (gizli bilgiler GitHub Secrets'tan gelir)
+      - name: Bileti kontrol et
+        run: python bulut/kontrol.py
+        env:
+          TP_TOKEN: ${{ secrets.TP_TOKEN }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          MAIL_ADRES: ${{ secrets.MAIL_ADRES }}
+          MAIL_SIFRE: ${{ secrets.MAIL_SIFRE }}
+          MAIL_ALICI: ${{ secrets.MAIL_ALICI }}
+          TEST_BILDIRIM: ${{ github.event.inputs.test }}
+
+      # 5) Durum dosyaları değiştiyse depoya kaydet (değişmediyse hiçbir şey yapmaz)
+      - name: Durumu kaydet
+        run: |
+          git config user.name "bilet-botu"
+          git config user.email "bilet-botu@users.noreply.github.com"
+          git add durum.json son_sonuclar.json 2>/dev/null || true
+          if ! git diff --staged --quiet; then
+            git commit -m "Bot: durum güncellendi"
+            git pull --rebase --autostash || true
+            git push || true
+          fi
