@@ -17,7 +17,7 @@
           "donus": "2027-01-17",
           "havayolu": "XQ",
           "aktarma": 0,
-          "kaynak": "Aviasales (kz)",
+          "kaynak": "Aviasales (ru)",
           "link": "https://www.aviasales.com/search/ADB1001SSH17011?t=XQ17995719001799577000000145ADBSSH18001851001800197400000145SSHADB_a80a819770c50a45265a9f4191920ae0_12267&search_date=14122026&expected_price_uuid=01a276e6-1fba-8030-25dd-a76e05f84c29&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OZsDkn-q1GG9g3XHBjk--g&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=7548",
           "kampanya": null
         }
@@ -40,7 +40,7 @@
           "donus": "2027-01-24",
           "havayolu": "XQ",
           "aktarma": 0,
-          "kaynak": "Aviasales (de)",
+          "kaynak": "Aviasales (us)",
           "link": "https://www.aviasales.com/search/ADB2101SJJ24011?t=XQ18005514001800551100000115ADBSJJ18008133001800827100000110SJJADB_6a57fc44cdaf9e45b4cc1de8db9a21ca_10964&search_date=08122026&expected_price_uuid=01a2560e-1860-8030-6c10-0963f9363b31&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8dGFh_nHtPiawdiG7bURvg&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=6716",
           "kampanya": null
         },
@@ -55,7 +55,7 @@
           "donus": "2027-01-31",
           "havayolu": "VF",
           "aktarma": 1,
-          "kaynak": "Aviasales (de)",
+          "kaynak": "Aviasales (us)",
           "link": "https://www.aviasales.com/search/ADB2401SKP31011?t=VF18007884001800798900000295ADBSAWSKP18013947001801407000000085SKPADB_cc5ed58993c1eadea881506a0b5c3d25_12052&search_date=08122026&expected_price_uuid=01a2571d-a11f-8031-22e2-82d10743116b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=lU3FbvpT34Qh6z0Xa_fLmw&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=7434",
           "kampanya": "AJet"
         },
@@ -70,7 +70,7 @@
           "donus": "2027-01-17",
           "havayolu": "XQ",
           "aktarma": 0,
-          "kaynak": "Aviasales (de)",
+          "kaynak": "Aviasales (us)",
           "link": "https://www.aviasales.com/search/ADB1001SSH17011?t=XQ17995719001799577000000145ADBSSH18001851001800197400000145SSHADB_a80a819770c50a45265a9f4191920ae0_12267&search_date=14122026&expected_price_uuid=01a276e6-1fba-8030-25dd-a76e05f84c29&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OZsDkn-q1GG9g3XHBjk--g&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=7548",
           "kampanya": null
         },
@@ -85,7 +85,7 @@
           "donus": "2027-02-01",
           "havayolu": "PC",
           "aktarma": 1,
-          "kaynak": "Aviasales (de)",
+          "kaynak": "Aviasales (us)",
           "link": "https://www.aviasales.com/search/ADB2501PRN01021?t=PC18008724001800915900000845ADBSAWPRN18014487001801470900000250PRNSAWADB_5713390ef1bb158b904c15ae201272ea_13334&search_date=11122026&expected_price_uuid=01a266bf-b12c-8030-a3a2-fb1de8969c9c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=tEDNttfTTCf1LUW6vdOuHw&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=8249",
           "kampanya": null
         },
@@ -100,7 +100,7 @@
           "donus": "2027-01-13",
           "havayolu": "VF",
           "aktarma": 1,
-          "kaynak": "Aviasales (de)",
+          "kaynak": "Aviasales (us)",
           "link": "https://www.aviasales.com/search/ADB0901CAI13011?t=VF17995305001799588100001020ADBESBCAI17998509001799873700000320CAIESBADB_c6dce4f62f1996627bad12233c25cca4_17163&search_date=13122026&expected_price_uuid=01a26f24-8e0b-8030-eef4-f08463207440&static_fare_key=TY%7CP1%7CH0%7CL1_1_30%7CCH0%7CR0%7CTBC1&itinerary_key=hJP5O7SOQ7eLuNUePm7bWQ&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=10575",
           "kampanya": "AJet"
         },
@@ -115,7 +115,7 @@
           "donus": "2027-01-28",
           "havayolu": "VF",
           "aktarma": 1,
-          "kaynak": "Aviasales (de)",
+          "kaynak": "Aviasales (us)",
           "link": "https://www.aviasales.com/search/ADB2401TBS28011?t=VF18008091001800846000000555ADBESBTBS18011133001801126500000280TBSESBADB_685b797864d1d0182b6dd23da9bdf4af_17297&search_date=14122026&expected_price_uuid=01a276f7-031e-8040-6c68-3193e50e6a87&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OmX4CYFUhqWBp91Mj4ozBA&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=10643",
           "kampanya": "AJet"
         },
@@ -130,7 +130,7 @@
           "donus": "2027-02-11",
           "havayolu": "VF",
           "aktarma": 0,
-          "kaynak": "Aviasales (uz)",
+          "kaynak": "Aviasales (us)",
           "link": "https://www.aviasales.com/search/ADB0702BEG11021?t=VF18020118001802011500000115ADBBEG18023607001802374500000110BEGADB_c8310f3330b0c914827b7a0df6501f4f_17439&search_date=13122026&expected_price_uuid=01a27148-56d4-8030-e209-41f7f3fa445b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bD1-zBi8rCgWoP6ZVPmn8g&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=10742",
           "kampanya": "AJet"
         },
@@ -141,12 +141,12 @@
           "varis": "GYD",
           "sehir": "Bakü",
           "ulke": "Azerbaycan",
-          "gidis": "2027-01-30",
-          "donus": "2027-02-03",
+          "gidis": "2027-01-31",
+          "donus": "2027-02-04",
           "havayolu": "VF",
           "aktarma": 1,
-          "kaynak": "Aviasales (de)",
-          "link": "https://www.aviasales.com/search/ADB3001BAK03021?t=VF18013017001801323300000300ADBESBGYD18016578001801736100001365GYDSAWADB_f29df522382e5bbe0a678293b7744a07_18856&search_date=15122026&expected_price_uuid=01a278b7-b9cf-8030-ee21-c51db165337f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KYVBRJrjthfu2AitWX8yLA&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=11616",
+          "kaynak": "Aviasales (us)",
+          "link": "https://www.aviasales.com/search/ADB3101BAK04021?t=VF18013881001801409700000300ADBESBGYD18017442001801810500001165GYDSAWADB_d7e38a07af13807c2c657751d7c51666_18864&search_date=15122026&expected_price_uuid=01a278f0-7b71-8031-2a92-3a79954aea5c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EXuIGe3O5fqLpXH24G1JiQ&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=11616",
           "kampanya": "AJet"
         },
         {
@@ -160,7 +160,7 @@
           "donus": "2027-01-15",
           "havayolu": "PC",
           "aktarma": 1,
-          "kaynak": "Aviasales (de)",
+          "kaynak": "Aviasales (us)",
           "link": "https://www.aviasales.com/search/ADB1001BUS15011?t=PC17995626001799596200000500ADBSAWBUS18000282001800044700000335BUSSAWADB_5f26302bf8e785f81256ad3e796c9ea1_18913&search_date=08122026&expected_price_uuid=01a25761-c88b-8030-620b-5fbc65f49668&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=y74Ubgp6PGyfrycA9w1Vrg&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=11665",
           "kampanya": null
         },
@@ -175,7 +175,7 @@
           "donus": "2027-02-08",
           "havayolu": "XQ",
           "aktarma": 0,
-          "kaynak": "Aviasales (uz)",
+          "kaynak": "Aviasales (us)",
           "link": "https://www.aviasales.com/search/ADB0202ALA08021?t=VF18016014001801628700000335ADBALA18020637001802156100001660ALASAWADB_ad41a3809ac4c904de20973af10dda34_20724&search_date=10122026&expected_price_uuid=01a25f80-dc0a-8030-efaf-edd0491949c1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=iHJNNHUEXvo_53IuLimnHA&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=12832",
           "kampanya": null
         }
@@ -205,7 +205,7 @@
           "donus": "2027-01-05",
           "havayolu": "J2",
           "aktarma": 0,
-          "kaynak": "Aviasales (uz)",
+          "kaynak": "Aviasales (kz)",
           "link": "https://www.aviasales.com/search/ADB0301BAK05011?t=J217989803001798994700000180ADBGYD17991411001799149500000200GYDADB_911fd03ea5fe3425ae2a7bcb16ecc7c7_29171&search_date=11122026&expected_price_uuid=01a264c8-517c-8031-6782-d941d275db47&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=10toh70KWRkw7CAW4aUpsA&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=18051",
           "kampanya": null
         }
@@ -215,6 +215,45 @@
   "hatalar": [],
   "surum": 4,
   "radar": [
+    {
+      "kod": "VF",
+      "havayolu": "AJet",
+      "baslik": "AJet’ten yılın son fırsatı! 29 dolara uçuş imkanı",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQclFTLTE3WTVVQVNYNUJqRzNDS1ZWNzUxN0tnLWlyZXFmX25iU2NmRWpGNDVBY1hpc2pZbUx3T2tORjF3Y205Nm9YbFRkNXE0MFREYlV6ZXVMTmNPTlpLSlNXWmJNS0c0enBpSFlta3EtcGk0SFg4ZU1Od1ZEaGh6NTRSeUFpYkd2MWlnWkRIVFJ3dWtMU0E?oc=5",
+      "kaynak": "Pusula Haber",
+      "kapsam": "",
+      "tarih": "2026-12-15T10:06:02+00:00",
+      "fiyat_tl": null,
+      "fiyat_doviz": [
+        29.0,
+        "USD"
+      ]
+    },
+    {
+      "kod": "VF",
+      "havayolu": "AJet",
+      "baslik": "AJet uçak bileti kampanyası 2026: Yurt dışı biletleri 495 TL'den satışta | AJet yurt dışı kampanyası ne zaman bitiyor?",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeDdheC1uTjhTUkk0Y3dLMWF3ZVdBOEo1ZXhBUGVpQlNsOS11OHhXUU50aUFhZW9NUmc0QU9kMmJ5Qkg2R3NRLU9jejZXVWZtTXh3U2hVNFdRd0R1RlhSX0R4dkxoUklaYUVWckU0TUpkenNMeVRNRWRIZERORkJFUThXa0lmbHIwRVhTaTZvMS12dG9mRDgyZXh1UTUwbmNOQjBpT0E2ZXB5ZUZqek5DT1IxMTlUeFpzdGN2S0dIOVRleC1wdVVGdUlqWHFOdXZESkRROTV0cHlKMzZkaFNYRWpfZ28?oc=5",
+      "kaynak": "GZT",
+      "kapsam": "yurt dışı",
+      "tarih": "2026-12-15T09:12:53+00:00",
+      "fiyat_tl": 495,
+      "fiyat_doviz": null
+    },
+    {
+      "kod": "VF",
+      "havayolu": "AJet",
+      "baslik": "AJet yurt dışı uçak bileti kampanyası başlattı: Fiyatlar 9 eurodan başlıyor",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeHFSbkcwamk0VmhBbHpLLUFFMjliQ3BHYlNMRFRUUnNvcnpMNG1MVVEzSXN2YkkwaEpkcjJ3dTR1ZWhqNGNHV2VTOFUyYk1HZU5zcFF0U3Q4RFc1N29RRFJEVzNOMXlKdmxXZndNT2RwTTAyVGlaNm9rNlRabVdRbkJ4Z2hvTzV2M2k1b1A5VDgtSExsQlU2cDIxcHJiM285eE5ZWUxPLWJCSHFmUXZfdGh4bw?oc=5",
+      "kaynak": "Halk TV",
+      "kapsam": "yurt dışı",
+      "tarih": "2026-12-15T08:52:52+00:00",
+      "fiyat_tl": null,
+      "fiyat_doviz": [
+        9.0,
+        "EUR"
+      ]
+    },
     {
       "kod": "VF",
       "havayolu": "AJet",
@@ -244,7 +283,7 @@
   "kampanya": [
     "VF"
   ],
-  "guncelleme": "2026-12-15T08:37:23.176473+00:00",
+  "guncelleme": "2026-12-15T10:22:56.441048+00:00",
   "ozet": {
     "02e55d60": {
       "sorgu": 192,
@@ -252,7 +291,7 @@
     },
     "b1948b1e": {
       "sorgu": 48,
-      "incelenen": 9619
+      "incelenen": 9571
     },
     "58b8057f": {
       "sorgu": 96,
@@ -260,7 +299,7 @@
     },
     "fdee3fa4": {
       "sorgu": 32,
-      "incelenen": 10544
+      "incelenen": 10528
     }
   }
 }
