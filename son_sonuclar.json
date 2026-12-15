@@ -9,16 +9,16 @@
         {
           "fiyat": 7548.0,
           "esik_altinda": true,
-          "kalkis": "IZM",
+          "kalkis": "ADB",
           "varis": "SSH",
           "sehir": "Şarm El-Şeyh",
           "ulke": "Mısır",
           "gidis": "2027-01-10",
           "donus": "2027-01-17",
-          "havayolu": "Ubfly",
+          "havayolu": "XQ",
           "aktarma": 0,
-          "kaynak": "Aviasales (gb)",
-          "link": "https://www.aviasales.com/search/IZM1001SSH17011",
+          "kaynak": "Aviasales (de)",
+          "link": "https://www.aviasales.com/search/ADB1001SSH17011?t=XQ17995719001799577000000145ADBSSH18001851001800197400000145SSHADB_a80a819770c50a45265a9f4191920ae0_12267&search_date=14122026&expected_price_uuid=01a276e6-1fba-8030-25dd-a76e05f84c29&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OZsDkn-q1GG9g3XHBjk--g&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=7548",
           "kampanya": null
         }
       ]
@@ -130,7 +130,7 @@
           "donus": "2027-02-11",
           "havayolu": "VF",
           "aktarma": 0,
-          "kaynak": "Aviasales (us)",
+          "kaynak": "Aviasales (tr)",
           "link": "https://www.aviasales.com/search/ADB0702BEG11021?t=VF18020118001802011500000115ADBBEG18023607001802374500000110BEGADB_c8310f3330b0c914827b7a0df6501f4f_17439&search_date=13122026&expected_price_uuid=01a27148-56d4-8030-e209-41f7f3fa445b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bD1-zBi8rCgWoP6ZVPmn8g&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=10742",
           "kampanya": null
         },
@@ -160,7 +160,7 @@
           "donus": "2027-02-08",
           "havayolu": "TK",
           "aktarma": 1,
-          "kaynak": "Aviasales (us)",
+          "kaynak": "Aviasales (tr)",
           "link": "https://www.aviasales.com/search/ADB0402BAK08021?t=VF18017769001801841700001020ADBESBGYD18021045001802120100000320GYDESBADB_c4d2a7713971c89dd1c00fcefb102e49_20139&search_date=14122026&expected_price_uuid=01a273b0-ebcb-8030-6522-37a9da91e090&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=HKtgvNpCyjfTDmMAnspIqA&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=12412",
           "kampanya": null
         },
@@ -175,7 +175,7 @@
           "donus": "2027-02-08",
           "havayolu": "XQ",
           "aktarma": 0,
-          "kaynak": "Aviasales (us)",
+          "kaynak": "Aviasales (tr)",
           "link": "https://www.aviasales.com/search/ADB0202ALA08021?t=VF18016014001801628700000335ADBALA18020637001802156100001660ALASAWADB_ad41a3809ac4c904de20973af10dda34_20724&search_date=10122026&expected_price_uuid=01a25f80-dc0a-8030-efaf-edd0491949c1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=iHJNNHUEXvo_53IuLimnHA&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=12832",
           "kampanya": null
         }
@@ -205,7 +205,7 @@
           "donus": "2027-01-05",
           "havayolu": "J2",
           "aktarma": 0,
-          "kaynak": "Aviasales (ru)",
+          "kaynak": "Aviasales (az)",
           "link": "https://www.aviasales.com/search/ADB0301BAK05011?t=J217989803001798994700000180ADBGYD17991411001799149500000200GYDADB_911fd03ea5fe3425ae2a7bcb16ecc7c7_29171&search_date=11122026&expected_price_uuid=01a264c8-517c-8031-6782-d941d275db47&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=10toh70KWRkw7CAW4aUpsA&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=18051",
           "kampanya": null
         }
@@ -216,7 +216,7 @@
   "surum": 4,
   "radar": [],
   "kampanya": [],
-  "guncelleme": "2026-12-15T03:11:51.357081+00:00",
+  "guncelleme": "2026-12-15T04:55:57.433750+00:00",
   "ozet": {
     "02e55d60": {
       "sorgu": 192,
@@ -224,7 +224,7 @@
     },
     "b1948b1e": {
       "sorgu": 48,
-      "incelenen": 9491
+      "incelenen": 9571
     },
     "58b8057f": {
       "sorgu": 96,
@@ -232,7 +232,7 @@
     },
     "fdee3fa4": {
       "sorgu": 32,
-      "incelenen": 10368
+      "incelenen": 10384
     }
   }
 }
