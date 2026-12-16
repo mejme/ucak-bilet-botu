@@ -134,6 +134,35 @@
       "eposta_alicilari": [
         "Ben"
       ]
+    },
+    {
+      "id": "8d43b97a",
+      "ad": "babam antep",
+      "aktif": true,
+      "kalkis": "ADB",
+      "varis_modu": "belirli",
+      "varis": "GZT",
+      "gidis_ilk": "2027-01-15",
+      "gidis_son": "2028-03-01",
+      "tarih_modu": "gun",
+      "kalis_min": 3,
+      "kalis_max": 7,
+      "gidis_gunleri": [
+        4
+      ],
+      "donus_gunleri": [
+        6
+      ],
+      "yolculuk": "gidis_donus",
+      "havayollari": [],
+      "max_aktarma": 0,
+      "max_ucus_saat": 0,
+      "sadece_pasaport": false,
+      "esik": 8000,
+      "max_secenek": 10,
+      "eposta_alicilari": [
+        "Ben"
+      ]
     }
   ],
   "pasaport_ulkeler": [
@@ -247,8 +276,8 @@
     "az"
   ],
   "google_tarama": true,
-  "google_aralik_dk": 30,
-  "google_tur_sorgu": 15,
+  "google_aralik_dk": 60,
+  "google_tur_sorgu": 10,
   "radar_aktif": true,
   "radar_havayollari": [
     "TK",
