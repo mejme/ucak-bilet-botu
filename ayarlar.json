@@ -32,31 +32,6 @@
       "havayollari": []
     },
     {
-      "id": "02e55d60",
-      "ad": "deneme1",
-      "aktif": true,
-      "kalkis": "ADB",
-      "varis_modu": "belirli",
-      "varis": "HRG, SSH",
-      "gidis_ilk": "2027-01-01",
-      "gidis_son": "2027-03-31",
-      "tarih_modu": "kalis",
-      "kalis_min": 3,
-      "kalis_max": 7,
-      "gidis_gunleri": [],
-      "donus_gunleri": [],
-      "max_aktarma": 1,
-      "max_ucus_saat": 0,
-      "sadece_pasaport": false,
-      "esik": 20000,
-      "max_secenek": 10,
-      "eposta_alicilari": [
-        "Ben"
-      ],
-      "yolculuk": "gidis_donus",
-      "havayollari": []
-    },
-    {
       "id": "b1948b1e",
       "ad": "ADB ⇄ Tüm dünya",
       "aktif": true,
