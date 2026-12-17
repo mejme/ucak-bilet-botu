@@ -338,164 +338,39 @@
     "kaynak": {}
   },
   "_google_saglik": {
-    "zaman": "2026-12-17T15:21:58.802653+00:00",
-    "sorgu": 25,
-    "basarili": 24,
+    "zaman": "2026-12-17T15:37:36.649981+00:00",
+    "sorgu": 3,
+    "basarili": 0,
     "bulunan": 0,
-    "hata": 1,
-    "son_hata": "BosSayfa: Google boş/eksik sayfa döndürdü",
+    "hata": 3,
+    "son_hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü",
     "tani": [
       {
-        "rota": "8d43b97a",
-        "tarih": "2027-12-17>2027-12-19",
-        "boyut": 1908442,
+        "rota": "58b8057f",
+        "tarih": "2027-01-08>2027-01-10",
+        "boyut": 1908546,
         "veri": true,
-        "b2": 0,
-        "b3": 0,
-        "veri_basi": "[[null,null,0,\"Q_4ja5PYN4uX-eUPxZLqiQw\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "bolum_sayisi": 2,
-        "deneme": 1,
-        "toplam_ucus": 0,
-        "uygun_ucus": 0
+        "veri_basi": "[[null,null,0,\"xgEka4aQD5a4-eUPhfHYgAs\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       },
       {
-        "rota": "8d43b97a",
-        "tarih": "2027-12-24>2027-12-26",
-        "boyut": 1897431,
-        "veri": true,
-        "b2": 0,
-        "b3": 0,
-        "veri_basi": "[[null,null,0,\"Rf4ja7nRNqHj2O8P4d7O0AE\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
-        "bolum_sayisi": 2,
-        "deneme": 1,
-        "toplam_ucus": 0,
-        "uygun_ucus": 0
-      },
-      {
-        "rota": "8d43b97a",
-        "tarih": "2027-12-31>2028-01-02",
-        "boyut": 1908721,
-        "veri": true,
-        "b2": 0,
-        "b3": 0,
-        "veri_basi": "[[null,null,0,\"Tf4ja6-_Hpa4-eUPhfHYgAs\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
-        "bolum_sayisi": 2,
-        "deneme": 2,
-        "toplam_ucus": 0,
-        "uygun_ucus": 0
-      },
-      {
-        "rota": "8d43b97a",
-        "tarih": "2028-01-07>2028-01-09",
-        "boyut": 1981158,
-        "veri": true,
-        "b2": 0,
-        "b3": 0,
-        "veri_basi": "[[null,null,0,\"UP4ja-TAKfXP2O8P3-yogQE\"],[[18,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[[[[[\"2027-02-20\",\"2027-02-27\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,\"F9\",\"Frontier\",0,290,null,null,null,null,[[\"/m/030qb3t\",4],\"Los Angeles\",[null,null,[[\"https://encrypted-tbn1.gstatic.com/images?q\\u003dtbn:ANd9GcQMhH-5QLR4jl_J2o7PabG",
-        "bolum_sayisi": 2,
-        "deneme": 1,
-        "toplam_ucus": 0,
-        "uygun_ucus": 0
-      },
-      {
-        "rota": "8d43b97a",
-        "tarih": "2028-01-14>2028-01-16",
-        "boyut": 1908523,
-        "veri": true,
-        "b2": 0,
-        "b3": 0,
-        "veri_basi": "[[null,null,0,\"Vf4ja4zPKJa4-eUPhfHYgAs\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
-        "bolum_sayisi": 2,
-        "deneme": 2,
-        "toplam_ucus": 0,
-        "uygun_ucus": 0
-      },
-      {
-        "rota": "8d43b97a",
-        "tarih": "2028-01-21>2028-01-23",
-        "boyut": 1961899,
-        "veri": true,
-        "b2": 0,
-        "b3": 0,
-        "veri_basi": "[[null,null,0,\"Wv4ja_3HFJa4-eUPhfHYgAs\"],[[18,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[[[[[\"2027-02-20\",\"2027-02-27\",null,null,null,null,null,null,null,null,null,null,null,null,null,null,\"F9\",\"Frontier\",0,290,null,null,null,null,[[\"/m/030qb3t\",4],\"Los Angeles\",[null,null,[[\"https://encrypted-tbn1.gstatic.com/images?q\\u003dtbn:ANd9GcQMhH-5QLR4jl_J2o7PabG",
-        "bolum_sayisi": 2,
-        "deneme": 2,
-        "toplam_ucus": 0,
-        "uygun_ucus": 0
-      },
-      {
-        "rota": "8d43b97a",
-        "tarih": "2028-01-28>2028-01-30",
-        "boyut": 1916774,
-        "veri": true,
-        "b2": 0,
-        "b3": 0,
-        "veri_basi": "[[null,null,0,\"YP4ja_qPC_XP2O8P3-yogQE\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
-        "bolum_sayisi": 2,
-        "deneme": 2,
-        "toplam_ucus": 0,
-        "uygun_ucus": 0
-      },
-      {
-        "rota": "8d43b97a",
-        "tarih": "2028-02-04>2028-02-06",
-        "boyut": 85633,
-        "veri": false,
-        "baslik": "Verifying...",
-        "durum_kodu": 200,
-        "hata": "BosSayfa: Google boş/eksik sayfa döndürdü"
-      },
-      {
-        "rota": "8d43b97a",
-        "tarih": "2028-02-11>2028-02-13",
-        "boyut": 1908725,
-        "veri": true,
-        "b2": 0,
-        "b3": 0,
-        "veri_basi": "[[null,null,0,\"cv4ja-6FAYuX-eUPxZLqiQw\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
-        "bolum_sayisi": 2,
-        "deneme": 1,
-        "toplam_ucus": 0,
-        "uygun_ucus": 0
-      },
-      {
-        "rota": "8d43b97a",
-        "tarih": "2028-02-18>2028-02-20",
-        "boyut": 1908652,
-        "veri": true,
-        "b2": 0,
-        "b3": 0,
-        "veri_basi": "[[null,null,0,\"eP4ja-iHGPXP2O8P3-yogQE\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
-        "bolum_sayisi": 2,
-        "deneme": 2,
-        "toplam_ucus": 0,
-        "uygun_ucus": 0
-      },
-      {
-        "rota": "8d43b97a",
-        "tarih": "2028-02-25>2028-02-27",
-        "boyut": 1908358,
-        "veri": true,
-        "b2": 0,
-        "b3": 0,
-        "veri_basi": "[[null,null,0,\"f_4ja-WEFPXP2O8P3-yogQE\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
-        "bolum_sayisi": 2,
-        "deneme": 2,
-        "toplam_ucus": 0,
-        "uygun_ucus": 0
-      },
-      {
-        "rota": "8d43b97a",
+        "rota": "58b8057f",
         "tarih": "2027-01-15>2027-01-17",
-        "boyut": 1917294,
+        "boyut": 1908363,
         "veri": true,
-        "b2": 0,
-        "b3": 0,
-        "veri_basi": "[[null,null,0,\"gf4ja-S2MfXP2O8P3-yogQE\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "bolum_sayisi": 2,
-        "deneme": 1,
-        "toplam_ucus": 0,
-        "uygun_ucus": 0
+        "veri_basi": "[[null,null,0,\"ywEka4_2CqHj2O8P4d7O0AE\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
+      },
+      {
+        "rota": "58b8057f",
+        "tarih": "2027-01-22>2027-01-24",
+        "boyut": 1908712,
+        "veri": true,
+        "bolum_sayisi": 2,
+        "veri_basi": "[[null,null,0,\"0wEka-2wEJa4-eUPhfHYgAs\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       }
     ]
   },
@@ -547,5 +422,5 @@
     "58b8057f": {},
     "8d43b97a": {}
   },
-  "_google_son": "2026-12-17T15:21:58.802653+00:00"
+  "_google_son": "2026-12-17T15:37:36.649981+00:00"
 }
