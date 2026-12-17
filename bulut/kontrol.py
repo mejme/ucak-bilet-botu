@@ -1,9 +1,19 @@
 # -*- coding: utf-8 -*-
 """
-UÇAK BİLETİ KONTROL BOTU - BULUT TARAFI (v4)
+UÇAK BİLETİ KONTROL BOTU - BULUT TARAFI (v5)
 ===========================================
 GitHub Actions üzerinde her 10 dakikada bir çalışır (PC kapalı olsa bile).
 Yapay zeka KULLANMAZ, tamamen ÜCRETSİZ kaynaklarla çalışır.
+
+v5 düzeltmeleri:
+  - Google Flights sonuçları artık TAM okunuyor: Google sayfada "En iyi uçuşlar" ve "Diğer uçuşlar"
+    diye iki bölüm gösterir; eski kütüphane sadece "Diğer"ini okuyordu. Az uçuşlu hatlarda
+    (örn. İzmir-Gaziantep direkt) tüm uçuşlar "En iyi" bölümünde olduğu için bot hiç bilet görmüyordu.
+  - Google'da bulunan fiyatlar 2 gün hatırlanır: tarihler turlar arasında sırayla tarandığı için
+    artık her turda o ana kadar bulunan EN UCUZ tarihler birlikte değerlendirilir.
+  - Her şehir için en ucuz 5 farklı tarih tutulur; mesajda "Diğer uygun tarihler" listesi gelir.
+  - Google çalışmazsa (engellenme vb.) panelde uyarı görünür (eskiden sessizce atlanıyordu).
+  - Kampanya radarında aynı/benzer haber tekrar gönderilmez (radar.py).
 
 v4 yenilikleri:
   - Kampanya radarı (radar.py): THY, Pegasus, AJet, SunExpress kampanya haberlerini bildirir
@@ -44,7 +54,7 @@ import requests
 
 import radar   # Kampanya radarı (aynı klasördeki radar.py)
 
-SURUM = 4   # Panel buna bakarak buluttaki kodun güncel olup olmadığını anlar
+SURUM = 5   # Panel buna bakarak buluttaki kodun güncel olup olmadığını anlar
 
 # ---------------------------------------------------------------------------
 # DOSYA YOLLARI
@@ -80,7 +90,10 @@ GOOGLE_DOGRULAMA_HAKKI = 5
 # Google sonuçlarında havayolu ADI gelir; filtre ve kampanya için IATA koduna çeviriyoruz
 HAVAYOLU_ADLARI = {"turkish airlines": "TK", "thy": "TK", "türk hava yolları": "TK", "pegasus": "PC",
                    "ajet": "VF", "anadolujet": "VF", "sunexpress": "XQ"}
-HAVAYOLU_GORUNEN = {"TK": "THY", "PC": "Pegasus", "VF": "AJet", "XQ": "SunExpress"}      # Aviasales'in bulduğu ucuz biletlerden kaç tanesi Google'da doğrulansın
+HAVAYOLU_GORUNEN = {"TK": "THY", "PC": "Pegasus", "VF": "AJet", "XQ": "SunExpress"}
+GOOGLE_HAFIZA_SAAT = 48         # Google'da bulunan fiyat kaç saat hatırlansın (sonra yeniden taranır)
+GOOGLE_HAFIZA_ROTA_BASI = 400   # Rota başına en fazla kaç tarih kombinasyonu hatırlansın
+SEHIR_BASI_TARIH = 5            # Her şehir için kaç farklı ucuz tarih tutulsun      # Aviasales'in bulduğu ucuz biletlerden kaç tanesi Google'da doğrulansın
 
 
 # ---------------------------------------------------------------------------
@@ -452,9 +465,55 @@ def _ortak_filtreler(bilet, rota, pasaport_ulkeleri, tek):
 # ---------------------------------------------------------------------------
 # 3) GOOGLE FLIGHTS - CANLI TARAMA VE DOĞRULAMA
 # ---------------------------------------------------------------------------
+def _saat_coz(deger):
+    """Google'ın saat biçimi: [6] -> '06:00', [None, 31] -> '00:31', [20, 35] -> '20:35'."""
+    dolgulu = [*(deger or []), None, None]
+    return f"{dolgulu[0] or 0:02d}:{dolgulu[1] or 0:02d}"
+
+
+def google_ucuslari_oku(html):
+    """
+    Google Flights sayfasındaki TÜM uçuşları okur (v5).
+    Sayfadaki veride 2. bölüm = "En iyi uçuşlar", 3. bölüm = "Diğer uçuşlar".
+    fast-flights 3.1.0 sadece 3. bölümü okuyor; az uçuşlu hatlarda tüm uçuşlar 2. bölümde olduğu için
+    hiç sonuç dönmüyordu. Burada ikisi de okunur.
+    Dönen: [{"fiyat", "havayollari", "aktarma", "sure", "kalkis_saati"}, ...]
+    """
+    from selectolax.lexbor import LexborHTMLParser
+    betik = LexborHTMLParser(html).css_first(r"script.ds\:1")
+    if betik is None:
+        raise ValueError("Google sayfası beklenen biçimde değil (engellenmiş ya da sayfa değişmiş olabilir)")
+    veri = betik.text().split("data:", 1)[1].rsplit(",", 1)[0]
+    if veri.endswith("errorHasStatus: true"):
+        return []                                          # Google: bu tarihte uçuş yok
+    yuk = json.loads(veri)
+    ucuslar = []
+    for bolum in (2, 3):                                   # 2 = En iyi uçuşlar, 3 = Diğer uçuşlar
+        try:
+            liste = yuk[bolum][0] or []
+        except (IndexError, TypeError):
+            continue
+        for kayit in liste:
+            try:
+                ucus, fiyat = kayit[0], kayit[1][0][1]
+                if not fiyat:
+                    continue
+                segmentler = ucus[2] or []
+                ucuslar.append({
+                    "fiyat": float(fiyat),
+                    "havayollari": [str(h) for h in (ucus[1] or [])],
+                    "aktarma": max(0, len(segmentler) - 1),
+                    "sure": sum(int(sg[11] or 0) for sg in segmentler) or None,
+                    "kalkis_saati": _saat_coz(segmentler[0][8]) if segmentler else None,
+                })
+            except (IndexError, TypeError, ValueError):
+                continue                                   # Tek bir bozuk kayıt tüm sayfayı bozmasın
+    return ucuslar
+
+
 def google_sorgu(kalkis, varis, gidis, donus, rota, birim):
     """Google Flights'ta gidiş-dönüş (donus=None ise tek yön) arar. Dönen: (en ucuz uçuş veya None, link)."""
-    from fast_flights import FlightQuery, Passengers, create_query, get_flights
+    from fast_flights import FlightQuery, Passengers, create_query, fetch_flights_html
     en_fazla = int(rota.get("max_aktarma", 9))
     aktarma = None if en_fazla >= 9 else en_fazla
     havayollari = list(rota.get("havayollari") or []) or None     # Havayolu filtresi Google'a da gider
@@ -465,8 +524,10 @@ def google_sorgu(kalkis, varis, gidis, donus, rota, birim):
                                     airlines=havayollari))
     sorgu = create_query(flights=bacaklar, trip="round-trip" if donus else "one-way", seat="economy",
                          passengers=Passengers(adults=1), language="tr", currency=birim)
-    sonuclar = [s for s in get_flights(sorgu) if getattr(s, "price", 0)]
-    return (min(sonuclar, key=lambda s: s.price) if sonuclar else None), sorgu.url()
+    html = fetch_flights_html(sorgu)
+    # Aktarma sınırı sorguda da var; yine de sonuçta bir kez daha kontrol et
+    ucuslar = [u for u in google_ucuslari_oku(html) if aktarma is None or u["aktarma"] <= aktarma]
+    return (min(ucuslar, key=lambda u: u["fiyat"]) if ucuslar else None), sorgu.url()
 
 
 def google_linki(kalkis, varis, gidis, donus=None):
@@ -517,64 +578,104 @@ def google_tara(rotalar, birim, durum, ayarlar, pasaport):
     """
     Belirli rotalarda Google Flights'ı canlı tarar. Her turda sınırlı sorgu yapar ve
     kaldığı yeri durum.json'a yazar; böylece tüm tarih kombinasyonları sırayla taranır.
-    Dönen: {rota id: [bilet, ...]}
+    v5: Bulunan fiyatlar durum["_google_bulunan"] içinde 2 gün hatırlanır (google_hafizasi okur),
+    turun sağlık bilgisi durum["_google_saglik"] içine yazılır.
     """
-    sonuc = {}
     if not ayarlar.get("google_tarama", True):
-        return sonuc
+        return
     aralik = float(ayarlar.get("google_aralik_dk", 30))     # (kampanya modunda main kısaltır)
     simdi = datetime.now(timezone.utc)
     son = durum.get("_google_son")
     if son and (simdi - datetime.fromisoformat(son)).total_seconds() < aralik * 60 - 60:
-        return sonuc                               # Henüz zamanı gelmedi
+        return                                     # Henüz zamanı gelmedi
     uygun = [(r, google_kombinasyonlari(r)) for r in rotalar]
     uygun = [(r, k) for r, k in uygun if k]
     if not uygun:
-        return sonuc
+        return
     try:
         import fast_flights  # noqa: F401
     except Exception:
         print("  fast-flights kurulu değil, Google taraması atlandı.", file=sys.stderr)
-        return sonuc
+        durum["_google_saglik"] = {"zaman": simdi.isoformat(), "sorgu": 0, "basarili": 0, "bulunan": 0,
+                                   "hata": 1, "son_hata": "fast-flights paketi kurulamadı"}
+        return
 
     butce = int(ayarlar.get("google_tur_sorgu", 15))
     pay = max(1, butce // len(uygun))
     isaretci = durum.setdefault("_google_isaret", {})
+    hafiza = durum.setdefault("_google_bulunan", {})
+    saglik = {"zaman": simdi.isoformat(), "sorgu": 0, "basarili": 0, "bulunan": 0, "hata": 0, "son_hata": ""}
     ust_uste_hata = 0
     for rota, kombinasyonlar in uygun:
         rid = rota.get("id") or rota.get("ad")
+        rota_hafiza = hafiza.setdefault(rid, {})
         bas = isaretci.get(rid, 0) % len(kombinasyonlar)
         secilen = [kombinasyonlar[(bas + i) % len(kombinasyonlar)] for i in range(min(pay, len(kombinasyonlar)))]
         isaretci[rid] = (bas + len(secilen)) % len(kombinasyonlar)
         for kalkis, varis, gidis, donus in secilen:
             if ust_uste_hata >= 3:                 # Muhtemelen geçici engel: bu turu bırak
                 print("  Google üst üste hata verdi, bu tur durduruldu.", file=sys.stderr)
-                durum["_google_son"] = simdi.isoformat()
-                return sonuc
+                break
+            saglik["sorgu"] += 1
+            anahtar = f"{kalkis}|{varis}|{gidis}|{donus or ''}"
             try:
                 ucus, link = google_sorgu(kalkis, varis, gidis, donus, rota, birim)
                 ust_uste_hata = 0
+                saglik["basarili"] += 1
             except Exception as hata:
                 ust_uste_hata += 1
+                saglik["hata"] += 1
+                saglik["son_hata"] = f"{type(hata).__name__}: {str(hata)[:150]}"
                 print(f"  Google {kalkis}-{varis} {gidis}: {hata}", file=sys.stderr)
                 continue
             finally:
                 time.sleep(random.uniform(1.5, 3.5))   # İnsan gibi, aralıklı sorgu
             if not ucus:
+                rota_hafiza.pop(anahtar, None)     # Bu tarihte artık uygun uçuş yok
                 continue
-            segmentler = ucus.flights or []
-            bilet = {
+            saglik["bulunan"] += 1
+            rota_hafiza[anahtar] = {
                 "origin": kalkis, "destination": varis, "origin_airport": kalkis, "destination_airport": varis,
-                "price": float(ucus.price), "airline": ", ".join(ucus.airlines[:2]) if ucus.airlines else "?",
+                "price": ucus["fiyat"], "airline": ", ".join(ucus["havayollari"][:2]) or "?",
                 "departure_at": gidis, "return_at": donus,
-                "transfers": max(0, len(segmentler) - 1),
-                "return_transfers": max(0, len(segmentler) - 1) if donus else 0,
-                "duration_to": sum(getattr(s, "duration", 0) or 0 for s in segmentler) or None,
-                "link": link, "kaynak": "Google Flights",
+                "transfers": ucus["aktarma"], "return_transfers": ucus["aktarma"] if donus else 0,
+                "duration_to": ucus["sure"], "kalkis_saati": ucus["kalkis_saati"],
+                "link": link, "kaynak": "Google Flights", "gorulme": simdi.isoformat(),
             }
-            if bilet_uygun_mu(bilet, rota, pasaport):
-                sonuc.setdefault(rid, []).append(bilet)
+        if ust_uste_hata >= 3:
+            break
+    print(f"  Google: {saglik['sorgu']} sorgu, {saglik['basarili']} yanıt, {saglik['bulunan']} fiyat bulundu"
+          + (f", {saglik['hata']} hata" if saglik["hata"] else ""))
+    durum["_google_saglik"] = saglik
     durum["_google_son"] = simdi.isoformat()
+
+
+def google_hafizasi(rotalar, durum, pasaport):
+    """
+    Google'da son 2 günde bulunan fiyatlar (rota id -> bilet listesi). Eskiyenleri, tarihi geçenleri
+    ve artık olmayan rotaları hafızadan siler; rota başına en ucuz GOOGLE_HAFIZA_ROTA_BASI kayıt kalır.
+    """
+    simdi = datetime.now(timezone.utc)
+    hafiza = durum.get("_google_bulunan", {})
+    rota_idleri = {r.get("id") or r.get("ad"): r for r in rotalar}
+    sonuc = {}
+    for rid in list(hafiza):
+        if rid not in rota_idleri:
+            hafiza.pop(rid)                        # Silinen / kapatılan rota
+            continue
+        rota = rota_idleri[rid]
+        temiz = {}
+        for anahtar, bilet in hafiza[rid].items():
+            try:
+                yas_saat = (simdi - datetime.fromisoformat(bilet["gorulme"])).total_seconds() / 3600
+            except Exception:
+                continue
+            if yas_saat > GOOGLE_HAFIZA_SAAT or not bilet_uygun_mu(bilet, rota, pasaport):
+                continue                           # Eskimiş, tarihi geçmiş ya da rota ayarı değişmiş
+            temiz[anahtar] = bilet
+        en_ucuzlar = sorted(temiz.items(), key=lambda kv: kv[1]["price"])[:GOOGLE_HAFIZA_ROTA_BASI]
+        hafiza[rid] = dict(en_ucuzlar)
+        sonuc[rid] = [dict(b) for _, b in en_ucuzlar]
     return sonuc
 
 
@@ -589,7 +690,7 @@ def google_dogrula(bilet, rota, birim, canli=True):
         return None, link
     try:
         ucus, link = google_sorgu(kalkis, varis, gidis, donus, rota, birim)
-        return (float(ucus.price) if ucus else None), link
+        return (ucus["fiyat"] if ucus else None), link
     except Exception as hata:
         print(f"  Google doğrulaması yapılamadı: {hata}", file=sys.stderr)
         return None, link
@@ -600,8 +701,8 @@ def google_dogrula(bilet, rota, birim, canli=True):
 # ---------------------------------------------------------------------------
 def rota_tara(rota, birim, pasaport, pazarlar, bitis_zamani, google_biletleri):
     """
-    Rotayı tüm kaynaklarda tarar; her varış ŞEHRİ için en ucuz uygun bileti döndürür.
-    Dönen: (şehir anahtarı -> bilet, istatistik sözlüğü)
+    Rotayı tüm kaynaklarda tarar; her varış ŞEHRİ için en ucuz SEHIR_BASI_TARIH farklı tarihi döndürür.
+    Dönen: (şehir anahtarı -> fiyata göre sıralı bilet listesi, istatistik sözlüğü)
     """
     son = tarih_coz(rota["gidis_son"])
     if son < date.today():
@@ -633,7 +734,9 @@ def rota_tara(rota, birim, pasaport, pazarlar, bitis_zamani, google_biletleri):
                 return
         if not bilet_uygun_mu(bilet, rota, pasaport):
             return
-        anahtar = VT.anahtar(bilet.get("destination"), bilet.get("destination_airport"))
+        # Aynı şehir + aynı gidiş/dönüş tarihi için sadece en ucuzu tutulur
+        anahtar = (VT.anahtar(bilet.get("destination"), bilet.get("destination_airport")),
+                   str(bilet["departure_at"])[:10], str(bilet.get("return_at") or "")[:10])
         if anahtar not in en_iyi or bilet["price"] < en_iyi[anahtar]["price"]:
             en_iyi[anahtar] = bilet
 
@@ -663,10 +766,16 @@ def rota_tara(rota, birim, pasaport, pazarlar, bitis_zamani, google_biletleri):
                 for k in kayitlar:
                     degerlendir(cevirici(k, f"Aviasales ({pazar})"))
 
-    # Google'ın canlı bulduğu biletleri de aynı havuza kat
+    # Google'ın canlı bulduğu (ve son 2 günde hatırlanan) biletleri de aynı havuza kat
     for bilet in google_biletleri:
         degerlendir(bilet)
-    return en_iyi, ist
+    # Şehir başına en ucuz birkaç farklı tarih
+    sehirler = {}
+    for (sehir, _g, _d), bilet in en_iyi.items():
+        sehirler.setdefault(sehir, []).append(bilet)
+    for sehir in sehirler:
+        sehirler[sehir] = sorted(sehirler[sehir], key=lambda b: b["price"])[:SEHIR_BASI_TARIH]
+    return sehirler, ist
 
 
 # ---------------------------------------------------------------------------
@@ -763,15 +872,22 @@ def secenek_metni(sira, bilet, birim, esik, google_fiyat, google_link, denendi=T
     satirlar += [
         f"<b>{sira}) {bilet['origin']} {ok} {sehir} ({varis_kodu}) – {VT.ulke_adi(ulke)}</b>",
         f"💰 <b>{para(bilet['price'], birim)}</b>  (eşik: {para(esik, birim)})" + ("" if donus else "  · tek yön"),
-        f"🛫 {gidis:%d.%m.%Y} {GUN_ADLARI[gidis.weekday()]} – {aktarma(bilet.get('transfers'))}"
-        + (f", ~{saat:.1f} sa" if saat else ""),
+        f"🛫 {gidis:%d.%m.%Y} {GUN_ADLARI[gidis.weekday()]}"
+        + (f" {bilet['kalkis_saati']}" if bilet.get("kalkis_saati") else "")
+        + f" – {aktarma(bilet.get('transfers'))}" + (f", ~{saat:.1f} sa" if saat else ""),
     ]
     if donus:
         satirlar += [f"🛬 {donus:%d.%m.%Y} {GUN_ADLARI[donus.weekday()]} – {aktarma(bilet.get('return_transfers'))}",
                      f"🌙 {(donus - gidis).days} gece   🏷️ {havayolu}"]
     else:
         satirlar.append(f"🏷️ {havayolu}")
-    satirlar.append(f"📡 Kaynak: {bilet.get('kaynak', 'Aviasales')}" + (" (canlı fiyat)" if google_kaynakli else ""))
+    yas = ""
+    if google_kaynakli and bilet.get("gorulme"):
+        dakika = (datetime.now(timezone.utc) - datetime.fromisoformat(bilet["gorulme"])).total_seconds() / 60
+        yas = " (canlı fiyat, az önce)" if dakika < 45 else f" (canlı fiyat, {dakika / 60:.0f} saat önce görüldü)"
+    elif google_kaynakli:
+        yas = " (canlı fiyat)"
+    satirlar.append(f"📡 Kaynak: {bilet.get('kaynak', 'Aviasales')}{yas}")
     if not google_kaynakli:
         if google_fiyat:
             satirlar.append(f"{'✅' if google_fiyat <= esik else '⚠️'} Google Flights şu an: {para(google_fiyat, birim)}")
@@ -781,6 +897,18 @@ def secenek_metni(sira, bilet, birim, esik, google_fiyat, google_link, denendi=T
     else:
         satirlar.append(f'🔗 <a href="{bilet.get("link")}">Google Flights</a>  |  '
                         f'<a href="{aviasales_linki(bilet["origin"], bilet["departure_at"], varis_kodu, bilet.get("return_at"))}">Aviasales</a>')
+    # v5: Aynı şehir için diğer ucuz tarihler (en ucuz 5 tarihten geri kalanlar)
+    diger = [d for d in bilet.get("diger_tarihler") or [] if d["price"] <= esik]
+    if diger:
+        satirlar.append("📅 Diğer uygun tarihler:")
+        for d in diger:
+            g = tarih_coz(d["departure_at"])
+            tarih = f"{g:%d.%m.%Y} {GUN_ADLARI[g.weekday()]}"
+            if d.get("return_at"):
+                dn = tarih_coz(d["return_at"])
+                tarih += f" → {dn:%d.%m.%Y} {GUN_ADLARI[dn.weekday()]}"
+            satirlar.append(f'   • {tarih} – <b>{para(d["price"], birim)}</b> '
+                            f'(<a href="{d.get("link")}">{str(d.get("kaynak", "")).split(" (")[0]}</a>)')
     return "\n".join(satirlar)
 
 
@@ -800,7 +928,7 @@ def main():
 
     if TEST_MODU:
         ok = bildir(ayarlar, "Test bildirimi ✅",
-                    "Uçak bileti botun çalışıyor (v4). Ucuz bilet bulunca buraya mesaj gelecek. 🎉")
+                    "Uçak bileti botun çalışıyor (v5). Ucuz bilet bulunca buraya mesaj gelecek. 🎉")
         print("Test bildirimi gönderildi." if ok else "Test bildirimi gönderilemedi!")
         return
     if not TP_TOKEN:
@@ -835,14 +963,20 @@ def main():
     google_sonuclari = {}
     if rotalar:
         onceki = durum.get("_google_son")
-        google_sonuclari = google_tara(rotalar, birim, durum, google_ayar, pasaport)
+        google_tara(rotalar, birim, durum, google_ayar, pasaport)
         google_turu = durum.get("_google_son") != onceki
-        if google_turu:
-            print(f"Google turu: {sum(len(v) for v in google_sonuclari.values())} uygun canlı sonuç.")
+        # Bu turda ve son 2 günde Google'da bulunan tüm fiyatlar
+        google_sonuclari = google_hafizasi(rotalar, durum, pasaport)
+        print(f"Google hafızası: {sum(len(v) for v in google_sonuclari.values())} uygun canlı fiyat.")
 
     # 2) Aviasales: tüm rotalar için ortak süre bütçesi
     bitis = baslangic + AVIASALES_SURE_BUTCESI
     sonuclar, hatalar, ozet = [], [], {}
+    # v5: Google taraması hiç yanıt alamıyorsa panelde görünsün (eskiden sessizce atlanıyordu)
+    saglik = durum.get("_google_saglik") or {}
+    if saglik.get("sorgu") and not saglik.get("basarili"):
+        hatalar.append(f"Google Flights son turda yanıt vermedi ({saglik['sorgu']} sorgu). "
+                       f"Hata: {saglik.get('son_hata') or 'bilinmiyor'}")
     google_hakki = GOOGLE_DOGRULAMA_HAKKI if ayarlar.get("google_dogrulama", True) else 0
     istatistik = durum.setdefault("_istatistik", {"tur": 0, "kaynak": {}})
 
@@ -864,9 +998,15 @@ def main():
         if ist["atlanan"]:
             hatalar.append(f"{rota.get('ad')}: süre yetmedi, {ist['atlanan']} sorgu atlandı (pazar/ay sayısını azaltabilirsin)")
 
-        sirali = sorted(sehirler.values(), key=lambda b: b["price"])
+        # Şehirler en ucuz fiyatına göre; her şehrin en ucuz bileti + diğer ucuz tarihleri
+        sehir_listeleri = sorted(sehirler.values(), key=lambda liste: liste[0]["price"])
+        sirali = []
+        for liste in sehir_listeleri:
+            liste[0]["diger_tarihler"] = liste[1:]
+            sirali.append(liste[0])
+        tum_tarihler = sorted((b for liste in sehir_listeleri for b in liste), key=lambda b: b["price"])
         # Kampanyadaki havayolunun biletini etiketle (mesajda "🔥 KAMPANYA: AJet" yazar)
-        for b in sirali:
+        for b in tum_tarihler:
             ortak = havayolu_kodlari(b) & aktif_kampanya
             if ortak:
                 b["kampanya"] = ", ".join(HAVAYOLU_GORUNEN.get(k, k) for k in sorted(ortak))
@@ -891,7 +1031,7 @@ def main():
                 "donus": str(b["return_at"])[:10] if b.get("return_at") else "tek yön",
                 "havayolu": b.get("airline"), "aktarma": b.get("transfers", 0),
                 "kaynak": b.get("kaynak"), "link": b.get("link"), "kampanya": b.get("kampanya"),
-            } for b in sirali[:10]],
+            } for b in tum_tarihler[:10]],                  # v5: tek şehirli rotada en ucuz 5 tarih görünür
         })
 
         # --- Bildirim: eşik altındaki her şehir için ayrı (tekrarları engelleyerek) ---
@@ -940,8 +1080,8 @@ def main():
     # Radar sonuçları: son 15 kampanyayı panelde göstermek için sakla
     radar_gecmis = (radar_listesi + (eski_sonuc.get("radar") or []))[:15]
     yeni_sonuc = {"rotalar": sonuclar, "hatalar": hatalar, "surum": SURUM, "radar": radar_gecmis,
-                  "kampanya": sorted(aktif_kampanya)}
-    if {k: eski_sonuc.get(k) for k in ("rotalar", "hatalar", "surum", "radar", "kampanya")} != yeni_sonuc:
+                  "kampanya": sorted(aktif_kampanya), "google": saglik}
+    if {k: eski_sonuc.get(k) for k in ("rotalar", "hatalar", "surum", "radar", "kampanya", "google")} != yeni_sonuc:
         # Sorgu sayıları her turda değişir; dosyayı sadece fiyatlar değişince yazıyoruz
         yeni_sonuc.update(guncelleme=simdi.isoformat(), ozet=ozet)
         json_yaz(SONUC_DOSYASI, yeni_sonuc)
