@@ -336,11 +336,11 @@
     "kaynak": {}
   },
   "_google_saglik": {
-    "zaman": "2026-12-17T14:11:44.217631+00:00",
+    "zaman": "2026-12-17T14:25:12.642988+00:00",
     "sorgu": 25,
-    "basarili": 19,
+    "basarili": 22,
     "bulunan": 0,
-    "hata": 6,
+    "hata": 3,
     "son_hata": "ValueError: Google sayfası beklenen biçimde değil (engellenmiş ya da sayfa değişmiş olabilir)"
   },
   "_radar_bildirilen": [
@@ -385,11 +385,11 @@
   ],
   "_google_isaret": {
     "58b8057f": 0,
-    "8d43b97a": 15
+    "8d43b97a": 30
   },
   "_google_bulunan": {
     "58b8057f": {},
     "8d43b97a": {}
   },
-  "_google_son": "2026-12-17T14:11:44.217631+00:00"
+  "_google_son": "2026-12-17T14:25:12.642988+00:00"
 }
