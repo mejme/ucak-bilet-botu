@@ -277,5 +277,13 @@
   "_istatistik": {
     "tur": 0,
     "kaynak": {}
+  },
+  "_google_saglik": {
+    "zaman": "2026-12-17T09:20:14.783500+00:00",
+    "sorgu": 0,
+    "basarili": 0,
+    "bulunan": 0,
+    "hata": 1,
+    "son_hata": "fast-flights paketi kurulamadı"
   }
 }
