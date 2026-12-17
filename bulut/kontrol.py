@@ -502,6 +502,7 @@ ADRES_BICIMLERI = [
     (GOOGLE_ADRES, {}),
 ]
 CALISAN_BICIM = 0                 # En son işe yarayan biçimin sırası
+GOOGLE_ENGELLI = False            # Bu turda Google hiç sonuç vermediyse doğrulama denenmez
 
 
 def google_sayfasi_al(sorgu, deneme=3):
@@ -672,6 +673,96 @@ def google_kombinasyonlari(rota):
     return [(k, v, gd, dd) for gd, dd in tarihler for k, v in ciftler]
 
 
+# ---------------------------------------------------------------------------
+# 3b) PEGASUS FİYAT TAKVİMİ (v7) – Google bulut sunucusuna arama sonucu vermediği için
+# ---------------------------------------------------------------------------
+PEGASUS_ADRES = "https://www.flypgs.com/apint/cheapfare/flight-calender-prices"
+PEGASUS_BASLIK = {"Content-Type": "application/json", "X-Platform": "web", "X-Version": "1.66.0",
+                  "Accept": "*/*", "Origin": "https://www.flypgs.com", "Referer": "https://www.flypgs.com/",
+                  "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0"}
+PEGASUS_PARA = {"TRY", "EUR", "USD"}
+
+
+def _ay_ekle(gun, ay_sayisi):
+    """Ayın ilk günü + n ay: date(2027,11,1) + 3 -> date(2028,2,1)"""
+    toplam = gun.year * 12 + gun.month - 1 + ay_sayisi
+    return date(toplam // 12, toplam % 12 + 1, 1)
+
+
+def pegasus_takvim(kalkis, varis, ilk, son, birim, saglik):
+    """
+    Pegasus'un sitesindeki 'en ucuz fiyat takvimi': her gün için en ucuz TEK YÖN fiyat.
+    Bir istek 3 ay döndürür. Dönen: {"2027-06-04": (fiyat, kampanya_mı), ...}
+    """
+    fiyatlar = {}
+    ay = date(ilk.year, ilk.month, 1)
+    while ay <= son:
+        saglik["istek"] += 1
+        try:
+            yanit = requests.post(PEGASUS_ADRES, headers=PEGASUS_BASLIK, timeout=25,
+                                  json={"depPort": kalkis, "arrPort": varis, "flightDate": ay.isoformat(),
+                                        "currency": birim})
+            veri = yanit.json()
+        except Exception as hata:
+            saglik["hata"] += 1
+            saglik["son_hata"] = f"{type(hata).__name__}: {str(hata)[:120]}"
+            break
+        aylar = veri.get("cheapFareFlightCalenderModelList") or []
+        if not aylar:
+            if veri.get("message"):
+                saglik["son_hata"] = str(veri.get("message"))[:120]
+            break                                          # Pegasus bu hatta / bu aylarda uçmuyor
+        saglik["basarili"] += 1
+        for ay_verisi in aylar:
+            for gun in ay_verisi.get("days") or []:
+                ucret = (gun.get("cheapFare") or {}).get("amount")
+                if ucret:
+                    fiyatlar[gun["flightDate"]] = (float(ucret), bool(gun.get("campaignFare")))
+        ay = _ay_ekle(ay, len(aylar))                      # Dönen ay sayısı kadar ileri git
+        time.sleep(random.uniform(0.5, 1.2))
+    return fiyatlar
+
+
+def pegasus_biletleri(rotalar, birim, saglik):
+    """
+    Belirli varışlı rotalarda Pegasus takviminden gidiş-dönüş (gidiş + dönüş tek yön toplamı)
+    veya tek yön biletler üretir. Dönen: rota id -> bilet listesi
+    """
+    sonuc = {}
+    if birim not in PEGASUS_PARA:
+        return sonuc
+    takvimler = {}                                         # Aynı hat için takvim bir kez çekilir
+    for rota in rotalar:
+        filtre = rota.get("havayollari") or []
+        if filtre and "PC" not in filtre:
+            continue                                       # Rota Pegasus'u istemiyor
+        kombinasyonlar = google_kombinasyonlari(rota)
+        if not kombinasyonlar:
+            continue
+        ilk = min(tarih_coz(k[2]) for k in kombinasyonlar)
+        son = max(tarih_coz(k[3] or k[2]) for k in kombinasyonlar)
+        biletler = []
+        for kalkis, varis, gidis, donus in kombinasyonlar:
+            for a, b in ((kalkis, varis), (varis, kalkis)) if donus else ((kalkis, varis),):
+                if (a, b) not in takvimler:
+                    takvimler[(a, b)] = pegasus_takvim(a, b, ilk, son, birim, saglik)
+            git = takvimler[(kalkis, varis)].get(gidis)
+            don = takvimler[(varis, kalkis)].get(donus) if donus else (0.0, False)
+            if not git or not don:
+                continue
+            biletler.append({
+                "origin": kalkis, "destination": varis, "origin_airport": kalkis, "destination_airport": varis,
+                "price": round(git[0] + don[0]), "airline": "PC",
+                "departure_at": gidis, "return_at": donus, "transfers": 0, "return_transfers": 0,
+                "link": "https://www.flypgs.com/", "kaynak": "Pegasus",
+                "pegasus_kampanya": git[1] or don[1],
+                "gorulme": datetime.now(timezone.utc).isoformat(),
+            })
+        saglik["bilet"] += len(biletler)
+        sonuc[rota.get("id") or rota.get("ad")] = biletler
+    return sonuc
+
+
 def fast_flights_hazirla():
     """
     v6: fast-flights 3.1.0, 'typing_extensions' paketine ihtiyaç duyduğu halde bunu kurulum listesine
@@ -765,6 +856,8 @@ def google_tara(rotalar, birim, durum, ayarlar, pasaport):
             }
         if ust_uste_hata >= 3:
             break
+    global GOOGLE_ENGELLI
+    GOOGLE_ENGELLI = saglik["hata"] > 0 and saglik["basarili"] == 0
     saglik["tani"] = saglik.get("tani", [])[-12:]
     for t in saglik["tani"]:                       # v7: tanı bilgisi çalışma kaydında da görünsün
         print("  TANI " + json.dumps(t, ensure_ascii=False)[:900])
@@ -810,7 +903,7 @@ def google_dogrula(bilet, rota, birim, canli=True):
     kalkis = bilet.get("origin_airport") or bilet["origin"]
     varis = bilet.get("destination_airport") or bilet["destination"]
     link = google_linki(kalkis, varis, gidis, donus)
-    if not canli:
+    if not canli or GOOGLE_ENGELLI:
         return None, link
     try:
         ucus, link = google_sorgu(kalkis, varis, gidis, donus, rota, birim)
@@ -1011,13 +1104,16 @@ def secenek_metni(sira, bilet, birim, esik, google_fiyat, google_link, denendi=T
         yas = " (canlı fiyat, az önce)" if dakika < 45 else f" (canlı fiyat, {dakika / 60:.0f} saat önce görüldü)"
     elif google_kaynakli:
         yas = " (canlı fiyat)"
+    if bilet.get("kaynak") == "Pegasus":
+        yas = " fiyat takvimi (gidiş + dönüş tek yön fiyatlarının toplamı)"
     satirlar.append(f"📡 Kaynak: {bilet.get('kaynak', 'Aviasales')}{yas}")
     if not google_kaynakli:
         if google_fiyat:
             satirlar.append(f"{'✅' if google_fiyat <= esik else '⚠️'} Google Flights şu an: {para(google_fiyat, birim)}")
-        elif denendi:
+        elif denendi and not GOOGLE_ENGELLI:
             satirlar.append("ℹ️ Google'da doğrulanamadı, linkten kontrol et.")
-        satirlar.append(f'🔗 <a href="{bilet.get("link")}">Aviasales</a>  |  <a href="{google_link}">Google Flights</a>')
+        site = "Pegasus" if bilet.get("kaynak") == "Pegasus" else "Aviasales"
+        satirlar.append(f'🔗 <a href="{bilet.get("link")}">{site}</a>  |  <a href="{google_link}">Google Flights</a>')
     else:
         satirlar.append(f'🔗 <a href="{bilet.get("link")}">Google Flights</a>  |  '
                         f'<a href="{aviasales_linki(bilet["origin"], bilet["departure_at"], varis_kodu, bilet.get("return_at"))}">Aviasales</a>')
@@ -1085,13 +1181,28 @@ def main():
     # 1) Google canlı taraması (zamanı geldiyse) - önce yapılır ki sonuçlar havuza katılsın
     google_turu = False
     google_sonuclari = {}
+    pegasus_saglik = {}
     if rotalar:
         onceki = durum.get("_google_son")
         google_tara(rotalar, birim, durum, google_ayar, pasaport)
+        # Son Google turunda hiç sonuç alınamadıysa bu turda Google doğrulaması denenmez (zaman kaybı)
+        son_g = durum.get("_google_saglik") or {}
+        globals()["GOOGLE_ENGELLI"] = bool(son_g.get("hata")) and not son_g.get("basarili")
         google_turu = durum.get("_google_son") != onceki
         # Bu turda ve son 2 günde Google'da bulunan tüm fiyatlar
         google_sonuclari = google_hafizasi(rotalar, durum, pasaport)
         print(f"Google hafızası: {sum(len(v) for v in google_sonuclari.values())} uygun canlı fiyat.")
+        # v7: Pegasus fiyat takvimi (bulut sunucusundan çalışan canlı kaynak)
+        pegasus_saglik.update({"zaman": datetime.now(timezone.utc).isoformat(), "istek": 0, "basarili": 0,
+                               "hata": 0, "bilet": 0, "son_hata": ""})
+        try:
+            for rid, liste in pegasus_biletleri(rotalar, birim, pegasus_saglik).items():
+                google_sonuclari.setdefault(rid, []).extend(liste)
+        except Exception as hata:
+            pegasus_saglik["son_hata"] = f"{type(hata).__name__}: {hata}"
+        print(f"Pegasus: {pegasus_saglik['istek']} istek, {pegasus_saglik['basarili']} yanıt, "
+              f"{pegasus_saglik['bilet']} tarih kombinasyonu" +
+              (f", hata: {pegasus_saglik['son_hata']}" if pegasus_saglik["son_hata"] else ""))
 
     # 2) Aviasales: tüm rotalar için ortak süre bütçesi
     bitis = baslangic + AVIASALES_SURE_BUTCESI
@@ -1208,8 +1319,8 @@ def main():
     # Radar sonuçları: son 15 kampanyayı panelde göstermek için sakla
     radar_gecmis = (radar_listesi + (eski_sonuc.get("radar") or []))[:15]
     yeni_sonuc = {"rotalar": sonuclar, "hatalar": hatalar, "surum": SURUM, "radar": radar_gecmis,
-                  "kampanya": sorted(aktif_kampanya), "google": saglik}
-    if {k: eski_sonuc.get(k) for k in ("rotalar", "hatalar", "surum", "radar", "kampanya", "google")} != yeni_sonuc:
+                  "kampanya": sorted(aktif_kampanya), "google": saglik, "pegasus": pegasus_saglik}
+    if {k: eski_sonuc.get(k) for k in ("rotalar", "hatalar", "surum", "radar", "kampanya", "google", "pegasus")} != yeni_sonuc:
         # Sorgu sayıları her turda değişir; dosyayı sadece fiyatlar değişince yazıyoruz
         yeni_sonuc.update(guncelleme=simdi.isoformat(), ozet=ozet)
         json_yaz(SONUC_DOSYASI, yeni_sonuc)
