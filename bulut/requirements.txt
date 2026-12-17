@@ -1,2 +1,4 @@
 requests>=2.31
 fast-flights==3.1.0
+# fast-flights 3.1.0 bu paketi kendi listesine yazmayı unutmuş; olmazsa Google taraması hiç çalışmaz (v6 düzeltmesi)
+typing_extensions>=4.0
