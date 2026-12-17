@@ -8,8 +8,9 @@ Yapay zeka KULLANMAZ, tamamen ÜCRETSİZ kaynaklarla çalışır.
 v7 – YEREL GOOGLE TARAMASI:
   - Google Flights, GitHub (ABD veri merkezi) sunucularından gelen aramalara arama sonucu yerine boş
     "keşfet" sayfası veriyor (testte 5 farklı adres biçimiyle denendi). Aynı arama evdeki bilgisayardan çalışıyor.
-  - Bu yüzden Google araması kullanıcının bilgisayarındaki yerel_tarayici.pyw ile yapılır; sonuçlar depoya
-    yerel_google.json olarak yazılır, bu bot onları Aviasales sonuçlarıyla birleştirir ("yerel_google" ayarı).
+  - Ama her sunucuda değil: bazı turlarda Google bulutta da sonuç veriyor (17.12'de 3.888 ₺ bulundu).
+  - Bu yüzden Google araması ayrıca kullanıcının bilgisayarındaki yerel_tarayici.pyw ile de yapılır; sonuçlar
+    depoya yerel_google.json olarak yazılır, bu bot onları bulut ve Aviasales sonuçlarıyla birleştirir.
   - Kayıt çakışmasında durum dosyası artık kaybolmuyor (kontrol.yml).
 
 v7 diğer düzeltmeler:
@@ -1232,25 +1233,25 @@ def main():
     google_sonuclari = {}
     yerel_acik = bool(ayarlar.get("yerel_google", False))
     yerel_bilgi = {}
-    if rotalar and not yerel_acik:
-        # Yerel tarama kapalıysa bulutta Google denenir (bulut sunucusunda genelde sonuç vermiyor)
+    if rotalar:
+        # Bulutta Google denenir: GitHub sunucularının bir kısmına Google sonuç veriyor, bir kısmına vermiyor
         onceki = durum.get("_google_son")
         google_tara(rotalar, birim, durum, google_ayar, pasaport)
         # Son Google turunda hiç sonuç alınamadıysa bu turda Google doğrulaması denenmez (zaman kaybı)
         son_g = durum.get("_google_saglik") or {}
         globals()["GOOGLE_ENGELLI"] = bool(son_g.get("hata")) and not son_g.get("basarili")
         google_turu = durum.get("_google_son") != onceki
-        # Bu turda ve son 2 günde Google'da bulunan tüm fiyatlar
+        # Bu turda ve son 2 günde bulutta Google'da bulunan tüm fiyatlar
         google_sonuclari = google_hafizasi(rotalar, durum, pasaport)
         print(f"Google hafızası: {sum(len(v) for v in google_sonuclari.values())} uygun canlı fiyat.")
-    elif rotalar:
-        # v7: Google araması kullanıcının bilgisayarından yapılıyor (yerel_tarayici.pyw).
-        # Bulutta Google denenmez; doğrulama da yapılmaz (bulut sunucusundan Google sonuç vermiyor).
-        globals()["GOOGLE_ENGELLI"] = True
-        durum.pop("_google_saglik", None)
-        google_sonuclari, yerel_bilgi = yerel_sonuclari(rotalar, pasaport)
-        print(f"Yerel Google taraması: {sum(len(v) for v in google_sonuclari.values())} uygun fiyat "
-              f"(son tarama: {yerel_bilgi.get('zaman', 'yok')}, bilgisayar: {yerel_bilgi.get('bilgisayar', '?')})")
+        if yerel_acik:
+            # v7: Bilgisayardaki yerel tarayıcının bulduğu fiyatlar da eklenir (aynı tarih iki kaynakta
+            # varsa rota taramasında ucuz olan seçilir)
+            yerel_liste, yerel_bilgi = yerel_sonuclari(rotalar, pasaport)
+            for rid, liste in yerel_liste.items():
+                google_sonuclari.setdefault(rid, []).extend(liste)
+            print(f"Yerel Google taraması: {sum(len(v) for v in yerel_liste.values())} uygun fiyat "
+                  f"(son tarama: {yerel_bilgi.get('zaman', 'yok')}, bilgisayar: {yerel_bilgi.get('bilgisayar', '?')})")
 
     # 2) Aviasales: tüm rotalar için ortak süre bütçesi
     bitis = baslangic + AVIASALES_SURE_BUTCESI
@@ -1270,8 +1271,10 @@ def main():
             g = yerel_bilgi.get("google") or {}
             if g.get("hata") and not g.get("bulunan") and g.get("sorgu", 0) >= 3:
                 hatalar.append(f"Yerel Google taraması fiyat bulamadı. Hata: {g.get('son_hata') or 'bilinmiyor'}")
-    # v6: kütüphane hiç açılamadığında (sorgu = 0) da uyarı ver
-    if saglik.get("hata") and not saglik.get("basarili"):
+    # v6: kütüphane hiç açılamadığında (sorgu = 0) da uyarı ver (yerel tarama açıkken gerek yok)
+    if yerel_acik:
+        pass
+    elif saglik.get("hata") and not saglik.get("basarili"):
         hatalar.append(f"Google Flights taraması çalışmıyor ({saglik.get('sorgu', 0)} sorgu). "
                        f"Hata: {saglik.get('son_hata') or 'bilinmiyor'}")
     elif saglik.get("basarili", 0) >= 5 and not saglik.get("bulunan"):
