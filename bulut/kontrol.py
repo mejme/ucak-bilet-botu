@@ -5,6 +5,11 @@ UÇAK BİLETİ KONTROL BOTU - BULUT TARAFI (v5)
 GitHub Actions üzerinde her 10 dakikada bir çalışır (PC kapalı olsa bile).
 Yapay zeka KULLANMAZ, tamamen ÜCRETSİZ kaynaklarla çalışır.
 
+v6 düzeltmesi (asıl hata):
+  - Google Flights taraması bulutta HİÇ çalışmıyordu: fast-flights paketi ihtiyaç duyduğu
+    'typing_extensions' paketini kurulum listesine yazmamış, import hata veriyordu.
+    requirements.txt'ye eklendi + eksikse yedek modül oluşturulur. Bu durumda artık panelde uyarı çıkar.
+
 v5 düzeltmeleri:
   - Google Flights sonuçları artık TAM okunuyor: Google sayfada "En iyi uçuşlar" ve "Diğer uçuşlar"
     diye iki bölüm gösterir; eski kütüphane sadece "Diğer"ini okuyordu. Az uçuşlu hatlarda
@@ -54,7 +59,7 @@ import requests
 
 import radar   # Kampanya radarı (aynı klasördeki radar.py)
 
-SURUM = 5   # Panel buna bakarak buluttaki kodun güncel olup olmadığını anlar
+SURUM = 6   # Panel buna bakarak buluttaki kodun güncel olup olmadığını anlar
 
 # ---------------------------------------------------------------------------
 # DOSYA YOLLARI
@@ -513,6 +518,7 @@ def google_ucuslari_oku(html):
 
 def google_sorgu(kalkis, varis, gidis, donus, rota, birim):
     """Google Flights'ta gidiş-dönüş (donus=None ise tek yön) arar. Dönen: (en ucuz uçuş veya None, link)."""
+    fast_flights_hazirla()
     from fast_flights import FlightQuery, Passengers, create_query, fetch_flights_html
     en_fazla = int(rota.get("max_aktarma", 9))
     aktarma = None if en_fazla >= 9 else en_fazla
@@ -574,6 +580,23 @@ def google_kombinasyonlari(rota):
     return [(k, v, gd, dd) for gd, dd in tarihler for k, v in ciftler]
 
 
+def fast_flights_hazirla():
+    """
+    v6: fast-flights 3.1.0, 'typing_extensions' paketine ihtiyaç duyduğu halde bunu kurulum listesine
+    yazmamış. Bulutta bu paket yoksa Google taraması HİÇ çalışmıyordu (v4 ve v5'teki asıl hata).
+    requirements.txt'ye eklendi; yine de eksikse Python'un kendi 'typing' modülünden yedek oluşturulur.
+    """
+    try:
+        import typing_extensions  # noqa: F401
+    except ImportError:
+        import types
+        import typing
+        yedek = types.ModuleType("typing_extensions")
+        yedek.override = getattr(typing, "override", lambda fonksiyon: fonksiyon)
+        yedek.Final = typing.Final
+        sys.modules["typing_extensions"] = yedek
+
+
 def google_tara(rotalar, birim, durum, ayarlar, pasaport):
     """
     Belirli rotalarda Google Flights'ı canlı tarar. Her turda sınırlı sorgu yapar ve
@@ -593,11 +616,13 @@ def google_tara(rotalar, birim, durum, ayarlar, pasaport):
     if not uygun:
         return
     try:
+        fast_flights_hazirla()
         import fast_flights  # noqa: F401
-    except Exception:
-        print("  fast-flights kurulu değil, Google taraması atlandı.", file=sys.stderr)
+    except Exception as hata:
+        print(f"  fast-flights açılamadı, Google taraması atlandı: {hata}", file=sys.stderr)
         durum["_google_saglik"] = {"zaman": simdi.isoformat(), "sorgu": 0, "basarili": 0, "bulunan": 0,
-                                   "hata": 1, "son_hata": "fast-flights paketi kurulamadı"}
+                                   "hata": 1, "son_hata": f"Google kütüphanesi açılamadı: {type(hata).__name__}: {hata}"}
+        durum["_google_son"] = simdi.isoformat()
         return
 
     butce = int(ayarlar.get("google_tur_sorgu", 15))
@@ -928,7 +953,7 @@ def main():
 
     if TEST_MODU:
         ok = bildir(ayarlar, "Test bildirimi ✅",
-                    "Uçak bileti botun çalışıyor (v5). Ucuz bilet bulunca buraya mesaj gelecek. 🎉")
+                    "Uçak bileti botun çalışıyor (v6). Ucuz bilet bulunca buraya mesaj gelecek. 🎉")
         print("Test bildirimi gönderildi." if ok else "Test bildirimi gönderilemedi!")
         return
     if not TP_TOKEN:
@@ -974,8 +999,9 @@ def main():
     sonuclar, hatalar, ozet = [], [], {}
     # v5: Google taraması hiç yanıt alamıyorsa panelde görünsün (eskiden sessizce atlanıyordu)
     saglik = durum.get("_google_saglik") or {}
-    if saglik.get("sorgu") and not saglik.get("basarili"):
-        hatalar.append(f"Google Flights son turda yanıt vermedi ({saglik['sorgu']} sorgu). "
+    # v6: kütüphane hiç açılamadığında (sorgu = 0) da uyarı ver
+    if saglik.get("hata") and not saglik.get("basarili"):
+        hatalar.append(f"Google Flights taraması çalışmıyor ({saglik.get('sorgu', 0)} sorgu). "
                        f"Hata: {saglik.get('son_hata') or 'bilinmiyor'}")
     google_hakki = GOOGLE_DOGRULAMA_HAKKI if ayarlar.get("google_dogrulama", True) else 0
     istatistik = durum.setdefault("_istatistik", {"tur": 0, "kaynak": {}})
