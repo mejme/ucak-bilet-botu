@@ -59,6 +59,8 @@ jobs:
           git add durum.json son_sonuclar.json 2>/dev/null || true
           if ! git diff --staged --quiet; then
             git commit -m "Bot: durum güncellendi"
-            git pull --rebase --autostash || true
+            # v7: başka bir çalışmayla çakışırsa BU çalışmanın durum dosyaları korunur
+            # (eskiden çakışmada kayıt kayboluyor, Google taraması başa dönüyordu)
+            git pull --rebase --autostash -X theirs || { git checkout --theirs durum.json son_sonuclar.json 2>/dev/null; git add durum.json son_sonuclar.json; GIT_EDITOR=true git rebase --continue || git rebase --abort; }
             git push || true
           fi

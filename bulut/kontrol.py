@@ -734,6 +734,8 @@ def google_tara(rotalar, birim, durum, ayarlar, pasaport):
         if ust_uste_hata >= 3:
             break
     saglik["tani"] = saglik.get("tani", [])[-12:]
+    for t in saglik["tani"]:                       # v7: tanı bilgisi çalışma kaydında da görünsün
+        print("  TANI " + json.dumps(t, ensure_ascii=False)[:900])
     print(f"  Google: {saglik['sorgu']} sorgu, {saglik['basarili']} yanıt, {saglik['bulunan']} fiyat bulundu"
           + (f", {saglik['hata']} hata" if saglik["hata"] else ""))
     durum["_google_saglik"] = saglik
