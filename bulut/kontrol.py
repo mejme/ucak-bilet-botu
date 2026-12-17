@@ -495,10 +495,10 @@ GOOGLE_ADRES = "https://www.google.com/travel/flights"
 GOOGLE_TFU = "EgQIABABIgA"        # Google'ın "tüm uçuşları ve fiyatları göster" koşulu (3.1.0'da eksik)
 # (adres, ek parametreler) — Google bulut sunucusuna bazen arama yerine keşfet sayfası verdiği için sırayla denenir
 ADRES_BICIMLERI = [
-    (GOOGLE_ADRES + "/search", {"tfu": GOOGLE_TFU, "gl": "TR"}),
-    (GOOGLE_ADRES + "/search", {"gl": "TR"}),
-    (GOOGLE_ADRES, {"tfu": GOOGLE_TFU, "gl": "TR"}),
-    (GOOGLE_ADRES + "/search", {"tfu": GOOGLE_TFU}),
+    (GOOGLE_ADRES + "/search", {"tfu": GOOGLE_TFU, "hl": "en"}),             # İngilizce arayüz
+    (GOOGLE_ADRES, {"tfu": GOOGLE_TFU, "hl": "en"}),
+    (GOOGLE_ADRES + "/search", {"tfu": GOOGLE_TFU, "hl": "en", "gl": "TR"}),
+    (GOOGLE_ADRES + "/search", {"tfu": GOOGLE_TFU, "gl": "TR"}),             # Türkçe arayüz
     (GOOGLE_ADRES, {}),
 ]
 CALISAN_BICIM = 0                 # En son işe yarayan biçimin sırası
