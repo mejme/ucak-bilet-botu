@@ -1,4 +1,4 @@
-# GitHub Actions zamanlayıcısı (v5)
+# GitHub Actions zamanlayıcısı (v6)
 # Bu dosya ayar paneli tarafından depoda ".github/workflows/kontrol.yml" yoluna yüklenir.
 # Bilgisayarın kapalı olsa bile GitHub'ın sunucularında çalışır.
 name: Bilet Kontrol
