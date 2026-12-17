@@ -13,6 +13,8 @@ v7 – YEREL GOOGLE TARAMASI:
   - Kayıt çakışmasında durum dosyası artık kaybolmuyor (kontrol.yml).
 
 v7 diğer düzeltmeler:
+  - ÖNEMLİ: Rotada seçili alıcı (örn. "Ben") buluttaki MAIL_ALICILAR listesinde yoksa mail HİÇ gitmiyordu
+    ("Seçili e-posta alıcısı bulunamadı"). Artık kendi adresine gönderilir.
   - Google isteklerin ~4'te 1'ine uçuş verisi olmayan boş sayfa döndürüyor: 3 kez yeniden denenir
   - Google'ın "tüm uçuşlar ve fiyatlar" parametresi (tfu) eklendi, fiyatsız kayıtlar sayfayı bozmaz
   - Tanı kaydı: her Google sorgusunun özeti son_sonuclar.json "google.tani" alanına yazılır
@@ -1084,7 +1086,14 @@ def eposta_gonder(konu, metin_html, etiketler):
     alicilar = [rehber[e] for e in etiketler if e in rehber] if etiketler else list(rehber.values())
     alicilar = list(dict.fromkeys(alicilar))
     if not alicilar:
-        print("  Seçili e-posta alıcısı bulunamadı.", file=sys.stderr)
+        # v7: Rotada seçili kişi (örn. "Ben") buluttaki alıcı listesinde yok (liste buluta hiç kaydedilmemiş).
+        # Eskiden mail hiç gitmiyordu; artık en azından kendi adresine (MAIL_ALICI / MAIL_ADRES) gider.
+        yedek = MAIL_ALICI or MAIL_ADRES
+        print(f"  Seçili alıcı ({', '.join(etiketler)}) bulutta kayıtlı değil; kendi adresine gönderiliyor.",
+              file=sys.stderr)
+        alicilar = [yedek] if yedek else []
+    if not alicilar:
+        print("  E-posta alıcısı bulunamadı.", file=sys.stderr)
         return False
     mesaj = MIMEText(metin_html.replace("\n", "<br>"), "html", "utf-8")
     mesaj["Subject"], mesaj["From"], mesaj["To"] = konu, MAIL_ADRES, ", ".join(alicilar)
