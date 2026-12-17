@@ -5,7 +5,13 @@ UÇAK BİLETİ KONTROL BOTU - BULUT TARAFI (v5)
 GitHub Actions üzerinde her 10 dakikada bir çalışır (PC kapalı olsa bile).
 Yapay zeka KULLANMAZ, tamamen ÜCRETSİZ kaynaklarla çalışır.
 
-v6 düzeltmesi (asıl hata):
+v7 düzeltmeleri:
+  - Google isteklerin ~4'te 1'ine uçuş verisi olmayan boş sayfa döndürüyor: 3 kez yeniden denenir
+  - Google'ın "tüm uçuşlar ve fiyatlar" parametresi (tfu) eklendi, fiyatsız kayıtlar sayfayı bozmaz
+  - Tanı kaydı: her Google sorgusunun özeti son_sonuclar.json "google.tani" alanına yazılır
+  - Sayfalar gelip hiç fiyat okunamazsa panelde uyarı çıkar
+
+v6 düzeltmesi:
   - Google Flights taraması bulutta HİÇ çalışmıyordu: fast-flights paketi ihtiyaç duyduğu
     'typing_extensions' paketini kurulum listesine yazmamış, import hata veriyordu.
     requirements.txt'ye eklendi + eksikse yedek modül oluşturulur. Bu durumda artık panelde uyarı çıkar.
@@ -59,7 +65,7 @@ import requests
 
 import radar   # Kampanya radarı (aynı klasördeki radar.py)
 
-SURUM = 6   # Panel buna bakarak buluttaki kodun güncel olup olmadığını anlar
+SURUM = 7   # Panel buna bakarak buluttaki kodun güncel olup olmadığını anlar
 
 # ---------------------------------------------------------------------------
 # DOSYA YOLLARI
@@ -476,6 +482,37 @@ def _saat_coz(deger):
     return f"{dolgulu[0] or 0:02d}:{dolgulu[1] or 0:02d}"
 
 
+class BosSayfa(ValueError):
+    """Google'ın bazen döndürdüğü, uçuş verisi içermeyen kabuk sayfa (yeniden denenir)."""
+
+
+SON_TANI = {}                     # Son okunan Google sayfasının özeti (google_tara tanı kaydına ekler)
+GOOGLE_ADRES = "https://www.google.com/travel/flights"
+GOOGLE_TFU = "EgQIABABIgA"        # Google'ın "tüm uçuşları ve fiyatları göster" koşulu (3.1.0'da eksik)
+
+
+def google_sayfasi_al(sorgu, deneme=3):
+    """
+    v7: Google Flights sayfasını çeker. Google isteklerin bir kısmına (ölçümde ~4'te 1) uçuş verisi
+    olmayan boş kabuk sayfa döndürüyor: bu durumda kısa bekleyip YENİ bir bağlantıyla tekrar dener.
+    Dönen: (uçuş listesi, deneme sayısı)
+    """
+    from primp import Client
+    params = dict(sorgu.params())
+    params["tfu"] = GOOGLE_TFU
+    son_hata = None
+    for i in range(deneme):
+        istemci = Client(impersonate="chrome_145", impersonate_os="macos", referer=True, cookie_store=True)
+        yanit = istemci.get(GOOGLE_ADRES, params=params)
+        try:
+            return google_ucuslari_oku(yanit.text), i + 1
+        except BosSayfa as hata:
+            son_hata = hata
+            SON_TANI["durum_kodu"] = getattr(yanit, "status_code", None)
+            time.sleep(random.uniform(2, 4))
+    raise son_hata
+
+
 def google_ucuslari_oku(html):
     """
     Google Flights sayfasındaki TÜM uçuşları okur (v5).
@@ -485,11 +522,19 @@ def google_ucuslari_oku(html):
     Dönen: [{"fiyat", "havayollari", "aktarma", "sure", "kalkis_saati"}, ...]
     """
     from selectolax.lexbor import LexborHTMLParser
+    tani = SON_TANI                                        # v7: bu sayfanın özeti (buluttaki sorunu görmek için)
+    tani.clear()
+    tani.update({"boyut": len(html), "veri": False})
     betik = LexborHTMLParser(html).css_first(r"script.ds\:1")
     if betik is None:
-        raise ValueError("Google sayfası beklenen biçimde değil (engellenmiş ya da sayfa değişmiş olabilir)")
+        # Sayfa başlığı neyin geldiğini anlatır (ör. "Before you continue", "Sorry...")
+        baslik = LexborHTMLParser(html).css_first("title")
+        tani["baslik"] = (baslik.text() if baslik else "")[:80]
+        raise BosSayfa("Google boş/eksik sayfa döndürdü")
+    tani["veri"] = True
     veri = betik.text().split("data:", 1)[1].rsplit(",", 1)[0]
     if veri.endswith("errorHasStatus: true"):
+        tani["hata_durumu"] = True
         return []                                          # Google: bu tarihte uçuş yok
     yuk = json.loads(veri)
     ucuslar = []
@@ -497,11 +542,14 @@ def google_ucuslari_oku(html):
         try:
             liste = yuk[bolum][0] or []
         except (IndexError, TypeError):
-            continue
+            liste = []
+        tani[f"b{bolum}"] = len(liste)
         for kayit in liste:
             try:
-                ucus, fiyat = kayit[0], kayit[1][0][1]
+                ucus = kayit[0]
+                fiyat = kayit[1][0][1] if kayit[1] and kayit[1][0] else None   # Fiyatsız kayıt olabilir
                 if not fiyat:
+                    tani["fiyatsiz"] = tani.get("fiyatsiz", 0) + 1
                     continue
                 segmentler = ucus[2] or []
                 ucuslar.append({
@@ -512,14 +560,22 @@ def google_ucuslari_oku(html):
                     "kalkis_saati": _saat_coz(segmentler[0][8]) if segmentler else None,
                 })
             except (IndexError, TypeError, ValueError):
+                tani["bozuk"] = tani.get("bozuk", 0) + 1
                 continue                                   # Tek bir bozuk kayıt tüm sayfayı bozmasın
+    if not ucuslar:
+        # Uçuş çıkmadıysa verinin başını sakla: Google ne gönderdi, sonradan bakılabilsin
+        tani["veri_basi"] = veri[:400]
+        try:
+            tani["bolum_sayisi"] = len(yuk)
+        except TypeError:
+            pass
     return ucuslar
 
 
 def google_sorgu(kalkis, varis, gidis, donus, rota, birim):
     """Google Flights'ta gidiş-dönüş (donus=None ise tek yön) arar. Dönen: (en ucuz uçuş veya None, link)."""
     fast_flights_hazirla()
-    from fast_flights import FlightQuery, Passengers, create_query, fetch_flights_html
+    from fast_flights import FlightQuery, Passengers, create_query
     en_fazla = int(rota.get("max_aktarma", 9))
     aktarma = None if en_fazla >= 9 else en_fazla
     havayollari = list(rota.get("havayollari") or []) or None     # Havayolu filtresi Google'a da gider
@@ -530,10 +586,14 @@ def google_sorgu(kalkis, varis, gidis, donus, rota, birim):
                                     airlines=havayollari))
     sorgu = create_query(flights=bacaklar, trip="round-trip" if donus else "one-way", seat="economy",
                          passengers=Passengers(adults=1), language="tr", currency=birim)
-    html = fetch_flights_html(sorgu)
+    tum, deneme = google_sayfasi_al(sorgu)
+    SON_TANI["deneme"] = deneme
+    SON_TANI["toplam_ucus"] = len(tum)
     # Aktarma sınırı sorguda da var; yine de sonuçta bir kez daha kontrol et
-    ucuslar = [u for u in google_ucuslari_oku(html) if aktarma is None or u["aktarma"] <= aktarma]
-    return (min(ucuslar, key=lambda u: u["fiyat"]) if ucuslar else None), sorgu.url()
+    ucuslar = [u for u in tum if aktarma is None or u["aktarma"] <= aktarma]
+    SON_TANI["uygun_ucus"] = len(ucuslar)
+    link = sorgu.url() + "&tfu=" + GOOGLE_TFU
+    return (min(ucuslar, key=lambda u: u["fiyat"]) if ucuslar else None), link
 
 
 def google_linki(kalkis, varis, gidis, donus=None):
@@ -643,6 +703,7 @@ def google_tara(rotalar, birim, durum, ayarlar, pasaport):
                 break
             saglik["sorgu"] += 1
             anahtar = f"{kalkis}|{varis}|{gidis}|{donus or ''}"
+            SON_TANI.clear()
             try:
                 ucus, link = google_sorgu(kalkis, varis, gidis, donus, rota, birim)
                 ust_uste_hata = 0
@@ -651,9 +712,12 @@ def google_tara(rotalar, birim, durum, ayarlar, pasaport):
                 ust_uste_hata += 1
                 saglik["hata"] += 1
                 saglik["son_hata"] = f"{type(hata).__name__}: {str(hata)[:150]}"
+                SON_TANI["hata"] = saglik["son_hata"]
                 print(f"  Google {kalkis}-{varis} {gidis}: {hata}", file=sys.stderr)
                 continue
             finally:
+                # v7: her sorgunun özeti (son 12 tanesi son_sonuclar.json'a yazılır)
+                saglik.setdefault("tani", []).append({"rota": rid, "tarih": f"{gidis}>{donus or ''}", **SON_TANI})
                 time.sleep(random.uniform(1.5, 3.5))   # İnsan gibi, aralıklı sorgu
             if not ucus:
                 rota_hafiza.pop(anahtar, None)     # Bu tarihte artık uygun uçuş yok
@@ -669,6 +733,7 @@ def google_tara(rotalar, birim, durum, ayarlar, pasaport):
             }
         if ust_uste_hata >= 3:
             break
+    saglik["tani"] = saglik.get("tani", [])[-12:]
     print(f"  Google: {saglik['sorgu']} sorgu, {saglik['basarili']} yanıt, {saglik['bulunan']} fiyat bulundu"
           + (f", {saglik['hata']} hata" if saglik["hata"] else ""))
     durum["_google_saglik"] = saglik
@@ -953,7 +1018,7 @@ def main():
 
     if TEST_MODU:
         ok = bildir(ayarlar, "Test bildirimi ✅",
-                    "Uçak bileti botun çalışıyor (v6). Ucuz bilet bulunca buraya mesaj gelecek. 🎉")
+                    "Uçak bileti botun çalışıyor (v7). Ucuz bilet bulunca buraya mesaj gelecek. 🎉")
         print("Test bildirimi gönderildi." if ok else "Test bildirimi gönderilemedi!")
         return
     if not TP_TOKEN:
@@ -1003,6 +1068,9 @@ def main():
     if saglik.get("hata") and not saglik.get("basarili"):
         hatalar.append(f"Google Flights taraması çalışmıyor ({saglik.get('sorgu', 0)} sorgu). "
                        f"Hata: {saglik.get('son_hata') or 'bilinmiyor'}")
+    elif saglik.get("basarili", 0) >= 5 and not saglik.get("bulunan"):
+        # v7: sayfalar geliyor ama içinden hiç fiyat çıkmıyor (v6'da sessiz kalan durum)
+        hatalar.append(f"Google Flights {saglik['basarili']} sayfa döndürdü ama hiç fiyat okunamadı.")
     google_hakki = GOOGLE_DOGRULAMA_HAKKI if ayarlar.get("google_dogrulama", True) else 0
     istatistik = durum.setdefault("_istatistik", {"tur": 0, "kaynak": {}})
 
