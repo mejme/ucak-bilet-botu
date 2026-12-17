@@ -5,7 +5,14 @@ UÇAK BİLETİ KONTROL BOTU - BULUT TARAFI (v5)
 GitHub Actions üzerinde her 10 dakikada bir çalışır (PC kapalı olsa bile).
 Yapay zeka KULLANMAZ, tamamen ÜCRETSİZ kaynaklarla çalışır.
 
-v7 düzeltmeleri:
+v7 – YEREL GOOGLE TARAMASI:
+  - Google Flights, GitHub (ABD veri merkezi) sunucularından gelen aramalara arama sonucu yerine boş
+    "keşfet" sayfası veriyor (testte 5 farklı adres biçimiyle denendi). Aynı arama evdeki bilgisayardan çalışıyor.
+  - Bu yüzden Google araması kullanıcının bilgisayarındaki yerel_tarayici.pyw ile yapılır; sonuçlar depoya
+    yerel_google.json olarak yazılır, bu bot onları Aviasales sonuçlarıyla birleştirir ("yerel_google" ayarı).
+  - Kayıt çakışmasında durum dosyası artık kaybolmuyor (kontrol.yml).
+
+v7 diğer düzeltmeler:
   - Google isteklerin ~4'te 1'ine uçuş verisi olmayan boş sayfa döndürüyor: 3 kez yeniden denenir
   - Google'ın "tüm uçuşlar ve fiyatlar" parametresi (tfu) eklendi, fiyatsız kayıtlar sayfayı bozmaz
   - Tanı kaydı: her Google sorgusunun özeti son_sonuclar.json "google.tani" alanına yazılır
@@ -495,11 +502,11 @@ GOOGLE_ADRES = "https://www.google.com/travel/flights"
 GOOGLE_TFU = "EgQIABABIgA"        # Google'ın "tüm uçuşları ve fiyatları göster" koşulu (3.1.0'da eksik)
 # (adres, ek parametreler) — Google bulut sunucusuna bazen arama yerine keşfet sayfası verdiği için sırayla denenir
 ADRES_BICIMLERI = [
-    (GOOGLE_ADRES + "/search", {"tfu": GOOGLE_TFU, "hl": "en"}),             # İngilizce arayüz
-    (GOOGLE_ADRES, {"tfu": GOOGLE_TFU, "hl": "en"}),
-    (GOOGLE_ADRES + "/search", {"tfu": GOOGLE_TFU, "hl": "en", "gl": "TR"}),
-    (GOOGLE_ADRES + "/search", {"tfu": GOOGLE_TFU, "gl": "TR"}),             # Türkçe arayüz
+    (GOOGLE_ADRES, {"tfu": GOOGLE_TFU}),                    # Türkiye'deki bilgisayardan doğrulanan biçim
+    (GOOGLE_ADRES + "/search", {"tfu": GOOGLE_TFU}),
     (GOOGLE_ADRES, {}),
+    (GOOGLE_ADRES + "/search", {"tfu": GOOGLE_TFU, "hl": "en"}),             # İngilizce arayüz
+    (GOOGLE_ADRES + "/search", {"tfu": GOOGLE_TFU, "gl": "TR"}),
 ]
 CALISAN_BICIM = 0                 # En son işe yarayan biçimin sırası
 GOOGLE_ENGELLI = False            # Bu turda Google hiç sonuç vermediyse doğrulama denenmez
@@ -761,6 +768,39 @@ def pegasus_biletleri(rotalar, birim, saglik):
         saglik["bilet"] += len(biletler)
         sonuc[rota.get("id") or rota.get("ad")] = biletler
     return sonuc
+
+
+YEREL_DOSYA = KOK / "yerel_google.json"   # Bilgisayardaki yerel tarayıcının depoya yazdığı sonuçlar
+YEREL_GECERLILIK_SAAT = 12                # Yerelde bulunan fiyat kaç saat geçerli sayılsın
+YEREL_UYARI_SAAT = 24                     # Bu kadar saat tarama gelmezse panelde uyarı
+
+
+def yerel_sonuclari(rotalar, pasaport):
+    """
+    v7: Kullanıcının bilgisayarındaki yerel tarayıcının bulduğu fiyatlar (rota id -> bilet listesi).
+    Eskimiş (12 saatten eski), tarihi geçmiş ya da rota ayarına artık uymayan fiyatlar alınmaz.
+    Dönen: (sonuçlar, dosyadaki genel bilgi)
+    """
+    veri = {}
+    try:
+        veri = json.loads(YEREL_DOSYA.read_text(encoding="utf-8"))
+    except Exception:
+        return {}, {}
+    simdi = datetime.now(timezone.utc)
+    rota_idleri = {r.get("id") or r.get("ad"): r for r in rotalar}
+    sonuc = {}
+    for rid, liste in (veri.get("rotalar") or {}).items():
+        rota = rota_idleri.get(rid)
+        if not rota:
+            continue
+        for bilet in liste:
+            try:
+                yas = (simdi - datetime.fromisoformat(bilet["gorulme"])).total_seconds() / 3600
+            except Exception:
+                continue
+            if yas <= YEREL_GECERLILIK_SAAT and bilet_uygun_mu(bilet, rota, pasaport):
+                sonuc.setdefault(rid, []).append(dict(bilet))
+    return sonuc, {k: v for k, v in veri.items() if k != "rotalar"}
 
 
 def fast_flights_hazirla():
@@ -1181,8 +1221,10 @@ def main():
     # 1) Google canlı taraması (zamanı geldiyse) - önce yapılır ki sonuçlar havuza katılsın
     google_turu = False
     google_sonuclari = {}
-    pegasus_saglik = {}
-    if rotalar:
+    yerel_acik = bool(ayarlar.get("yerel_google", False))
+    yerel_bilgi = {}
+    if rotalar and not yerel_acik:
+        # Yerel tarama kapalıysa bulutta Google denenir (bulut sunucusunda genelde sonuç vermiyor)
         onceki = durum.get("_google_son")
         google_tara(rotalar, birim, durum, google_ayar, pasaport)
         # Son Google turunda hiç sonuç alınamadıysa bu turda Google doğrulaması denenmez (zaman kaybı)
@@ -1192,23 +1234,33 @@ def main():
         # Bu turda ve son 2 günde Google'da bulunan tüm fiyatlar
         google_sonuclari = google_hafizasi(rotalar, durum, pasaport)
         print(f"Google hafızası: {sum(len(v) for v in google_sonuclari.values())} uygun canlı fiyat.")
-        # v7: Pegasus fiyat takvimi (bulut sunucusundan çalışan canlı kaynak)
-        pegasus_saglik.update({"zaman": datetime.now(timezone.utc).isoformat(), "istek": 0, "basarili": 0,
-                               "hata": 0, "bilet": 0, "son_hata": ""})
-        try:
-            for rid, liste in pegasus_biletleri(rotalar, birim, pegasus_saglik).items():
-                google_sonuclari.setdefault(rid, []).extend(liste)
-        except Exception as hata:
-            pegasus_saglik["son_hata"] = f"{type(hata).__name__}: {hata}"
-        print(f"Pegasus: {pegasus_saglik['istek']} istek, {pegasus_saglik['basarili']} yanıt, "
-              f"{pegasus_saglik['bilet']} tarih kombinasyonu" +
-              (f", hata: {pegasus_saglik['son_hata']}" if pegasus_saglik["son_hata"] else ""))
+    elif rotalar:
+        # v7: Google araması kullanıcının bilgisayarından yapılıyor (yerel_tarayici.pyw).
+        # Bulutta Google denenmez; doğrulama da yapılmaz (bulut sunucusundan Google sonuç vermiyor).
+        globals()["GOOGLE_ENGELLI"] = True
+        durum.pop("_google_saglik", None)
+        google_sonuclari, yerel_bilgi = yerel_sonuclari(rotalar, pasaport)
+        print(f"Yerel Google taraması: {sum(len(v) for v in google_sonuclari.values())} uygun fiyat "
+              f"(son tarama: {yerel_bilgi.get('zaman', 'yok')}, bilgisayar: {yerel_bilgi.get('bilgisayar', '?')})")
 
     # 2) Aviasales: tüm rotalar için ortak süre bütçesi
     bitis = baslangic + AVIASALES_SURE_BUTCESI
     sonuclar, hatalar, ozet = [], [], {}
     # v5: Google taraması hiç yanıt alamıyorsa panelde görünsün (eskiden sessizce atlanıyordu)
     saglik = durum.get("_google_saglik") or {}
+    if yerel_acik:
+        # v7: Yerel tarama uzun süredir yapılmadıysa haber ver (bilgisayar kapalı olabilir)
+        if not yerel_bilgi.get("zaman"):
+            hatalar.append("Yerel Google taraması henüz hiç sonuç göndermedi. Bilgisayarda panelden "
+                           "'Google'ı bu bilgisayardan tara' açık mı?")
+        else:
+            gecen = (datetime.now(timezone.utc) - datetime.fromisoformat(yerel_bilgi["zaman"])).total_seconds() / 3600
+            if gecen > YEREL_UYARI_SAAT:
+                hatalar.append(f"Yerel Google taraması {gecen:.0f} saattir yapılmadı (bilgisayar kapalı olabilir). "
+                               "Bu sürede sadece Aviasales'e bakılıyor.")
+            g = yerel_bilgi.get("google") or {}
+            if g.get("hata") and not g.get("bulunan") and g.get("sorgu", 0) >= 3:
+                hatalar.append(f"Yerel Google taraması fiyat bulamadı. Hata: {g.get('son_hata') or 'bilinmiyor'}")
     # v6: kütüphane hiç açılamadığında (sorgu = 0) da uyarı ver
     if saglik.get("hata") and not saglik.get("basarili"):
         hatalar.append(f"Google Flights taraması çalışmıyor ({saglik.get('sorgu', 0)} sorgu). "
@@ -1319,8 +1371,9 @@ def main():
     # Radar sonuçları: son 15 kampanyayı panelde göstermek için sakla
     radar_gecmis = (radar_listesi + (eski_sonuc.get("radar") or []))[:15]
     yeni_sonuc = {"rotalar": sonuclar, "hatalar": hatalar, "surum": SURUM, "radar": radar_gecmis,
-                  "kampanya": sorted(aktif_kampanya), "google": saglik, "pegasus": pegasus_saglik}
-    if {k: eski_sonuc.get(k) for k in ("rotalar", "hatalar", "surum", "radar", "kampanya", "google", "pegasus")} != yeni_sonuc:
+                  "kampanya": sorted(aktif_kampanya), "google": saglik,
+                  "yerel": {k: yerel_bilgi.get(k) for k in ("zaman", "bilgisayar", "google", "pegasus")} if yerel_acik else {}}
+    if {k: eski_sonuc.get(k) for k in ("rotalar", "hatalar", "surum", "radar", "kampanya", "google", "yerel")} != yeni_sonuc:
         # Sorgu sayıları her turda değişir; dosyayı sadece fiyatlar değişince yazıyoruz
         yeni_sonuc.update(guncelleme=simdi.isoformat(), ozet=ozet)
         json_yaz(SONUC_DOSYASI, yeni_sonuc)
