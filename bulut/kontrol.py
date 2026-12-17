@@ -486,9 +486,22 @@ class BosSayfa(ValueError):
     """Google'ın bazen döndürdüğü, uçuş verisi içermeyen kabuk sayfa (yeniden denenir)."""
 
 
+class KesfetSayfasi(BosSayfa):
+    """Arama sonucu yerine gelen 'keşfet' sayfası (başka adres biçimiyle yeniden denenir)."""
+
+
 SON_TANI = {}                     # Son okunan Google sayfasının özeti (google_tara tanı kaydına ekler)
 GOOGLE_ADRES = "https://www.google.com/travel/flights"
 GOOGLE_TFU = "EgQIABABIgA"        # Google'ın "tüm uçuşları ve fiyatları göster" koşulu (3.1.0'da eksik)
+# (adres, ek parametreler) — Google bulut sunucusuna bazen arama yerine keşfet sayfası verdiği için sırayla denenir
+ADRES_BICIMLERI = [
+    (GOOGLE_ADRES + "/search", {"tfu": GOOGLE_TFU, "gl": "TR"}),
+    (GOOGLE_ADRES + "/search", {"gl": "TR"}),
+    (GOOGLE_ADRES, {"tfu": GOOGLE_TFU, "gl": "TR"}),
+    (GOOGLE_ADRES + "/search", {"tfu": GOOGLE_TFU}),
+    (GOOGLE_ADRES, {}),
+]
+CALISAN_BICIM = 0                 # En son işe yarayan biçimin sırası
 
 
 def google_sayfasi_al(sorgu, deneme=3):
@@ -498,18 +511,31 @@ def google_sayfasi_al(sorgu, deneme=3):
     Dönen: (uçuş listesi, deneme sayısı)
     """
     from primp import Client
-    params = dict(sorgu.params())
-    params["tfu"] = GOOGLE_TFU
-    son_hata = None
-    for i in range(deneme):
-        istemci = Client(impersonate="chrome_145", impersonate_os="macos", referer=True, cookie_store=True)
-        yanit = istemci.get(GOOGLE_ADRES, params=params)
-        try:
-            return google_ucuslari_oku(yanit.text), i + 1
-        except BosSayfa as hata:
-            son_hata = hata
-            SON_TANI["durum_kodu"] = getattr(yanit, "status_code", None)
-            time.sleep(random.uniform(2, 4))
+    temel = dict(sorgu.params())
+    # Denenecek adres biçimleri (sırayla). Bulut sunucusu ABD'de olduğu için Google'a Türkiye bölgesi
+    # (gl=TR) de bildirilir; işe yarayan biçim hatırlanır ve sonraki sorgularda önce o denenir.
+    global CALISAN_BICIM
+    sira = sorted(range(len(ADRES_BICIMLERI)), key=lambda i: i != CALISAN_BICIM)
+    son_hata, deneme_sayisi = None, 0
+    for i in sira:
+        adres, ek = ADRES_BICIMLERI[i]
+        params = {**temel, **ek}
+        for _ in range(deneme):
+            deneme_sayisi += 1
+            istemci = Client(impersonate="chrome_145", impersonate_os="macos", referer=True, cookie_store=True)
+            yanit = istemci.get(adres, params=params)
+            try:
+                ucuslar = google_ucuslari_oku(yanit.text)
+                CALISAN_BICIM = i
+                SON_TANI["bicim"] = i
+                return ucuslar, deneme_sayisi
+            except KesfetSayfasi as hata:
+                son_hata = hata                            # Bu biçim işe yaramıyor: sıradaki biçime geç
+                break
+            except BosSayfa as hata:
+                son_hata = hata                            # Geçici boş sayfa: aynı biçimi tekrar dene
+                SON_TANI["durum_kodu"] = getattr(yanit, "status_code", None)
+                time.sleep(random.uniform(2, 4))
     raise son_hata
 
 
@@ -537,6 +563,12 @@ def google_ucuslari_oku(html):
         tani["hata_durumu"] = True
         return []                                          # Google: bu tarihte uçuş yok
     yuk = json.loads(veri)
+    if isinstance(yuk, list) and len(yuk) < 4:
+        # v7: Bulut sunucusu (ABD) bazen aramayı yok sayıp "keşfet" sayfası gönderiyor:
+        # veride uçuş bölümleri hiç yok. Bu "uçuş yok" DEĞİL, başka adres biçimiyle tekrar denenir.
+        tani["bolum_sayisi"] = len(yuk)
+        tani["veri_basi"] = veri[:200]
+        raise KesfetSayfasi("Google aramayı yok sayıp keşfet sayfası döndürdü")
     ucuslar = []
     for bolum in (2, 3):                                   # 2 = En iyi uçuşlar, 3 = Diğer uçuşlar
         try:
