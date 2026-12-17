@@ -17,7 +17,7 @@
           "donus": "2027-02-12",
           "havayolu": "PC",
           "aktarma": 0,
-          "kaynak": "Aviasales (fr)",
+          "kaynak": "Aviasales (de)",
           "link": "https://www.aviasales.com/search/ADB0502SKP12021?t=PC18018492001801846500000075ADBSKP18024540001802465700000075SKPADB_61cb7197a4262cd4cc2b12b3a890feda_8792&search_date=17122026&expected_price_uuid=01a283a8-fd49-8031-22f2-d39fb237c1f9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=kv2xvbksJtQ0gIwZ7MTFBw&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=5417",
           "kampanya": "Pegasus"
         },
@@ -47,7 +47,7 @@
           "donus": "2027-02-15",
           "havayolu": "VF",
           "aktarma": 1,
-          "kaynak": "Aviasales (fr)",
+          "kaynak": "Aviasales (de)",
           "link": "https://www.aviasales.com/search/ADB1102SJJ15021?t=VF18023316001802350200000430ADBSAWSJJ18026994001802760900000905SJJSAWADB_f44643688425698c9082ad55e7f0df21_12037&search_date=17122026&expected_price_uuid=01a28393-f3bd-8030-e996-d2108da73474&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=s1XBuFbbJ7gqwVarmNE-Rw&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=7416",
           "kampanya": "AJet"
         },
@@ -197,7 +197,7 @@
           "donus": "2027-01-05",
           "havayolu": "J2",
           "aktarma": 0,
-          "kaynak": "Aviasales (gb)",
+          "kaynak": "Aviasales (de)",
           "link": "https://www.aviasales.com/search/ADB0301BAK05011?t=J217989803001798994700000180ADBGYD17991411001799149500000200GYDADB_911fd03ea5fe3425ae2a7bcb16ecc7c7_29171&search_date=11122026&expected_price_uuid=01a264c8-517c-8031-6782-d941d275db47&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=10toh70KWRkw7CAW4aUpsA&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=18051",
           "kampanya": null
         }
@@ -414,7 +414,7 @@
       }
     ]
   },
-  "guncelleme": "2026-12-17T15:37:36.649940+00:00",
+  "guncelleme": "2026-12-17T15:46:00.429714+00:00",
   "ozet": {
     "b1948b1e": {
       "sorgu": 42,
