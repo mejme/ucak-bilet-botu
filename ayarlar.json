@@ -39,7 +39,7 @@
       "varis_modu": "dunya",
       "varis": "",
       "gidis_ilk": "2027-01-04",
-      "gidis_son": "2027-03-12",
+      "gidis_son": "2028-03-01",
       "tarih_modu": "kalis",
       "kalis_min": 3,
       "kalis_max": 7,
@@ -50,7 +50,7 @@
       "max_aktarma": 1,
       "max_ucus_saat": 8,
       "sadece_pasaport": true,
-      "esik": 5000,
+      "esik": 4000,
       "max_secenek": 10,
       "eposta_alicilari": [
         "Ben"
@@ -79,7 +79,7 @@
       "max_aktarma": 0,
       "max_ucus_saat": 0,
       "sadece_pasaport": false,
-      "esik": 6300,
+      "esik": 2000,
       "max_secenek": 10,
       "eposta_alicilari": [
         "Ben"
@@ -104,7 +104,7 @@
       "max_aktarma": 1,
       "max_ucus_saat": 7,
       "sadece_pasaport": true,
-      "esik": 6000,
+      "esik": 4000,
       "max_secenek": 10,
       "eposta_alicilari": [
         "Ben"
@@ -133,7 +133,7 @@
       "max_aktarma": 0,
       "max_ucus_saat": 0,
       "sadece_pasaport": false,
-      "esik": 8000,
+      "esik": 4000,
       "max_secenek": 10,
       "eposta_alicilari": [
         "Ben"
