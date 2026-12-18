@@ -356,17 +356,18 @@
     "VF|https://news.google.com/rss/articles/CBMirwFBVV95cUxOVklrcUVwZ3duTmVFSEtpVjdOTXgxX3FUM3NQNTlSbk9YdmNPU29WNjJ2dmJRdVlyVmFjNEhtZFMzNjVzaFRMWVlaUTd1RVRHZHZBeXRfaE1LNXdzNnZhZGh2LWZvS3VUdkNnbzNOV0tsY2lpYlpxT3VLQ1Fqd3ZtQXY3Mkk5N2pZSkh5ZjJyZXZnMDdqY3oxVDMwZ3hmMk9YTWNyZHJVNlhTN0twQVhV?oc=5": "2026-12-17T23:37:00.272799+00:00",
     "VF|https://news.google.com/rss/articles/CBMirgFBVV95cUxNSmVCbzk5WmM0RjlYdi1UNVF5YlNsNjVIaFFZV1E5X2dhUmN0Wll0TUc0T3B1X0JldGo3OTBkOGZ4R0NkUi1LbVFGbm9DOS1MakJ4NkhxTFhtODNfcFNJNWpYWEVwRHZ4MzJMd0tOZWJHNWplZ1RESUJCaHVnTHNzSV93V2I0b3hfck9zWDFRV2txVm1sbWhfME1GZ0FCUHY1elhrRjV3VS1BWV95bmfSAZwBQVVfeXFMTmtVSnFSQkFkY0tvTjhBdUJFYnkwOXN4OVBvSlh3dDBEbTNBazBOV1RUdl9keE13ekRzMkpDVGdGelFQeklwMm9ZVjVyT2lvZDlKdWZXUENScFBJSmdTZURwX2NEZ1VKZUp3aC1hU1VWb1VLQy02ZXMtSVl6bC13NVUxMmZ0TV9ia0hRM3RacUI2c1IxRWpDbTk1Q3Vn?oc=5": "2026-12-18T03:59:11.702998+00:00",
     "TK|https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUZzlQd2x4QTF4Q28zLWY0LWFKWWxCanZiZkVlQXdITmc3M0xkS0lTVzFtQV9hUjVnLWJVSU5qcGtKWXNFRHVZRUFDUWpGeVFoeTY5TVFaMXVHbldZV2JTNUk2cjI3QQ?oc=5": "2026-12-18T06:03:53.282761+00:00",
-    "VF|https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUZzlQd2x4QTF4Q28zLWY0LWFKWWxCanZiZkVlQXdITmc3M0xkS0lTVzFtQV9hUjVnLWJVSU5qcGtKWXNFRHVZRUFDUWpGeVFoeTY5TVFaMXVHbldZV2JTNUk2cjI3QQ?oc=5": "2026-12-18T06:03:53.282761+00:00"
+    "VF|https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUZzlQd2x4QTF4Q28zLWY0LWFKWWxCanZiZkVlQXdITmc3M0xkS0lTVzFtQV9hUjVnLWJVSU5qcGtKWXNFRHVZRUFDUWpGeVFoeTY5TVFaMXVHbldZV2JTNUk2cjI3QQ?oc=5": "2026-12-18T06:03:53.282761+00:00",
+    "VF|https://news.google.com/rss/articles/CBMilgFBVV95cUxOZk5sMmtMU0JrUjN4Mm1IRmsxRHRsUFZpM1hPcGhPSUlNcmFvWHBYeDBURDRDLWlQNWZPMHgzSVp4MzV5OTZPOHpjdTJkWHRiS2l2UG41cGgtUDYza21EVHU5ZXJVdWtnN19KZzlQNTJicmZBekNqekZFVlYzRUNtQW40YUMyYlVmd240Nm83S0ZSY3V3d2c?oc=5": "2026-12-18T07:54:30.665212+00:00"
   },
-  "_radar_son": "2026-12-18T06:58:22.769234+00:00",
+  "_radar_son": "2026-12-18T07:54:30.665212+00:00",
   "_istatistik": {
-    "tur": 44,
+    "tur": 46,
     "kaynak": {
-      "Google Flights": 44
+      "Google Flights": 46
     }
   },
   "_google_saglik": {
-    "zaman": "2026-12-18T06:58:24.550169+00:00",
+    "zaman": "2026-12-18T07:54:32.624482+00:00",
     "sorgu": 3,
     "basarili": 0,
     "bulunan": 0,
@@ -376,28 +377,28 @@
       {
         "rota": "58b8057f",
         "tarih": "2027-01-08>2027-01-10",
-        "boyut": 1899114,
+        "boyut": 1928596,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"ldkka_akH-Gr5LcPtuqggQE\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"ueYka527MfektvkPhKef8AQ\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       },
       {
         "rota": "58b8057f",
         "tarih": "2027-01-15>2027-01-17",
-        "boyut": 1909730,
+        "boyut": 1910035,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"mNkka6GDOYim5LcP-sTTgQg\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"0eYka-m9F-HQy-8Prtu5iA8\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       },
       {
         "rota": "58b8057f",
         "tarih": "2027-01-22>2027-01-24",
-        "boyut": 1909939,
+        "boyut": 1899050,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"o9kka43gOuqA5LcPiuK1oAs\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"3-Yka5y3I_m4y-8P9_Kv8AI\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       }
     ]
@@ -707,7 +708,7 @@
       }
     }
   },
-  "_google_son": "2026-12-18T06:58:24.550169+00:00",
+  "_google_son": "2026-12-18T07:54:32.624482+00:00",
   "58b8057f:IST": {
     "fiyat": 2802.0,
     "zaman": "2026-12-17T20:49:06.743026+00:00"
