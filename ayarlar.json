@@ -270,5 +270,7 @@
   "kampanya_sure_saat": 48,
   "kampanya_google_aralik_dk": 10,
   "kampanya_google_sorgu": 30,
-  "radar_tekrar_gun": 5
+  "radar_tekrar_gun": 5,
+  "yerel_google": true,
+  "yerel_aralik_saat": 2
 }
