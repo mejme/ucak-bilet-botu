@@ -5,6 +5,11 @@ UÇAK BİLETİ KONTROL BOTU - BULUT TARAFI (v5)
 GitHub Actions üzerinde her 10 dakikada bir çalışır (PC kapalı olsa bile).
 Yapay zeka KULLANMAZ, tamamen ÜCRETSİZ kaynaklarla çalışır.
 
+v8 – KALKIŞ SAATİ FİLTRESİ (rota ayarı, isteğe bağlı):
+  - Gidiş ve dönüş için ayrı "en erken / en geç kalkış saati". "17-19 arası" = 17:00-18:59 arası kalkan,
+    "en geç 17" = 17:00'den önce kalkan uçuşlar. Google'a sorguda gönderilir (dönüş saati de dahil),
+    Aviasales sonuçları bilet saatine göre süzülür; saati bilinmeyen bilet filtre açıkken elenir.
+
 v7 – YEREL GOOGLE TARAMASI:
   - Google Flights, GitHub (ABD veri merkezi) sunucularından gelen aramalara arama sonucu yerine boş
     "keşfet" sayfası veriyor (testte 5 farklı adres biçimiyle denendi). Aynı arama evdeki bilgisayardan çalışıyor.
@@ -75,7 +80,7 @@ import requests
 
 import radar   # Kampanya radarı (aynı klasördeki radar.py)
 
-SURUM = 7   # Panel buna bakarak buluttaki kodun güncel olup olmadığını anlar
+SURUM = 8   # Panel buna bakarak buluttaki kodun güncel olup olmadığını anlar
 
 # ---------------------------------------------------------------------------
 # DOSYA YOLLARI
@@ -465,8 +470,71 @@ def bilet_uygun_mu(bilet, rota, pasaport_ulkeleri):
     return _ortak_filtreler(bilet, rota, pasaport_ulkeleri, tek)
 
 
+def saat_araligi(deger):
+    """Paneldeki saat aralığı [en_erken, en_gec] (saat, None = sınır yok). Sınır yoksa None döner."""
+    if not deger or not isinstance(deger, (list, tuple)) or len(deger) != 2:
+        return None
+    bas, son = (None if d in (None, "") else int(d) for d in deger)
+    if bas is None and son is None:
+        return None
+    return bas, son
+
+
+def filtre_imza(rota):
+    """Google sorgusunda kullanılan saat filtresinin kısa özeti (ayar değişince eski sonuçlar geçersiz olsun)."""
+    if not rota.get("saat_filtresi"):
+        return ""
+    return f"{saat_araligi(rota.get('gidis_saat'))}|{saat_araligi(rota.get('donus_saat'))}"
+
+
+def _kalkis_dakikasi(deger):
+    """'2027-06-04T06:00:00+03:00' veya '06:00' -> 360 (gece yarısından dakika). Saat yoksa None."""
+    metin = str(deger or "")
+    if "T" in metin:
+        metin = metin.split("T", 1)[1]
+    elif len(metin) > 5:
+        return None                                   # Sadece tarih ("2027-06-04"): saat bilinmiyor
+    try:
+        saat, dakika = metin[:5].split(":")
+        return int(saat) * 60 + int(dakika)
+    except ValueError:
+        return None
+
+
+def _aralikta_mi(dakika, aralik):
+    """'17-19 arası' = 17:00 ile 18:59 arası; 'en geç 17' = 17:00'den önce (Google'ın saat kuralıyla aynı)."""
+    bas, son = aralik
+    if dakika is None:
+        return False                                  # Saati bilinmeyen bilet filtreden geçemez
+    return (bas is None or dakika >= bas * 60) and (son is None or dakika < son * 60)
+
+
+def saat_filtresine_uyar_mi(bilet, rota, tek):
+    """
+    v8: Gidiş / dönüş kalkış saati filtresi (rota ayarında açıksa).
+    - Aviasales: saat, bilet tarihinin içinde yazar (sadece tarih varsa bilet elenir).
+    - Google: gidiş saati okunur; dönüş saatini Google zaten sorguda filtreler (filtre_imza ile kontrol).
+    """
+    if not rota.get("saat_filtresi"):
+        return True
+    gs, ds = saat_araligi(rota.get("gidis_saat")), saat_araligi(rota.get("donus_saat"))
+    google = str(bilet.get("kaynak", "")).startswith("Google")
+    if google and bilet.get("filtre_imza", "") != filtre_imza(rota):
+        return False                                  # Filtre değişmeden önce taranmış eski Google sonucu
+    if gs:
+        dakika = _kalkis_dakikasi(bilet.get("kalkis_saati") if google else bilet.get("departure_at"))
+        if not _aralikta_mi(dakika, gs):
+            return False
+    if ds and not tek and not google:
+        if not _aralikta_mi(_kalkis_dakikasi(bilet.get("return_at")), ds):
+            return False
+    return True
+
+
 def _ortak_filtreler(bilet, rota, pasaport_ulkeleri, tek):
-    """Aktarma, uçuş süresi ve pasaport filtreleri (tek yön ve gidiş-dönüş için ortak)."""
+    """Aktarma, uçuş süresi, pasaport ve (v8) kalkış saati filtreleri (tek yön ve gidiş-dönüş için ortak)."""
+    if not saat_filtresine_uyar_mi(bilet, rota, tek):
+        return False
     en_fazla = int(rota.get("max_aktarma", 9))
     if int(bilet.get("transfers") or 0) > en_fazla:
         return False
@@ -622,11 +690,23 @@ def google_sorgu(kalkis, varis, gidis, donus, rota, birim):
     en_fazla = int(rota.get("max_aktarma", 9))
     aktarma = None if en_fazla >= 9 else en_fazla
     havayollari = list(rota.get("havayollari") or []) or None     # Havayolu filtresi Google'a da gider
+    def saat_ayari(aralik):
+        """v8: Panel aralığı -> Google parametreleri. Google 'en geç 16' = 16:59'a kadar sayar,
+        bu yüzden 'en geç 17' (17:00'den önce) için 16 gönderilir."""
+        if not (rota.get("saat_filtresi") and aralik):
+            return {}
+        bas, son = aralik
+        ayar = {}
+        if bas is not None:
+            ayar["earliest_departure_hour"] = max(0, min(23, bas))
+        if son is not None:
+            ayar["latest_departure_hour"] = max(0, min(23, son - 1))
+        return ayar
     bacaklar = [FlightQuery(date=gidis, from_airport=kalkis, to_airport=varis, max_stops=aktarma,
-                            airlines=havayollari)]
+                            airlines=havayollari, **saat_ayari(saat_araligi(rota.get("gidis_saat"))))]
     if donus:
         bacaklar.append(FlightQuery(date=donus, from_airport=varis, to_airport=kalkis, max_stops=aktarma,
-                                    airlines=havayollari))
+                                    airlines=havayollari, **saat_ayari(saat_araligi(rota.get("donus_saat")))))
     sorgu = create_query(flights=bacaklar, trip="round-trip" if donus else "one-way", seat="economy",
                          passengers=Passengers(adults=1), language="tr", currency=birim)
     tum, deneme = google_sayfasi_al(sorgu)
@@ -664,7 +744,7 @@ def google_kombinasyonlari(rota):
         if tek_yon(rota):                                        # Tek yön: sadece gidiş tarihleri
             sahte = {"departure_at": g.isoformat(), "return_at": None, "transfers": 0, "duration_to": 1,
                      "airline": next(iter(rota.get("havayollari") or []), "")}
-            if bilet_uygun_mu(sahte, dict(rota, max_ucus_saat=0, sadece_pasaport=False), set()):
+            if bilet_uygun_mu(sahte, dict(rota, max_ucus_saat=0, sadece_pasaport=False, saat_filtresi=False), set()):
                 tarihler.append((g.isoformat(), None))
             g += timedelta(days=1)
             continue
@@ -673,7 +753,7 @@ def google_kombinasyonlari(rota):
             sahte = {"departure_at": g.isoformat(), "return_at": d.isoformat(), "transfers": 0,
                      "return_transfers": 0, "duration_to": 1,
                      "airline": next(iter(rota.get("havayollari") or []), "")}
-            kurallar = dict(rota, max_ucus_saat=0, sadece_pasaport=False)   # Bu filtreler sonuçta uygulanır
+            kurallar = dict(rota, max_ucus_saat=0, sadece_pasaport=False, saat_filtresi=False)   # Bunlar sonuçta uygulanır
             if bilet_uygun_mu(sahte, kurallar, set()):
                 tarihler.append((g.isoformat(), d.isoformat()))
         g += timedelta(days=1)
@@ -896,6 +976,7 @@ def google_tara(rotalar, birim, durum, ayarlar, pasaport):
                 "transfers": ucus["aktarma"], "return_transfers": ucus["aktarma"] if donus else 0,
                 "duration_to": ucus["sure"], "kalkis_saati": ucus["kalkis_saati"],
                 "link": link, "kaynak": "Google Flights", "gorulme": simdi.isoformat(),
+                "filtre_imza": filtre_imza(rota),          # v8: hangi saat filtresiyle tarandı
             }
         if ust_uste_hata >= 3:
             break
@@ -1198,7 +1279,7 @@ def main():
 
     if TEST_MODU:
         ok = bildir(ayarlar, "Test bildirimi ✅",
-                    "Uçak bileti botun çalışıyor (v7). Ucuz bilet bulunca buraya mesaj gelecek. 🎉")
+                    "Uçak bileti botun çalışıyor (v8). Ucuz bilet bulunca buraya mesaj gelecek. 🎉")
         print("Test bildirimi gönderildi." if ok else "Test bildirimi gönderilemedi!")
         return
     if not TP_TOKEN:
