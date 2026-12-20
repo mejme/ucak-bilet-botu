@@ -32,31 +32,6 @@
       "havayollari": []
     },
     {
-      "id": "b1948b1e",
-      "ad": "ADB ⇄ Tüm dünya",
-      "aktif": true,
-      "kalkis": "ADB",
-      "varis_modu": "dunya",
-      "varis": "",
-      "gidis_ilk": "2027-01-04",
-      "gidis_son": "2028-03-01",
-      "tarih_modu": "kalis",
-      "kalis_min": 3,
-      "kalis_max": 7,
-      "gidis_gunleri": [],
-      "donus_gunleri": [],
-      "yolculuk": "gidis_donus",
-      "havayollari": [],
-      "max_aktarma": 1,
-      "max_ucus_saat": 8,
-      "sadece_pasaport": true,
-      "esik": 4000,
-      "max_secenek": 10,
-      "eposta_alicilari": [
-        "Ben"
-      ]
-    },
-    {
       "id": "58b8057f",
       "ad": "karım istanbul",
       "aktif": true,
@@ -133,10 +108,19 @@
       "max_aktarma": 0,
       "max_ucus_saat": 0,
       "sadece_pasaport": false,
-      "esik": 4000,
+      "esik": 3000,
       "max_secenek": 10,
       "eposta_alicilari": [
         "Ben"
+      ],
+      "saat_filtresi": true,
+      "gidis_saat": [
+        17,
+        21
+      ],
+      "donus_saat": [
+        21,
+        23
       ]
     }
   ],
