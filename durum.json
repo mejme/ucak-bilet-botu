@@ -445,76 +445,148 @@
     "VF|https://news.google.com/rss/articles/CBMipwFBVV95cUxQZHhSbVZ2SnJ1U2N3NEtzeVU0eDh3T21BdnZBUlgyUTgzRkg5WGtabEo3ODQzQXk1ck42SW9vVkx3SDlOR2Y5U2s5c3M4ek9MeXN3bWRVb1ZGWXNYZ3Rvdk90T1JVUHo4aGFfYkgySzhacnZ6TTktN1BBM0UzV2ZBTkpWOXVxdXhXdlZuMFFwVFhDcXRsTFdSbXZFRlZub3RFdHJOMTJfaw?oc=5": "2026-12-19T21:33:00.972767+00:00",
     "PC|https://news.google.com/rss/articles/CBMipgFBVV95cUxNWmVKQXZWYS1hWlpyZF9tbTF0Zm83dUdMOHRQY2hnU3JaZGJfdUZadkpLSzNsbTBYNU9WclBELXo5LTBLZl9PVDZSZDBXRnhaQlh2bHUwVUMwaDJFSk9ueFMtbm5kZkhCcGhHNlRfMGU2TFRvQm1WZlp2RU10eFpWNUFfVHVsYmU3SVlaQ2RyNkVKemxyZllCSVE0MmpfeEtDTDMwaEN3?oc=5": "2026-12-20T00:30:32.837367+00:00"
   },
-  "_radar_son": "2026-12-20T05:12:10.042121+00:00",
+  "_radar_son": "2026-12-20T05:48:58.507662+00:00",
   "_istatistik": {
-    "tur": 198,
+    "tur": 200,
     "kaynak": {
-      "Google Flights": 190,
+      "Google Flights": 192,
       "Aviasales": 8
     }
   },
   "_google_saglik": {
-    "zaman": "2026-12-20T05:12:12.236608+00:00",
-    "sorgu": 6,
-    "basarili": 1,
-    "bulunan": 0,
-    "hata": 5,
+    "zaman": "2026-12-20T05:49:00.388926+00:00",
+    "sorgu": 17,
+    "basarili": 13,
+    "bulunan": 7,
+    "hata": 4,
     "son_hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü",
     "tani": [
       {
         "rota": "58b8057f",
-        "tarih": "2027-01-08>2027-01-10",
-        "boyut": 1910816,
-        "veri": true,
-        "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"uGMna--oCZa4-eUPhfHYgAs\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
-        "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
-      },
-      {
-        "rota": "58b8057f",
-        "tarih": "2027-01-15>2027-01-17",
-        "boyut": 1911033,
-        "veri": true,
-        "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"vGMna92PAvnw2O8PwdPUoAs\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
-        "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
-      },
-      {
-        "rota": "58b8057f",
-        "tarih": "2027-01-22>2027-01-24",
-        "boyut": 1947056,
+        "tarih": "2027-02-12>2027-02-14",
+        "boyut": 1963838,
         "veri": true,
         "hata_durumu": true,
-        "bicim": 2,
+        "bicim": 0,
+        "deneme": 2,
+        "toplam_ucus": 0,
+        "uygun_ucus": 0
+      },
+      {
+        "rota": "58b8057f",
+        "tarih": "2027-02-19>2027-02-21",
+        "boyut": 2421766,
+        "veri": true,
+        "b2": 3,
+        "b3": 11,
+        "bicim": 0,
+        "deneme": 1,
+        "toplam_ucus": 14,
+        "uygun_ucus": 14
+      },
+      {
+        "rota": "58b8057f",
+        "tarih": "2027-02-26>2027-02-28",
+        "boyut": 1964165,
+        "veri": true,
+        "hata_durumu": true,
+        "bicim": 1,
         "deneme": 3,
         "toplam_ucus": 0,
         "uygun_ucus": 0
       },
       {
         "rota": "58b8057f",
-        "tarih": "2027-01-29>2027-01-31",
-        "boyut": 1899911,
+        "tarih": "2027-03-05>2027-03-07",
+        "boyut": 2533376,
         "veri": true,
-        "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"x2Mna_6tCvzSj8oPvrm0uAQ\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
-        "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
+        "b2": 3,
+        "b3": 14,
+        "bicim": 4,
+        "deneme": 6,
+        "toplam_ucus": 17,
+        "uygun_ucus": 17
       },
       {
         "rota": "58b8057f",
-        "tarih": "2027-02-05>2027-02-07",
-        "boyut": 1899988,
+        "tarih": "2027-03-12>2027-03-14",
+        "boyut": 2543682,
+        "veri": true,
+        "b2": 3,
+        "b3": 14,
+        "bicim": 4,
+        "deneme": 3,
+        "toplam_ucus": 17,
+        "uygun_ucus": 17
+      },
+      {
+        "rota": "8d43b97a",
+        "tarih": "2027-02-26>2027-02-28",
+        "boyut": 1947088,
+        "veri": true,
+        "hata_durumu": true,
+        "bicim": 1,
+        "deneme": 4,
+        "toplam_ucus": 0,
+        "uygun_ucus": 0
+      },
+      {
+        "rota": "8d43b97a",
+        "tarih": "2027-03-05>2027-03-07",
+        "boyut": 2121134,
+        "veri": true,
+        "b2": 0,
+        "b3": 3,
+        "bicim": 4,
+        "deneme": 6,
+        "toplam_ucus": 3,
+        "uygun_ucus": 3
+      },
+      {
+        "rota": "8d43b97a",
+        "tarih": "2027-03-12>2027-03-14",
+        "boyut": 1474934,
+        "veri": false,
+        "baslik": "Google Flights",
+        "durum_kodu": 200,
+        "hata": "BosSayfa: Google boş/eksik sayfa döndürdü"
+      },
+      {
+        "rota": "8d43b97a",
+        "tarih": "2027-03-19>2027-03-21",
+        "boyut": 1958189,
+        "veri": true,
+        "hata_durumu": true,
+        "bicim": 0,
+        "deneme": 2,
+        "toplam_ucus": 0,
+        "uygun_ucus": 0
+      },
+      {
+        "rota": "8d43b97a",
+        "tarih": "2027-03-26>2027-03-28",
+        "boyut": 1899602,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"12Mna_jjGt2mj8oPmd-NwAY\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"xWwna9ZFxufwsA_Bv8PYCw\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       },
       {
-        "rota": "58b8057f",
-        "tarih": "2027-02-12>2027-02-14",
-        "boyut": 1900194,
+        "rota": "8d43b97a",
+        "tarih": "2027-04-02>2027-04-04",
+        "boyut": 1972282,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"2mMna83WH_nw2O8PwdPUoAs\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"x2wna4q5L-Ky3ugP1biqqQU\"],[[18,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[[[[[\"2027-01-01\",\"2027-01-07\",null,null,null,null,null,null,null,nul",
+        "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
+      },
+      {
+        "rota": "8d43b97a",
+        "tarih": "2027-04-09>2027-04-11",
+        "boyut": 1918536,
+        "veri": true,
+        "bolum_sayisi": 2,
+        "veri_basi": "[[null,null,0,\"zGwna6PvDIDFtvkP1Pef6Ao\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       }
     ]
@@ -561,26 +633,26 @@
   ],
   "_google_isaret": {
     "58b8057f": 0,
-    "8d43b97a": 6
+    "8d43b97a": 21
   },
   "_google_bulunan": {
     "58b8057f": {
-      "ADB|SAW|2027-01-15|2027-01-17": {
+      "ADB|SAW|2027-01-08|2027-01-10": {
         "origin": "ADB",
         "destination": "SAW",
         "origin_airport": "ADB",
         "destination_airport": "SAW",
         "price": 2800.0,
         "airline": "AJet",
-        "departure_at": "2027-01-15",
-        "return_at": "2027-01-17",
+        "departure_at": "2027-01-08",
+        "return_at": "2027-01-10",
         "transfers": 0,
         "return_transfers": 0,
         "duration_to": 80,
         "kalkis_saati": "11:00",
-        "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMTUoAGoFEgNBREJyBRIDU0FXGhwSCjIwMjctMDEtMTcoAGoFEgNTQVdyBRIDQURCQgEBSAGYAQE=&hl=tr&curr=TRY&tfu=EgQIABABIgA",
+        "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMDgoAGoFEgNBREJyBRIDU0FXGhwSCjIwMjctMDEtMTAoAGoFEgNTQVdyBRIDQURCQgEBSAGYAQE=&hl=tr&curr=TRY&tfu=EgQIABABIgA",
         "kaynak": "Google Flights",
-        "gorulme": "2026-12-19T23:01:28.547520+00:00",
+        "gorulme": "2026-12-20T05:49:00.388926+00:00",
         "filtre_imza": ""
       },
       "ADB|SAW|2027-02-19|2027-02-21": {
@@ -598,7 +670,7 @@
         "kalkis_saati": "07:40",
         "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMTkoAGoFEgNBREJyBRIDU0FXGhwSCjIwMjctMDItMjEoAGoFEgNTQVdyBRIDQURCQgEBSAGYAQE=&hl=tr&curr=TRY&tfu=EgQIABABIgA",
         "kaynak": "Google Flights",
-        "gorulme": "2026-12-19T19:06:04.135041+00:00",
+        "gorulme": "2026-12-20T05:49:00.388926+00:00",
         "filtre_imza": ""
       },
       "ADB|SAW|2027-03-05|2027-03-07": {
@@ -616,7 +688,25 @@
         "kalkis_saati": "04:10",
         "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMDUoAGoFEgNBREJyBRIDU0FXGhwSCjIwMjctMDMtMDcoAGoFEgNTQVdyBRIDQURCQgEBSAGYAQE=&hl=tr&curr=TRY&tfu=EgQIABABIgA",
         "kaynak": "Google Flights",
-        "gorulme": "2026-12-19T23:01:28.547520+00:00",
+        "gorulme": "2026-12-20T05:49:00.388926+00:00",
+        "filtre_imza": ""
+      },
+      "ADB|SAW|2027-03-12|2027-03-14": {
+        "origin": "ADB",
+        "destination": "SAW",
+        "origin_airport": "ADB",
+        "destination_airport": "SAW",
+        "price": 3600.0,
+        "airline": "AJet",
+        "departure_at": "2027-03-12",
+        "return_at": "2027-03-14",
+        "transfers": 0,
+        "return_transfers": 0,
+        "duration_to": 80,
+        "kalkis_saati": "04:10",
+        "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMTIoAGoFEgNBREJyBRIDU0FXGhwSCjIwMjctMDMtMTQoAGoFEgNTQVdyBRIDQURCQgEBSAGYAQE=&hl=tr&curr=TRY&tfu=EgQIABABIgA",
+        "kaynak": "Google Flights",
+        "gorulme": "2026-12-20T05:49:00.388926+00:00",
         "filtre_imza": ""
       },
       "ADB|SAW|2027-01-29|2027-01-31": {
@@ -634,28 +724,29 @@
         "kalkis_saati": "05:15",
         "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMjkoAGoFEgNBREJyBRIDU0FXGhwSCjIwMjctMDEtMzEoAGoFEgNTQVdyBRIDQURCQgEBSAGYAQE=&hl=tr&curr=TRY&tfu=EgQIABABIgA",
         "kaynak": "Google Flights",
-        "gorulme": "2026-12-19T23:57:24.774489+00:00",
+        "gorulme": "2026-12-20T05:49:00.388926+00:00",
+        "filtre_imza": ""
+      },
+      "ADB|SAW|2027-01-22|2027-01-24": {
+        "origin": "ADB",
+        "destination": "SAW",
+        "origin_airport": "ADB",
+        "destination_airport": "SAW",
+        "price": 4020.0,
+        "airline": "Pegasus",
+        "departure_at": "2027-01-22",
+        "return_at": "2027-01-24",
+        "transfers": 0,
+        "return_transfers": 0,
+        "duration_to": 70,
+        "kalkis_saati": "13:55",
+        "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMjIoAGoFEgNBREJyBRIDU0FXGhwSCjIwMjctMDEtMjQoAGoFEgNTQVdyBRIDQURCQgEBSAGYAQE=&hl=tr&curr=TRY&tfu=EgQIABABIgA",
+        "kaynak": "Google Flights",
+        "gorulme": "2026-12-20T05:49:00.388926+00:00",
         "filtre_imza": ""
       }
     },
     "8d43b97a": {
-      "ADB|GZT|2027-02-26|2027-02-28": {
-        "origin": "ADB",
-        "destination": "GZT",
-        "origin_airport": "ADB",
-        "destination_airport": "GZT",
-        "price": 4007.0,
-        "airline": "Pegasus",
-        "departure_at": "2027-02-26",
-        "return_at": "2027-02-28",
-        "transfers": 0,
-        "return_transfers": 0,
-        "duration_to": 100,
-        "kalkis_saati": "07:25",
-        "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjYoAGoFEgNBREJyBRIDR1pUGhwSCjIwMjctMDItMjgoAGoFEgNHWlRyBRIDQURCQgEBSAGYAQE=&hl=tr&curr=TRY&tfu=EgQIABABIgA",
-        "kaynak": "Google Flights",
-        "gorulme": "2026-12-19T04:54:44.201219+00:00"
-      },
       "ADB|GZT|2027-04-30|2027-05-02": {
         "origin": "ADB",
         "destination": "GZT",
@@ -707,23 +798,6 @@
         "kaynak": "Google Flights",
         "gorulme": "2026-12-19T19:06:04.135041+00:00",
         "filtre_imza": ""
-      },
-      "ADB|GZT|2027-03-19|2027-03-21": {
-        "origin": "ADB",
-        "destination": "GZT",
-        "origin_airport": "ADB",
-        "destination_airport": "GZT",
-        "price": 4919.0,
-        "airline": "Pegasus",
-        "departure_at": "2027-03-19",
-        "return_at": "2027-03-21",
-        "transfers": 0,
-        "return_transfers": 0,
-        "duration_to": 100,
-        "kalkis_saati": "07:25",
-        "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMTkoAGoFEgNBREJyBRIDR1pUGhwSCjIwMjctMDMtMjEoAGoFEgNHWlRyBRIDQURCQgEBSAGYAQE=&hl=tr&curr=TRY&tfu=EgQIABABIgA",
-        "kaynak": "Google Flights",
-        "gorulme": "2026-12-19T08:44:47.956591+00:00"
       },
       "ADB|GZT|2027-05-07|2027-05-09": {
         "origin": "ADB",
@@ -867,7 +941,7 @@
         "destination": "GZT",
         "origin_airport": "ADB",
         "destination_airport": "GZT",
-        "price": 9366.0,
+        "price": 9360.0,
         "airline": "Pegasus",
         "departure_at": "2027-03-05",
         "return_at": "2027-03-07",
@@ -877,7 +951,8 @@
         "kalkis_saati": "07:25",
         "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMDUoAGoFEgNBREJyBRIDR1pUGhwSCjIwMjctMDMtMDcoAGoFEgNHWlRyBRIDQURCQgEBSAGYAQE=&hl=tr&curr=TRY&tfu=EgQIABABIgA",
         "kaynak": "Google Flights",
-        "gorulme": "2026-12-19T08:44:47.956591+00:00"
+        "gorulme": "2026-12-20T05:49:00.388926+00:00",
+        "filtre_imza": ""
       },
       "ADB|GZT|2027-05-14|2027-05-16": {
         "origin": "ADB",
@@ -898,5 +973,5 @@
       }
     }
   },
-  "_google_son": "2026-12-20T05:12:12.236608+00:00"
+  "_google_son": "2026-12-20T05:49:00.388926+00:00"
 }
