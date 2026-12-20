@@ -338,7 +338,7 @@
     "PC"
   ],
   "google": {
-    "zaman": "2026-12-20T17:30:08.450800+00:00",
+    "zaman": "2026-12-20T18:10:18.636354+00:00",
     "sorgu": 3,
     "basarili": 0,
     "bulunan": 0,
@@ -348,34 +348,34 @@
       {
         "rota": "58b8057f",
         "tarih": "2027-01-08>2027-01-10",
-        "boyut": 1911218,
+        "boyut": 1897917,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"pRAoa8T_JcPWj8oPuvLGuAQ\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"Fhooa56bKYim5LcP-sTTgQg\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       },
       {
         "rota": "58b8057f",
         "tarih": "2027-01-15>2027-01-17",
-        "boyut": 1899830,
+        "boyut": 1898155,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"sRAoa826H8PWj8oPuvLGuAQ\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"HBooa-b9M6D-5LcP1d7o6Qc\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       },
       {
         "rota": "58b8057f",
         "tarih": "2027-01-22>2027-01-24",
-        "boyut": 1899965,
+        "boyut": 1898151,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"tRAoa4vEEf6tr8oPia3ekAI\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"IBooa7HbONar5LcPgJTxkQQ\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       }
     ]
   },
   "yerel": {
-    "zaman": "2026-12-20T15:53:34.088511+00:00",
+    "zaman": "2026-12-20T17:57:26.717939+00:00",
     "bilgisayar": "MehmetMSI",
     "google": {
       "sorgu": 69,
@@ -391,7 +391,7 @@
       "son_hata": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
     }
   },
-  "guncelleme": "2026-12-20T17:30:06.115327+00:00",
+  "guncelleme": "2026-12-20T18:10:16.974105+00:00",
   "ozet": {
     "58b8057f": {
       "sorgu": 84,
@@ -399,7 +399,7 @@
     },
     "fdee3fa4": {
       "sorgu": 28,
-      "incelenen": 9398
+      "incelenen": 9400
     },
     "8d43b97a": {
       "sorgu": 420,
