@@ -338,7 +338,7 @@
     "PC"
   ],
   "google": {
-    "zaman": "2026-12-20T10:56:36.061183+00:00",
+    "zaman": "2026-12-20T11:22:04.792615+00:00",
     "sorgu": 3,
     "basarili": 0,
     "bulunan": 0,
@@ -348,28 +348,28 @@
       {
         "rota": "58b8057f",
         "tarih": "2027-01-08>2027-01-10",
-        "boyut": 1898489,
+        "boyut": 1899101,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"abQna_a2CMbn8LAPwb_D2As\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"Y7ona-qOMeqA5LcPiuK1oAs\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       },
       {
         "rota": "58b8057f",
         "tarih": "2027-01-15>2027-01-17",
-        "boyut": 1898545,
+        "boyut": 1899341,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"bbQna-27A8bn8LAPwb_D2As\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"Zrona42vKtar5LcPgJTxkQQ\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       },
       {
         "rota": "58b8057f",
         "tarih": "2027-01-22>2027-01-24",
-        "boyut": 1898817,
+        "boyut": 1899099,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"eLQna6LTO9uW3ugPybyZ0QI\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"arona7WGGIim5LcP-sTTgQg\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       }
     ]
@@ -391,7 +391,7 @@
       "son_hata": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
     }
   },
-  "guncelleme": "2026-12-20T10:56:34.071767+00:00",
+  "guncelleme": "2026-12-20T11:22:04.792577+00:00",
   "ozet": {
     "58b8057f": {
       "sorgu": 84,
@@ -399,7 +399,7 @@
     },
     "fdee3fa4": {
       "sorgu": 28,
-      "incelenen": 9526
+      "incelenen": 9421
     },
     "8d43b97a": {
       "sorgu": 420,
