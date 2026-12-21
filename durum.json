@@ -513,87 +513,89 @@
     "PC|https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYnFNaFFHNXNUZXBDelpORmZXa2tQSWdvRVc4NHFWTm5udzd0b2ZDdzFpbzNTajBUclJxMjAzdXJiUXAwWG1MQ3BGQW55U3M2Q0xTd3dpSU5CamJxV1p0TUVhUWxOQTVicnh5MGhYNFl6ekp4VXMta0Z6WHV6dzB1NlRMVnFuTllyOTIydlVlY09KaHVtbnp3SFd4NlY3LXFtNmw2dVBVYWFmX0J1M25HemhlZC1LeEpmVDZuaWNBMTVFUDZaTGZJdUFjS09VSU9qR09BQ0F6OA?oc=5": "2026-12-21T21:22:32.121045+00:00",
     "PC|https://news.google.com/rss/articles/CBMifkFVX3lxTFBEaGhXUFhwS2dMbWUtNTdfM1RIaE45OUhmd2xaR2Q3SUUzdjhDbGhhZ3RqSENaSWs4OUdxTXlDZDh6cGp3dmdxbDBkWm8wekN1bmJ4YzdYLUdQU29tUGl1a1l2NVFlX3RFNE40Zm1mVlZXeHExWnJtMUxQMG12dw?oc=5": "2026-12-21T22:42:37.425522+00:00"
   },
-  "_radar_son": "2026-12-21T22:42:37.425522+00:00",
+  "_radar_son": "2026-12-21T23:18:41.057126+00:00",
   "_istatistik": {
-    "tur": 303,
+    "tur": 305,
     "kaynak": {
-      "Google Flights": 295,
+      "Google Flights": 297,
       "Aviasales": 8
     }
   },
   "_google_saglik": {
-    "zaman": "2026-12-21T22:42:38.965067+00:00",
+    "zaman": "2026-12-21T23:18:43.048990+00:00",
     "sorgu": 7,
-    "basarili": 2,
+    "basarili": 3,
     "bulunan": 0,
-    "hata": 5,
+    "hata": 4,
     "son_hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü",
     "tani": [
       {
         "rota": "58b8057f",
         "tarih": "2027-01-08>2027-01-10",
-        "boyut": 1860028,
+        "boyut": 1851905,
         "veri": true,
         "hata_durumu": true,
-        "bicim": 1,
-        "deneme": 2,
+        "bicim": 3,
+        "deneme": 4,
         "toplam_ucus": 0,
         "uygun_ucus": 0
       },
       {
         "rota": "58b8057f",
         "tarih": "2027-01-15>2027-01-17",
-        "boyut": 1801188,
+        "boyut": 1855337,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"cKspa-2WH8-F5LcPiMrEuAo\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"3rMpa-XWHaS2rcUP1rHnwA8\"],[[18,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[[[[[\"2027-01-01\",\"2027-01-07\",null,null,null,null,null,null,null,nul",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       },
       {
         "rota": "58b8057f",
         "tarih": "2027-01-22>2027-01-24",
-        "boyut": 1801645,
+        "boyut": 1852236,
         "veri": true,
-        "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"dqspa8r9C6D-5LcP7e-eyA0\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
-        "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
+        "hata_durumu": true,
+        "bicim": 3,
+        "deneme": 1,
+        "toplam_ucus": 0,
+        "uygun_ucus": 0
       },
       {
         "rota": "58b8057f",
         "tarih": "2027-01-29>2027-01-31",
-        "boyut": 1849825,
+        "boyut": 1849908,
         "veri": true,
         "hata_durumu": true,
-        "bicim": 4,
-        "deneme": 10,
+        "bicim": 1,
+        "deneme": 6,
         "toplam_ucus": 0,
         "uygun_ucus": 0
       },
       {
         "rota": "58b8057f",
         "tarih": "2027-02-05>2027-02-07",
-        "boyut": 1821182,
+        "boyut": 1855446,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"mKspa8WCE5Wp5LcPwODtwAQ\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"-rMpa6iQLtr1y-8PnMHsuAo\"],[[18,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[[[[[\"2027-01-01\",\"2027-01-07\",null,null,null,null,null,null,null,nul",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       },
       {
         "rota": "58b8057f",
         "tarih": "2027-02-12>2027-02-14",
-        "boyut": 1802060,
+        "boyut": 1854912,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"r6spa_yZEfWn5LcP4cie-AE\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"ArQpa9XIJ8ySjvAPps2WgQU\"],[[18,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[[[[[\"2027-01-01\",\"2027-01-07\",null,null,null,null,null,null,null,nul",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       },
       {
         "rota": "58b8057f",
         "tarih": "2027-02-19>2027-02-21",
-        "boyut": 1854436,
+        "boyut": 1801900,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"taspa__3OqD-5LcP7e-eyA0\"],[[18,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[[[[[\"2027-02-13\",\"2027-02-20\",null,null,null,null,null,null,null,nul",
+        "veri_basi": "[[null,null,0,\"DrQpa66VDIDFtvkP4omygQY\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       }
     ]
@@ -678,24 +680,6 @@
         "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjYoAGoFEgNBREJyBRIDU0FXGhwSCjIwMjctMDItMjgoAGoFEgNTQVdyBRIDQURCQgEBSAGYAQE=&hl=tr&curr=TRY&tfu=EgQIABABIgA",
         "kaynak": "Google Flights",
         "gorulme": "2026-12-21T20:03:08.700286+00:00",
-        "filtre_imza": ""
-      },
-      "ADB|SAW|2027-01-22|2027-01-24": {
-        "origin": "ADB",
-        "destination": "SAW",
-        "origin_airport": "ADB",
-        "destination_airport": "SAW",
-        "price": 3401.0,
-        "airline": "AJet",
-        "departure_at": "2027-01-22",
-        "return_at": "2027-01-24",
-        "transfers": 0,
-        "return_transfers": 0,
-        "duration_to": 80,
-        "kalkis_saati": "07:40",
-        "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMjIoAGoFEgNBREJyBRIDU0FXGhwSCjIwMjctMDEtMjQoAGoFEgNTQVdyBRIDQURCQgEBSAGYAQE=&hl=tr&curr=TRY&tfu=EgQIABABIgA",
-        "kaynak": "Google Flights",
-        "gorulme": "2026-12-21T22:01:54.104312+00:00",
         "filtre_imza": ""
       },
       "ADB|SAW|2027-03-12|2027-03-14": {
@@ -954,5 +938,5 @@
       }
     }
   },
-  "_google_son": "2026-12-21T22:42:38.965067+00:00"
+  "_google_son": "2026-12-21T23:18:43.048990+00:00"
 }
