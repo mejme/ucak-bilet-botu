@@ -19,7 +19,7 @@
           "aktarma": 0,
           "kaynak": "Google Flights",
           "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMTUoAGoFEgNBREJyBRIDU0FXGhwSCjIwMjctMDEtMTcoAGoFEgNTQVdyBRIDQURCQgEBSAGYAQE=&hl=tr&curr=TRY&tfu=EgQIABABIgA",
-          "kampanya": null
+          "kampanya": "AJet"
         },
         {
           "fiyat": 2801.0,
@@ -34,22 +34,7 @@
           "aktarma": 0,
           "kaynak": "Google Flights",
           "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMDgoAGoFEgNBREJyBRIDU0FXGhwSCjIwMjctMDEtMTAoAGoFEgNTQVdyBRIDQURCQgEBSAGYAQE=&hl=tr&curr=TRY&tfu=EgQIABABIgA",
-          "kampanya": null
-        },
-        {
-          "fiyat": 2801.0,
-          "esik_altinda": false,
-          "kalkis": "ADB",
-          "varis": "SAW",
-          "sehir": "İstanbul (Sabiha Gökçen)",
-          "ulke": "Türkiye",
-          "gidis": "2027-02-05",
-          "donus": "2027-02-07",
-          "havayolu": "AJet",
-          "aktarma": 0,
-          "kaynak": "Google Flights",
-          "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMDUoAGoFEgNBREJyBRIDU0FXGhwSCjIwMjctMDItMDcoAGoFEgNTQVdyBRIDQURCQgEBSAGYAQE=&hl=tr&curr=TRY&tfu=EgQIABABIgA",
-          "kampanya": null
+          "kampanya": "AJet"
         },
         {
           "fiyat": 3000.0,
@@ -80,6 +65,21 @@
           "kaynak": "Google Flights",
           "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMTIoAGoFEgNBREJyBRIDU0FXGhwSCjIwMjctMDItMTQoAGoFEgNTQVdyBRIDQURCQgEBSAGYAQE=&hl=tr&curr=TRY&tfu=EgQIABABIgA",
           "kampanya": "Pegasus"
+        },
+        {
+          "fiyat": 3001.0,
+          "esik_altinda": false,
+          "kalkis": "ADB",
+          "varis": "SAW",
+          "sehir": "İstanbul (Sabiha Gökçen)",
+          "ulke": "Türkiye",
+          "gidis": "2027-01-29",
+          "donus": "2027-01-31",
+          "havayolu": "AJet",
+          "aktarma": 0,
+          "kaynak": "Google Flights",
+          "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMjkoAGoFEgNBREJyBRIDU0FXGhwSCjIwMjctMDEtMzEoAGoFEgNTQVdyBRIDQURCQgEBSAGYAQE=&hl=tr&curr=TRY&tfu=EgQIABABIgA",
+          "kampanya": "AJet"
         }
       ]
     },
@@ -128,7 +128,7 @@
           "kampanya": null
         },
         {
-          "fiyat": 4495.0,
+          "fiyat": 4492.0,
           "esik_altinda": false,
           "kalkis": "ADB",
           "varis": "GZT",
@@ -143,7 +143,7 @@
           "kampanya": null
         },
         {
-          "fiyat": 4996.0,
+          "fiyat": 4995.0,
           "esik_altinda": false,
           "kalkis": "ADB",
           "varis": "GZT",
@@ -158,7 +158,7 @@
           "kampanya": null
         },
         {
-          "fiyat": 5243.0,
+          "fiyat": 5242.0,
           "esik_altinda": false,
           "kalkis": "ADB",
           "varis": "GZT",
@@ -173,7 +173,7 @@
           "kampanya": null
         },
         {
-          "fiyat": 5245.0,
+          "fiyat": 5242.0,
           "esik_altinda": false,
           "kalkis": "ADB",
           "varis": "GZT",
@@ -351,10 +351,11 @@
     }
   ],
   "kampanya": [
-    "PC"
+    "PC",
+    "VF"
   ],
   "google": {
-    "zaman": "2026-12-22T07:50:52.197066+00:00",
+    "zaman": "2026-12-22T08:43:23.683799+00:00",
     "sorgu": 3,
     "basarili": 0,
     "bulunan": 0,
@@ -364,34 +365,34 @@
       {
         "rota": "58b8057f",
         "tarih": "2027-01-08>2027-01-10",
-        "boyut": 1801352,
+        "boyut": 1801491,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"4ysqa_v9HeqA5LcPx5i0yA8\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"ODgqa7X3Ds-F5LcPiMrEuAo\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       },
       {
         "rota": "58b8057f",
         "tarih": "2027-01-15>2027-01-17",
-        "boyut": 1812354,
+        "boyut": 1801483,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"5ysqa7yqHq2H5LcP_fzhyQI\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"Pjgqa6b2O9ar5LcPhNf0-QE\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       },
       {
         "rota": "58b8057f",
         "tarih": "2027-01-22>2027-01-24",
-        "boyut": 1801413,
+        "boyut": 1820358,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"8Ssqa7nUCJWp5LcPwODtwAQ\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"TTgqa5WuL9ar5LcPhNf0-QE\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       }
     ]
   },
   "yerel": {
-    "zaman": "2026-12-21T22:26:35.539395+00:00",
+    "zaman": "2026-12-22T07:56:33.318371+00:00",
     "bilgisayar": "MehmetMSI",
     "google": {
       "sorgu": 69,
@@ -407,7 +408,7 @@
       "son_hata": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
     }
   },
-  "guncelleme": "2026-12-22T07:50:50.566271+00:00",
+  "guncelleme": "2026-12-22T08:43:21.778651+00:00",
   "ozet": {
     "58b8057f": {
       "sorgu": 84,
@@ -415,7 +416,7 @@
     },
     "fdee3fa4": {
       "sorgu": 28,
-      "incelenen": 9338
+      "incelenen": 9352
     },
     "8d43b97a": {
       "sorgu": 420,
