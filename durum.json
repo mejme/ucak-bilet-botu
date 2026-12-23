@@ -5,7 +5,6 @@
     "zaman": "2026-12-12T14:37:45.441587+00:00"
   },
   "_kampanya": {
-    "PC": "2026-12-23T09:46:06.242870+00:00",
     "VF": "2026-12-25T09:33:17.031830+00:00"
   },
   "_radar_gorulen": {
@@ -646,18 +645,25 @@
     "PC|https://news.google.com/rss/articles/CBMirgFBVV95cUxNSl82SFA4MFh3YVhDTkZGZk1PQ1Z3QXY5RjNTb1J1UGpGR3VxZWFBREpoWWtYcmNSYlJGS3VxUWxscWo3SHlLSFppMl9sMXJROFlfYmprdmJKTDBxMGQ0bkZXaURGc040TmVMWURUNlcxenRxLVJUTzBCeWJoLTQ4RV9CX1FDaEl3cXBGRUg0NU0ta29xY1gyRDB2Qk1iSUZrc1hSd3Rscm9GTFFWcFE?oc=5": "2026-12-23T09:33:17.031830+00:00",
     "PC|https://news.google.com/rss/articles/CBMinwFBVV95cUxPS2hPd1BrVHJNQ0pIeG1NdW4yal80b0VwMFlyV0FCT3lWRjR4Q1ZUM0FvN0IwM2FFYzVBYkVYQkd5ZFphaXBieFZlWjVfU3FGaWZVTEhmZGNmeUI2ODdGQ1BxWkFmdXp3QUV6ZkNJeXVIM1M3a1ZmY09EQWZobDZNbFZ0MTBEbGlWMHp2VUdsZjhQTk9jV29WUDhUNmJQeGM?oc=5": "2026-12-23T09:33:17.031830+00:00",
     "PC|https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYnZqRlFPbF9sdXlKdmpoTThwZU5WZHFyWWxOVVRraDFSdkVTNnUwbFBfSjBxYkhQTHltc3A0SnRsT2I4eXVZWng2VFI5b1J3NUlOcHRzUWFJdzVxQVgwZXk3UnpBY0pDUHJwRUZzY1dZUV8wNllDdXIyUFhienhmQV9mRkRTcmFyUGJqcFI0eC1fbVJEYXZjSjVoQ0duMzA4Sy1YS0djZHBnY21JMXYtZ21jb2M4Z3RfTWJDSXZyVWxYelpyRzJvam1GcjdOVW1wT3l1Wg?oc=5": "2026-12-23T09:33:17.031830+00:00",
-    "VF|https://news.google.com/rss/articles/CBMijgFBVV95cUxOX1NnS2RhT1d4UWN6cjFMN0tBcE9wVU1IUVg3SHY3M2NTY2VGc3Qwd1RMRkUyenNiWGROUkxlcV90bElrc3NvSmhsRlBLVFNYRG1mbGR1Um9laXpVcEZ3WlZtanZwc0JMRFlXalFXeWtZcDZXR3FqdUxXZGxGRG93cnVMMEZsYmU5dEZOVXB30gGQAUFVX3lxTFBVSHRIUVRUZnR3YllzUWtPVUZHNE53YlVPbVljb0kxM1RNQlVJQ2FtYXpyUzRhU3VqbjNXX0dUc2hVQ21EVHZXNGpyd2U4TWl2ZWhTTmZFam1RWWRrWFlIUjlzOW9fVjVNcEtKR25IbERfWm15YUNVUWtYY1lnMnU0bXV4R096cTBma2N6NGNIdg?oc=5": "2026-12-23T09:33:17.031830+00:00"
+    "VF|https://news.google.com/rss/articles/CBMijgFBVV95cUxOX1NnS2RhT1d4UWN6cjFMN0tBcE9wVU1IUVg3SHY3M2NTY2VGc3Qwd1RMRkUyenNiWGROUkxlcV90bElrc3NvSmhsRlBLVFNYRG1mbGR1Um9laXpVcEZ3WlZtanZwc0JMRFlXalFXeWtZcDZXR3FqdUxXZGxGRG93cnVMMEZsYmU5dEZOVXB30gGQAUFVX3lxTFBVSHRIUVRUZnR3YllzUWtPVUZHNE53YlVPbVljb0kxM1RNQlVJQ2FtYXpyUzRhU3VqbjNXX0dUc2hVQ21EVHZXNGpyd2U4TWl2ZWhTTmZFam1RWWRrWFlIUjlzOW9fVjVNcEtKR25IbERfWm15YUNVUWtYY1lnMnU0bXV4R096cTBma2N6NGNIdg?oc=5": "2026-12-23T09:33:17.031830+00:00",
+    "TK|https://news.google.com/rss/articles/CBMipwFBVV95cUxOOXFZbVV0Z1YwZFI0LXdybjJYc1FHRDA2ZnFRWlNuLXlkR094RGxMWkc3OXVaUDlYT2xROGtZcFNpTTVoQnFLQnd1LWdGM1RNRU0xRm5KakZqVTBKTVVfWW5UWWpoMjZpZ3I3ZGFlZEJ0Nm16Tk5CWUpHaVJ2cHdMZ1hKRU5sT0hvTU5wemkwSkFVWDBjaUR2SGhldVM3T3V6U3ZNU29WYw?oc=5": "2026-12-23T10:25:00.429793+00:00",
+    "TK|https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuRndmVnJtcWJOcjV1ajFvYzZEdXIwMmc5Qk1JWGRIcGEzU0ttbDNSRXZQWjNZdFd5THd3MnhQUjVKTnRXTkRVbnJyNC1Dd09Cei1qVURabjhwV3lmLUh5SE1ySQ?oc=5": "2026-12-23T10:25:00.429793+00:00",
+    "TK|https://news.google.com/rss/articles/CBMixwFBVV95cUxPa1BwcUpHbUFKWndtbS11eERHWTY4WHVDT3RHQjBwRjZfZHRtbXdkTUxqR19WblpRaF9KdUR6VlhFcUI2cnZnMzVkQnVtZFBrY3R0Z1FrWGRTcmRtdW45QzdFbzZDbHJUQ1VIV00tdnlIQW9lTWYxWnJXUzNFQVJUaHQtY3dfU1JpczJlQkR2bUpPRkYzWUdCc2lHOUsydDZYTE9LbHlRZXBvYzgwdmZqN1hpWUhRRkhxclR5eW5iRHFmb0VBU1VZ?oc=5": "2026-12-23T10:25:00.429793+00:00",
+    "TK|https://news.google.com/rss/articles/CBMiugFBVV95cUxNUmdaU1hjS2lHTFZzYVU0OXhROXM2NTBiYWdXd1dhcTVxRTc2b0VmYVVGTFB0cGQ3N0dTU0NPUVQ2RHNyR3hTUTNUcV95aGIxMFgwaVVjNFAwR0tZc1Axb1NDV1lpWmNrcllFNmtCSlNwblVYOFpQOUFTU0NYUnlDRjZSSU4tSnJmZ3owQzBJMmhGNVoyRWxGV1dTeWdVcFdzU1piaW45NGZrTTF3WnN5d09icHJuMXdWQ0E?oc=5": "2026-12-23T10:25:00.429793+00:00",
+    "PC|https://news.google.com/rss/articles/CBMikAFBVV95cUxPWWQybXlkY3lYZTFVd1V2SGllS0Ytcl85bndIdWtRbXVMb1c4Wk5QSnd0bEtjWTBCRGJtLVBJbS1vaFQySk9zbTM2ZjBiSjktb1JiV2RYaFlRYVZwOHZ3blRsTXFGOEJNRjEzMUdGYl9qTnc5eFk2WjJ2dG5KS004X3laSHFXVm5GTWNTN1VpRlE?oc=5": "2026-12-23T10:25:00.429793+00:00",
+    "PC|https://news.google.com/rss/articles/CBMingFBVV95cUxOcUxibEE4VnpLYXpJMVY2WVlXZmpWSGVEM3lJTThPcERyazFpU1dHSXRqMVVaS2hBVllqMXdVTVlvQU5heDE0RGh3SHB3S05OMUltRVprbk5IN0ZGVkFDaTZTQkU0eHpOcEdDTG45X3JINGk3aEsyUTJyYzR2ZzBYOU9qZzlGR0hBVXlqLWFDUFZSSkV2TUNtNnMzYTltZw?oc=5": "2026-12-23T10:25:00.429793+00:00",
+    "PC|https://news.google.com/rss/articles/CBMingFBVV95cUxOdWNiUlNpa2dtRmxNNHJZa201ZTROd3o2dE1UdkxnNEJuU0FyZjBjbk5VZWxFRWd1Wm9VODhsZXd6M296cER2LXc3MGFRcFNheFhuZG83eVJzY0tnN0dZYy1OVEJ6UTNrcG8xWUlQMWstSkhLY0lWV1VLSUs4YTNPa2RIUzRvNzZoQmZxZV9zbXhBQV9Bd2xSWmNtZno2QQ?oc=5": "2026-12-23T10:25:00.429793+00:00"
   },
-  "_radar_son": "2026-12-23T09:33:17.031830+00:00",
+  "_radar_son": "2026-12-23T10:25:00.429793+00:00",
   "_istatistik": {
-    "tur": 391,
+    "tur": 393,
     "kaynak": {
-      "Google Flights": 383,
+      "Google Flights": 385,
       "Aviasales": 8
     }
   },
   "_google_saglik": {
-    "zaman": "2026-12-23T09:33:19.285213+00:00",
+    "zaman": "2026-12-23T10:25:02.545597+00:00",
     "sorgu": 3,
     "basarili": 0,
     "bulunan": 0,
@@ -667,28 +673,28 @@
       {
         "rota": "58b8057f",
         "tarih": "2027-01-08>2027-01-10",
-        "boyut": 1801585,
+        "boyut": 1801935,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"ZJUra7LkEsaf3ugPs_Gb8QQ\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"gKEra6-YJqHj2O8PhfzryAQ\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       },
       {
         "rota": "58b8057f",
         "tarih": "2027-01-15>2027-01-17",
-        "boyut": 1801431,
+        "boyut": 1802170,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"e5Ura5O3I9CCtvkPwfStwAI\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"h6Era53HI6Hj2O8PhfzryAQ\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       },
       {
         "rota": "58b8057f",
         "tarih": "2027-01-22>2027-01-24",
-        "boyut": 1801528,
+        "boyut": 1802960,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"lZUra8G6BYDFtvkP4omygQY\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"i6Era_nhJfr2-eUPk-a0sAI\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       }
     ]
@@ -1337,5 +1343,5 @@
       }
     }
   },
-  "_google_son": "2026-12-23T09:33:19.285213+00:00"
+  "_google_son": "2026-12-23T10:25:02.545597+00:00"
 }
