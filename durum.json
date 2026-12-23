@@ -5,7 +5,8 @@
     "zaman": "2026-12-12T14:37:45.441587+00:00"
   },
   "_kampanya": {
-    "VF": "2026-12-25T09:33:17.031830+00:00"
+    "VF": "2026-12-25T16:51:22.314499+00:00",
+    "TK": "2026-12-25T16:51:22.314499+00:00"
   },
   "_radar_gorulen": {
     "VF|https://news.google.com/rss/articles/CBMisAFBVV95cUxQRFc0YmFXSndFYWppeDJfT1RpUFRfdThIRFBkVGxnU1ZzcUx0VmpkZ1M3RGs3R2dDYzN0N3ZwTVZwaFZMRTNhc1JkZGJVUzJMUUhKSHR3ZEJaeWlYWVY5Nlc3cGtSYWU0X01iZENrbktfRXlQNnZCQzQyVnEyLUR3OHdYMnJkODZjYUIyaGFuVHRlUF8tNlJMX0NJeWt1QXdpeFZMRzlrYjFocVhTWjdEbdIBV0FVX3lxTE5qSlpXM2M0ZURyU0RCQnpLYTE0TTMwb0k3X1didVNZNUdqcUtidm9fcHpKVHJHRUhIMUZ1bW5STVdPMW5XRjM5YldMQkRSdmV1U0w3TjZPVQ?oc=5": "2026-12-17T09:30:47.534888+00:00",
@@ -663,18 +664,22 @@
     "TK|https://news.google.com/rss/articles/CBMivwFBVV95cUxNNFc5VXdRSjNocG9EQ2VaV2V3TFZvbWQyTkY2S1h1SVFMZ1pQWThMY2F5NkhRaldHU3d6bk5SSE1mZ1lYa0lFVGd3a0N0VDZISGZLaUZQVjNUcjZEWmhWTy01LW5JMXdUOWRuaVc5UmU3dXAwMDhoWjhqUUZnSmQxdTdfZ004UEppc0J0NFV0eFhiZ2pLeEo5MVozbGxvcDFoQ3NLZDVhSHJkOEtKS3QtSG1ZRXNkWjFlVlVYNi1MOA?oc=5": "2026-12-23T13:32:15.783196+00:00",
     "PC|https://news.google.com/rss/articles/CBMijAFBVV95cUxQazVUTmV4UWhNR2VXS09WTnhsbHZrX2M3emx0WlBMM3JzWFdHVGpxaXFTelBIYVR5WjBuYUtqZVZYcmIzM1NmVjlNYkhpMF81YjJpazRCa181bnFFd05CRVJfSGF4WUloSy1USXMxYXlOckxud2pqTUtKVURVNTJOLVZmcXdORUdNT3R4UA?oc=5": "2026-12-23T14:27:38.809892+00:00",
     "PC|https://news.google.com/rss/articles/CBMie0FVX3lxTE83WGw2WjNOYmhHdHk5YWdDTGo4TUJyaEtFa1dPeDhUN1BHX0lEUFpqazdFT1VfZjkwUzhZdTdPZzdLanlTNDhxcHRtN3NRa1ozeFhrN3lNRFhENS1ReVYzbDJnRlFmNTVkdGRSdWlCejBoZFBuZlllT053RQ?oc=5": "2026-12-23T15:17:12.976669+00:00",
-    "TK|https://news.google.com/rss/articles/CBMivgFBVV95cUxNSGI4T3Mzb0UyLWFLdDlHTDk2TWJSUUxHNXpIejdOemdtU0RDZWF1VHNyMnNlZXlXa3VZTkQ5VjNuX2FQYUFGc045d1R4NG1NRGRFZno4eTVOREJnMXoxc0RtV1NOeHZGY3RMcjFCSXhwRFVuY1JqYlQ4RDQzZWZneWtJRVVxaUZ6UFhHLUh6RDI3a0tDWWM2dFp1dTNLbURSVWdyVTA3MmdyRzYxTU85LXVKNlRKNTZCdGszMGtR?oc=5": "2026-12-23T16:04:00.618320+00:00"
+    "TK|https://news.google.com/rss/articles/CBMivgFBVV95cUxNSGI4T3Mzb0UyLWFLdDlHTDk2TWJSUUxHNXpIejdOemdtU0RDZWF1VHNyMnNlZXlXa3VZTkQ5VjNuX2FQYUFGc045d1R4NG1NRGRFZno4eTVOREJnMXoxc0RtV1NOeHZGY3RMcjFCSXhwRFVuY1JqYlQ4RDQzZWZneWtJRVVxaUZ6UFhHLUh6RDI3a0tDWWM2dFp1dTNLbURSVWdyVTA3MmdyRzYxTU85LXVKNlRKNTZCdGszMGtR?oc=5": "2026-12-23T16:04:00.618320+00:00",
+    "TK|https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRDd1TklYOUhKMnlxVGlFcUtiLWgyMGhaVDBIVDUyTHB2T1l2TVphRDlhbnZpVHBwa21LTmQ2VmN4ZDVuMWVlT1IweWxKRURfMEgyWC1OYThwZGFUa0JycTJqVy1kd0s4X1FPeDhOOVdkZlRmNWZBZW50NmpqSUZDT2liNm1YSThhRloyVWZuUy0tZ1owY24zeDBtd0hHd0FxTjBIN0pkQnFfOFc5cGd0dGVZYWJVTjlwNWNTQjRSZ2NSakRSeFR3SEdITFBxX2lIWHFzWW1mMERiZw?oc=5": "2026-12-23T16:51:22.314499+00:00",
+    "PC|https://news.google.com/rss/articles/CBMinwFBVV95cUxNWVZVa0NTOEh6UkxESFJIeS1MU3V2dFFiTzNvOU9tMzREOGxINVQxSC1ETHdVQXFFMGFGUkx1RldsZkM0bldEaW9pbjVlZ3NoM1pNS055eG8tZGtWdzB2Tko2VTlxNDZvT3dBc3EwOTlmTVhOa2tHUnFWMjZSTTVaS3RzV2VCSWkycWstR1EwZHcwbDRsc01mRElvUE9uaTA?oc=5": "2026-12-23T16:51:22.314499+00:00",
+    "PC|https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRDd1TklYOUhKMnlxVGlFcUtiLWgyMGhaVDBIVDUyTHB2T1l2TVphRDlhbnZpVHBwa21LTmQ2VmN4ZDVuMWVlT1IweWxKRURfMEgyWC1OYThwZGFUa0JycTJqVy1kd0s4X1FPeDhOOVdkZlRmNWZBZW50NmpqSUZDT2liNm1YSThhRloyVWZuUy0tZ1owY24zeDBtd0hHd0FxTjBIN0pkQnFfOFc5cGd0dGVZYWJVTjlwNWNTQjRSZ2NSakRSeFR3SEdITFBxX2lIWHFzWW1mMERiZw?oc=5": "2026-12-23T16:51:22.314499+00:00",
+    "VF|https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRDd1TklYOUhKMnlxVGlFcUtiLWgyMGhaVDBIVDUyTHB2T1l2TVphRDlhbnZpVHBwa21LTmQ2VmN4ZDVuMWVlT1IweWxKRURfMEgyWC1OYThwZGFUa0JycTJqVy1kd0s4X1FPeDhOOVdkZlRmNWZBZW50NmpqSUZDT2liNm1YSThhRloyVWZuUy0tZ1owY24zeDBtd0hHd0FxTjBIN0pkQnFfOFc5cGd0dGVZYWJVTjlwNWNTQjRSZ2NSakRSeFR3SEdITFBxX2lIWHFzWW1mMERiZw?oc=5": "2026-12-23T16:51:22.314499+00:00"
   },
-  "_radar_son": "2026-12-23T16:04:00.618320+00:00",
+  "_radar_son": "2026-12-23T16:51:22.314499+00:00",
   "_istatistik": {
-    "tur": 407,
+    "tur": 409,
     "kaynak": {
-      "Google Flights": 399,
+      "Google Flights": 401,
       "Aviasales": 8
     }
   },
   "_google_saglik": {
-    "zaman": "2026-12-23T16:04:03.139954+00:00",
+    "zaman": "2026-12-23T16:51:25.745494+00:00",
     "sorgu": 3,
     "basarili": 0,
     "bulunan": 0,
@@ -684,28 +689,28 @@
       {
         "rota": "58b8057f",
         "tarih": "2027-01-08>2027-01-10",
-        "boyut": 1802705,
+        "boyut": 1813617,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"9_Ara8_KGa2H5LcP_fzhyQI\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"E_wra47-F4DFtvkP4omygQY\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       },
       {
         "rota": "58b8057f",
         "tarih": "2027-01-15>2027-01-17",
-        "boyut": 1802432,
+        "boyut": 1802494,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"_PAra7_aCNjnr8oPjtrI2Qw\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"Gfwra7ueJdCCtvkPwfStwAI\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       },
       {
         "rota": "58b8057f",
         "tarih": "2027-01-22>2027-01-24",
-        "boyut": 1802284,
+        "boyut": 1802520,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"B_Era7rzA92mj8oPqPK82QY\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"H_wra5GdNaD-5LcP7e-eyA0\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       }
     ]
@@ -748,6 +753,20 @@
       ],
       "zaman": "2026-12-17T11:15:17.503426+00:00",
       "baslik": "Pegasus'tan yeni kampanya! Biletler 2 TL'ye satışa çıktı"
+    },
+    {
+      "kod": "TK",
+      "kelimeler": [
+        "ajet",
+        "gidilebilir",
+        "ulkelere"
+      ],
+      "tl": 604.4764,
+      "tl_hepsi": [
+        604.4764
+      ],
+      "zaman": "2026-12-23T16:51:22.314499+00:00",
+      "baslik": "AJet ve THY'den Yeni Uçak Bileti Kampanyası! 11 Euro'dan Başlayan Uçuşlar, Hangi Ülkelere Gidilebilir?"
     }
   ],
   "_google_isaret": {
@@ -1354,5 +1373,5 @@
       }
     }
   },
-  "_google_son": "2026-12-23T16:04:03.139954+00:00"
+  "_google_son": "2026-12-23T16:51:25.745494+00:00"
 }

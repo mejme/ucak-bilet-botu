@@ -100,7 +100,7 @@
           "donus": "2027-01-05",
           "havayolu": "J2",
           "aktarma": 0,
-          "kaynak": "Aviasales (az)",
+          "kaynak": "Aviasales (us)",
           "link": "https://www.aviasales.com/search/ADB0201BAK05011?t=J217988939001798908300000180ADBGYD17991411001799149500000200GYDADB_f8652286efeb2d11b96885a0147776e4_20534&search_date=21122026&expected_price_uuid=01a29a0e-0ec1-8031-25ff-71f0fcef7c01&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=h1Z0MGKmhBGua2j6I5q33g&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=12781",
           "kampanya": null
         }
@@ -113,7 +113,7 @@
       "esik": 3000.0,
       "secenekler": [
         {
-          "fiyat": 4440.0,
+          "fiyat": 4435.0,
           "esik_altinda": false,
           "kalkis": "ADB",
           "varis": "GZT",
@@ -128,7 +128,7 @@
           "kampanya": null
         },
         {
-          "fiyat": 4490.0,
+          "fiyat": 4483.0,
           "esik_altinda": false,
           "kalkis": "ADB",
           "varis": "GZT",
@@ -143,7 +143,7 @@
           "kampanya": null
         },
         {
-          "fiyat": 4987.0,
+          "fiyat": 4985.0,
           "esik_altinda": false,
           "kalkis": "ADB",
           "varis": "GZT",
@@ -158,7 +158,7 @@
           "kampanya": null
         },
         {
-          "fiyat": 5237.0,
+          "fiyat": 5229.0,
           "esik_altinda": false,
           "kalkis": "ADB",
           "varis": "GZT",
@@ -173,7 +173,7 @@
           "kampanya": null
         },
         {
-          "fiyat": 5237.0,
+          "fiyat": 5234.0,
           "esik_altinda": false,
           "kalkis": "ADB",
           "varis": "GZT",
@@ -193,6 +193,22 @@
   "hatalar": [],
   "surum": 8,
   "radar": [
+    {
+      "kod": "TK",
+      "havayolu": "THY",
+      "baslik": "AJet ve THY'den Yeni Uçak Bileti Kampanyası! 11 Euro'dan Başlayan Uçuşlar, Hangi Ülkelere Gidilebilir?",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRDd1TklYOUhKMnlxVGlFcUtiLWgyMGhaVDBIVDUyTHB2T1l2TVphRDlhbnZpVHBwa21LTmQ2VmN4ZDVuMWVlT1IweWxKRURfMEgyWC1OYThwZGFUa0JycTJqVy1kd0s4X1FPeDhOOVdkZlRmNWZBZW50NmpqSUZDT2liNm1YSThhRloyVWZuUy0tZ1owY24zeDBtd0hHd0FxTjBIN0pkQnFfOFc5cGd0dGVZYWJVTjlwNWNTQjRSZ2NSakRSeFR3SEdITFBxX2lIWHFzWW1mMERiZw?oc=5",
+      "kaynak": "Doğayı Dinle",
+      "kapsam": "",
+      "tarih": "2026-12-23T15:49:40+00:00",
+      "fiyat_tl": null,
+      "fiyat_doviz": [
+        11.0,
+        "EUR"
+      ],
+      "tl": 604.4764,
+      "diger_kaynaklar": []
+    },
     {
       "kod": "PC",
       "havayolu": "Pegasus",
@@ -351,10 +367,11 @@
     }
   ],
   "kampanya": [
+    "TK",
     "VF"
   ],
   "google": {
-    "zaman": "2026-12-23T16:04:03.139954+00:00",
+    "zaman": "2026-12-23T16:51:25.745494+00:00",
     "sorgu": 3,
     "basarili": 0,
     "bulunan": 0,
@@ -364,34 +381,34 @@
       {
         "rota": "58b8057f",
         "tarih": "2027-01-08>2027-01-10",
-        "boyut": 1802705,
+        "boyut": 1813617,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"9_Ara8_KGa2H5LcP_fzhyQI\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"E_wra47-F4DFtvkP4omygQY\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       },
       {
         "rota": "58b8057f",
         "tarih": "2027-01-15>2027-01-17",
-        "boyut": 1802432,
+        "boyut": 1802494,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"_PAra7_aCNjnr8oPjtrI2Qw\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"Gfwra7ueJdCCtvkPwfStwAI\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       },
       {
         "rota": "58b8057f",
         "tarih": "2027-01-22>2027-01-24",
-        "boyut": 1802284,
+        "boyut": 1802520,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"B_Era7rzA92mj8oPqPK82QY\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"H_wra5GdNaD-5LcP7e-eyA0\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       }
     ]
   },
   "yerel": {
-    "zaman": "2026-12-23T14:30:06.200086+00:00",
+    "zaman": "2026-12-23T16:33:49.888732+00:00",
     "bilgisayar": "MehmetMSI",
     "google": {
       "sorgu": 69,
@@ -407,11 +424,11 @@
       "son_hata": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
     }
   },
-  "guncelleme": "2026-12-23T16:04:00.618320+00:00",
+  "guncelleme": "2026-12-23T16:51:22.314499+00:00",
   "ozet": {
     "58b8057f": {
       "sorgu": 84,
-      "incelenen": 982
+      "incelenen": 968
     },
     "fdee3fa4": {
       "sorgu": 28,
