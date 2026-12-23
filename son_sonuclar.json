@@ -100,7 +100,7 @@
           "donus": "2027-01-05",
           "havayolu": "J2",
           "aktarma": 0,
-          "kaynak": "Aviasales (fr)",
+          "kaynak": "Aviasales (us)",
           "link": "https://www.aviasales.com/search/ADB0201BAK05011?t=J217988939001798908300000180ADBGYD17991411001799149500000200GYDADB_f8652286efeb2d11b96885a0147776e4_20534&search_date=21122026&expected_price_uuid=01a29a0e-0ec1-8031-25ff-71f0fcef7c01&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=h1Z0MGKmhBGua2j6I5q33g&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=12781",
           "kampanya": null
         }
@@ -190,7 +190,9 @@
       ]
     }
   ],
-  "hatalar": [],
+  "hatalar": [
+    "babam antep: süre yetmedi, 57 sorgu atlandı (pazar/ay sayısını azaltabilirsin)"
+  ],
   "surum": 8,
   "radar": [
     {
@@ -355,38 +357,139 @@
     "VF"
   ],
   "google": {
-    "zaman": "2026-12-22T23:27:51.836086+00:00",
-    "sorgu": 3,
-    "basarili": 0,
-    "bulunan": 0,
-    "hata": 3,
+    "zaman": "2026-12-22T23:59:28.874838+00:00",
+    "sorgu": 22,
+    "basarili": 17,
+    "bulunan": 6,
+    "hata": 5,
     "son_hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü",
     "tani": [
       {
-        "rota": "58b8057f",
-        "tarih": "2027-01-08>2027-01-10",
-        "boyut": 1801854,
+        "rota": "8d43b97a",
+        "tarih": "2027-10-22>2027-10-24",
+        "boyut": 1856574,
+        "veri": true,
+        "b2": 0,
+        "b3": 0,
+        "veri_basi": "[[null,[[1797984017286410,16323733,1209757760],null,null,null,null,[[1]]],0,\"EQ8ra8q9EZWp5LcPwODtwAQ\",\"HJxr1dJ__3gcABOrpABG---------pjrs10AAAAAGsrDxEEbJVoA\"],[[[[[\"ADB\",0],\"Adnan Menderes Havalimanı\",[\"/m/02s2xy\",\"İzmir\",[[\"https://encrypted-tbn3.gstatic.com/images?q\\u003dtbn:ANd9GcQrC63zHo3NYnen_vuW7FLzVsYRRZ5hSQWfrN8HKtt_cxp2bP9ypgNtPbusOw7BNq1VCns0bC5OS4X6BySI4I3wf6fEalaoWLXv_baFoz4\"],[\"https:/",
+        "bolum_sayisi": 24,
+        "bicim": 2,
+        "deneme": 3,
+        "toplam_ucus": 0,
+        "uygun_ucus": 0
+      },
+      {
+        "rota": "8d43b97a",
+        "tarih": "2027-10-29>2027-10-31",
+        "boyut": 1854020,
+        "veri": true,
+        "hata_durumu": true,
+        "bicim": 2,
+        "deneme": 1,
+        "toplam_ucus": 0,
+        "uygun_ucus": 0
+      },
+      {
+        "rota": "8d43b97a",
+        "tarih": "2027-11-05>2027-11-07",
+        "boyut": 1855350,
+        "veri": true,
+        "b2": 0,
+        "b3": 0,
+        "veri_basi": "[[null,[[1797984027442546,16324054,524102532],null,null,null,null,[[1]]],0,\"Gw8ra7KBG9ar5LcPhNf0-QE\",\"HiU5IvhhF6_sABmUpABG---------pjvb15AAAAAGsrDxsGtghoA\"],[[[[[\"ADB\",0],\"Adnan Menderes Havalimanı\",[\"/m/02s2xy\",\"İzmir\",[[\"https://encrypted-tbn3.gstatic.com/images?q\\u003dtbn:ANd9GcQrC63zHo3NYnen_vuW7FLzVsYRRZ5hSQWfrN8HKtt_cxp2bP9ypgNtPbusOw7BNq1VCns0bC5OS4X6BySI4I3wf6fEalaoWLXv_baFoz4\"],[\"https://",
+        "bolum_sayisi": 24,
+        "bicim": 0,
+        "deneme": 4,
+        "toplam_ucus": 0,
+        "uygun_ucus": 0
+      },
+      {
+        "rota": "8d43b97a",
+        "tarih": "2027-11-12>2027-11-14",
+        "boyut": 1854561,
+        "veri": true,
+        "hata_durumu": true,
+        "bicim": 1,
+        "deneme": 4,
+        "toplam_ucus": 0,
+        "uygun_ucus": 0
+      },
+      {
+        "rota": "8d43b97a",
+        "tarih": "2027-11-19>2027-11-21",
+        "boyut": 1802011,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"fAcra6asGNjnr8oPjtrI2Qw\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"MQ8ra7uOLfWn5LcP4cie-AE\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       },
       {
-        "rota": "58b8057f",
-        "tarih": "2027-01-15>2027-01-17",
-        "boyut": 1855174,
+        "rota": "8d43b97a",
+        "tarih": "2027-11-26>2027-11-28",
+        "boyut": 1802250,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"fwcra6qdH9jnr8oPjtrI2Qw\"],[[18,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[[[[[\"2027-01-01\",\"2027-01-07\",null,null,null,null,null,null,null,nul",
+        "veri_basi": "[[null,null,0,\"QQ8ra82CNIim5LcP0qzsgA0\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       },
       {
-        "rota": "58b8057f",
-        "tarih": "2027-01-22>2027-01-24",
-        "boyut": 1801863,
+        "rota": "8d43b97a",
+        "tarih": "2027-12-03>2027-12-05",
+        "boyut": 1850501,
+        "veri": true,
+        "hata_durumu": true,
+        "bicim": 1,
+        "deneme": 1,
+        "toplam_ucus": 0,
+        "uygun_ucus": 0
+      },
+      {
+        "rota": "8d43b97a",
+        "tarih": "2027-12-10>2027-12-12",
+        "boyut": 1861148,
+        "veri": true,
+        "hata_durumu": true,
+        "bicim": 1,
+        "deneme": 1,
+        "toplam_ucus": 0,
+        "uygun_ucus": 0
+      },
+      {
+        "rota": "8d43b97a",
+        "tarih": "2027-12-17>2027-12-19",
+        "boyut": 1850818,
+        "veri": true,
+        "hata_durumu": true,
+        "bicim": 4,
+        "deneme": 6,
+        "toplam_ucus": 0,
+        "uygun_ucus": 0
+      },
+      {
+        "rota": "8d43b97a",
+        "tarih": "2027-12-24>2027-12-26",
+        "boyut": 1802548,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"hAcra-C_AvSy2O8Ph-CukQ0\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"WA8ra8LDHu2m5LcPoPDNkAg\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
+      },
+      {
+        "rota": "8d43b97a",
+        "tarih": "2027-12-31>2028-01-02",
+        "boyut": 1813919,
+        "veri": true,
+        "bolum_sayisi": 2,
+        "veri_basi": "[[null,null,0,\"Xg8ra9DCJ62H5LcP_fzhyQI\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
+      },
+      {
+        "rota": "8d43b97a",
+        "tarih": "2028-01-07>2028-01-09",
+        "boyut": 1802675,
+        "veri": true,
+        "bolum_sayisi": 2,
+        "veri_basi": "[[null,null,0,\"ag8ra6xEz4Xktw-IysS4Cg\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       }
     ]
@@ -408,19 +511,19 @@
       "son_hata": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
     }
   },
-  "guncelleme": "2026-12-22T23:27:49.063863+00:00",
+  "guncelleme": "2026-12-22T23:59:27.067633+00:00",
   "ozet": {
     "58b8057f": {
       "sorgu": 84,
-      "incelenen": 952
+      "incelenen": 954
     },
     "fdee3fa4": {
       "sorgu": 28,
       "incelenen": 9142
     },
     "8d43b97a": {
-      "sorgu": 420,
-      "incelenen": 267
+      "sorgu": 363,
+      "incelenen": 240
     }
   }
 }
