@@ -9,9 +9,6 @@
     "TK": "2026-12-25T16:51:22.314499+00:00"
   },
   "_radar_gorulen": {
-    "TK|https://news.google.com/rss/articles/CBMivgFBVV95cUxORE9XN3ZXNU5obFpxNFYzTWpQRGtKeklzcTA1UXhlYk5hMlFvTXNqamppSFpqYTNtVDRIa255SXd0My0weFVqWTBfRTFZLTNwNE1ONjYxTW9zd3NEOUd5cHZxZi1yT0swZ3IxZk1kaU9iVVBkWGlKWHJ4QjZESTloWlppdHZvSWFlZlk5VGN5TjVXdi1nMUFNZFNSLWplNDl4dnlFWDJQSjBxZEZoVTNqQnFHY1FWaktuQXc4VXhB?oc=5": "2026-12-17T22:03:10.274803+00:00",
-    "VF|https://news.google.com/rss/articles/CBMingFBVV95cUxPblJHeG1namNYdFU0WXZNQV9NUmUxdHh0UzRPZFZKS19VTDl2QldGaFh5cDJXTkp3TVd6VEhEY0FtVGV5NWxkVDRhUGh4Y2NIWGJYeVUzSENJUkZTeFFXN1l2VDFBZUZzdG52T0ZPckVJVDQwV2tuQ2d1UUZrV25GVXlKeHJvT1VmQm1Fc09vUnktYXpROVRBMW13UFdwdw?oc=5": "2026-12-17T22:03:10.274803+00:00",
-    "VF|https://news.google.com/rss/articles/CBMihwFBVV95cUxQNHB4UHVEcmNYbE1JTWFpZUhSN3ZRN3lRN0ZzTWxGVFFaNzFIYi1BNUFPaEMtVllmRFZiRW1CMUc3ZWVJb0tNMURCdjltbDNXTkd2ZkJOdGxjdlhESk9yRWd3MHZfdVp6eDNkSEhpT2wtTUJRdV9WOG9HbHdMR0oxNDhaTnNjekHSAYwBQVVfeXFMTUlxcFUxVXE3dHFpZURNMGV5NFVnQmlxTTAwd0ZUekczT3QtWVdRcVNzNXFva29wNVdWTUgyd2xjNU1OWFNSay1CaGtyZFg1WFFCRURRTDFqNWpWRnBnbE1IMmZoZ0g0cld6MEU5dEZIc1hCVTF2cWJ5cEdHdnpCYkFRM0hFeWx0aUJyQ3Q?oc=5": "2026-12-17T22:38:08.192461+00:00",
     "VF|https://news.google.com/rss/articles/CBMirwFBVV95cUxOVklrcUVwZ3duTmVFSEtpVjdOTXgxX3FUM3NQNTlSbk9YdmNPU29WNjJ2dmJRdVlyVmFjNEhtZFMzNjVzaFRMWVlaUTd1RVRHZHZBeXRfaE1LNXdzNnZhZGh2LWZvS3VUdkNnbzNOV0tsY2lpYlpxT3VLQ1Fqd3ZtQXY3Mkk5N2pZSkh5ZjJyZXZnMDdqY3oxVDMwZ3hmMk9YTWNyZHJVNlhTN0twQVhV?oc=5": "2026-12-17T23:37:00.272799+00:00",
     "VF|https://news.google.com/rss/articles/CBMirgFBVV95cUxNSmVCbzk5WmM0RjlYdi1UNVF5YlNsNjVIaFFZV1E5X2dhUmN0Wll0TUc0T3B1X0JldGo3OTBkOGZ4R0NkUi1LbVFGbm9DOS1MakJ4NkhxTFhtODNfcFNJNWpYWEVwRHZ4MzJMd0tOZWJHNWplZ1RESUJCaHVnTHNzSV93V2I0b3hfck9zWDFRV2txVm1sbWhfME1GZ0FCUHY1elhrRjV3VS1BWV95bmfSAZwBQVVfeXFMTmtVSnFSQkFkY0tvTjhBdUJFYnkwOXN4OVBvSlh3dDBEbTNBazBOV1RUdl9keE13ekRzMkpDVGdGelFQeklwMm9ZVjVyT2lvZDlKdWZXUENScFBJSmdTZURwX2NEZ1VKZUp3aC1hU1VWb1VLQy02ZXMtSVl6bC13NVUxMmZ0TV9ia0hRM3RacUI2c1IxRWpDbTk1Q3Vn?oc=5": "2026-12-18T03:59:11.702998+00:00",
     "TK|https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUZzlQd2x4QTF4Q28zLWY0LWFKWWxCanZiZkVlQXdITmc3M0xkS0lTVzFtQV9hUjVnLWJVSU5qcGtKWXNFRHVZRUFDUWpGeVFoeTY5TVFaMXVHbldZV2JTNUk2cjI3QQ?oc=5": "2026-12-18T06:03:53.282761+00:00",
@@ -378,47 +375,59 @@
     "VF|https://news.google.com/rss/articles/CBMimAFBVV95cUxQNDBuQ01YZTVMYXVESVpKekJQcHFLd2J6WUcxZ3hiOFFlOVc1OTJma1VObzJ2V2VzWHJCVlh4Yk42RUhHb2dpLXVSUzF5RS1NLXBOM2xJazlfRVM4TFB1Ry1XeFA2X2ZhOURPZndoWGFSY3NYM1NkN3ZsdVEwWWJCblp6OUl4N0xmWUZTakpWUlBFdERUd0J0ZA?oc=5": "2026-12-24T17:24:58.192750+00:00",
     "TK|https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMXduMDVCY0xJekZCODY3dml6ZVdQRmRBX3ZGQ3RSTmJKTXYtYWlxLVRtVGIwekpBME9JSFc1MHdxSi1aclYyQVFMd2prRFI3Y0FvMGlLS3ZLNGVQRzNLSjBnN2RZRW5rQVRfWW1YWXB6ZzVDZ2NKWkdvUUh3WWhydDUtXzhrSzI3LVd0NHkwZnRDLVp5MWlMZEgtM3hUOFVrRDJTNEZsenFkbnI0VUt1djdjNjJEOTcwSHlR?oc=5": "2026-12-24T20:15:00.351344+00:00"
   },
-  "_radar_son": "2026-12-24T22:00:29.731141+00:00",
+  "_radar_son": "2026-12-24T22:45:28.330392+00:00",
   "_istatistik": {
-    "tur": 485,
+    "tur": 487,
     "kaynak": {
-      "Google Flights": 477,
+      "Google Flights": 479,
       "Aviasales": 8
     }
   },
   "_google_saglik": {
-    "zaman": "2026-12-24T22:00:31.463838+00:00",
-    "sorgu": 3,
-    "basarili": 0,
-    "bulunan": 0,
+    "zaman": "2026-12-24T22:45:30.498259+00:00",
+    "sorgu": 4,
+    "basarili": 1,
+    "bulunan": 1,
     "hata": 3,
     "son_hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü",
     "tani": [
       {
         "rota": "58b8057f",
         "tarih": "2027-01-08>2027-01-10",
-        "boyut": 1813607,
+        "boyut": 2294861,
         "veri": true,
-        "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"AZYta8iLBO2m5LcPoPDNkAg\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
-        "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
+        "b2": 3,
+        "b3": 10,
+        "bicim": 1,
+        "deneme": 4,
+        "toplam_ucus": 13,
+        "uygun_ucus": 13
       },
       {
         "rota": "58b8057f",
         "tarih": "2027-01-15>2027-01-17",
-        "boyut": 1802684,
+        "boyut": 1872801,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"BZYta7uIJ66i5LcP1PzlkAw\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"nqAta5qhIP6tr8oP75uGgQQ\"],[[18,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[[[[[\"2027-02-11\",\"2027-02-17\",null,null,null,null,null,null,null,nul",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       },
       {
         "rota": "58b8057f",
         "tarih": "2027-01-22>2027-01-24",
-        "boyut": 1813739,
+        "boyut": 1800946,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"D5Yta8mpBJba5LcP4aGnqQ0\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"s6Ata_OWIMOs-eUPvtProQQ\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
+      },
+      {
+        "rota": "58b8057f",
+        "tarih": "2027-01-29>2027-01-31",
+        "boyut": 1800847,
+        "veri": true,
+        "bolum_sayisi": 2,
+        "veri_basi": "[[null,null,0,\"t6Ata6zdOf6tr8oP75uGgQQ\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       }
     ]
@@ -483,6 +492,24 @@
   },
   "_google_bulunan": {
     "58b8057f": {
+      "ADB|SAW|2027-01-08|2027-01-10": {
+        "origin": "ADB",
+        "destination": "SAW",
+        "origin_airport": "ADB",
+        "destination_airport": "SAW",
+        "price": 2804.0,
+        "airline": "AJet",
+        "departure_at": "2027-01-08",
+        "return_at": "2027-01-10",
+        "transfers": 0,
+        "return_transfers": 0,
+        "duration_to": 80,
+        "kalkis_saati": "07:40",
+        "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMDgoAGoFEgNBREJyBRIDU0FXGhwSCjIwMjctMDEtMTAoAGoFEgNTQVdyBRIDQURCQgEBSAGYAQE=&hl=tr&curr=TRY&tfu=EgQIABABIgA",
+        "kaynak": "Google Flights",
+        "gorulme": "2026-12-24T22:45:30.498259+00:00",
+        "filtre_imza": ""
+      },
       "ADB|SAW|2027-03-12|2027-03-14": {
         "origin": "ADB",
         "destination": "SAW",
@@ -955,5 +982,5 @@
       }
     }
   },
-  "_google_son": "2026-12-24T22:00:31.463838+00:00"
+  "_google_son": "2026-12-24T22:45:30.498259+00:00"
 }
