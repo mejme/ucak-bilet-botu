@@ -127,7 +127,7 @@
           "kampanya": null
         },
         {
-          "fiyat": 5014.0,
+          "fiyat": 5016.0,
           "esik_altinda": false,
           "kalkis": "ADB",
           "varis": "GZT",
@@ -355,7 +355,7 @@
     "VF"
   ],
   "google": {
-    "zaman": "2026-12-24T17:25:00.122587+00:00",
+    "zaman": "2026-12-24T18:02:21.935059+00:00",
     "sorgu": 3,
     "basarili": 0,
     "bulunan": 0,
@@ -365,34 +365,34 @@
       {
         "rota": "58b8057f",
         "tarih": "2027-01-08>2027-01-10",
-        "boyut": 1801918,
+        "boyut": 1801869,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"blUta4-7B_nw2O8Pr5jtgQI\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"L14ta6vmFeKy3ugPoczI4Q8\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       },
       {
         "rota": "58b8057f",
         "tarih": "2027-01-15>2027-01-17",
-        "boyut": 1801880,
+        "boyut": 1801841,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"eFUta6HUKfnw2O8Pr5jtgQI\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"NV4ta4jVF4DFtvkP4omygQY\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       },
       {
         "rota": "58b8057f",
         "tarih": "2027-01-22>2027-01-24",
-        "boyut": 1802066,
+        "boyut": 1855218,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"fFUta5ThGqHj2O8PhfzryAQ\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"OF4ta_GCD8Os-eUPvtProQQ\"],[[18,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[[[[[\"2027-02-11\",\"2027-02-17\",null,null,null,null,null,null,null,nul",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       }
     ]
   },
   "yerel": {
-    "zaman": "2026-12-24T15:43:12.182122+00:00",
+    "zaman": "2026-12-24T17:47:14.344165+00:00",
     "bilgisayar": "MehmetMSI",
     "google": {
       "sorgu": 69,
@@ -408,7 +408,7 @@
       "son_hata": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
     }
   },
-  "guncelleme": "2026-12-24T17:24:58.192750+00:00",
+  "guncelleme": "2026-12-24T18:02:19.302802+00:00",
   "ozet": {
     "58b8057f": {
       "sorgu": 84,
@@ -416,7 +416,7 @@
     },
     "fdee3fa4": {
       "sorgu": 28,
-      "incelenen": 8722
+      "incelenen": 8693
     },
     "8d43b97a": {
       "sorgu": 420,
