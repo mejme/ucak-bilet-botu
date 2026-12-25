@@ -355,7 +355,7 @@
     "VF"
   ],
   "google": {
-    "zaman": "2026-12-25T03:24:25.219618+00:00",
+    "zaman": "2026-12-25T04:21:19.216074+00:00",
     "sorgu": 3,
     "basarili": 0,
     "bulunan": 0,
@@ -365,28 +365,28 @@
       {
         "rota": "58b8057f",
         "tarih": "2027-01-08>2027-01-10",
-        "boyut": 1802670,
+        "boyut": 1855367,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"8-Eta5TwON2mj8oPqPK82QY\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"Se8ta-vPNvr2-eUPk-a0sAI\"],[[18,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[[[[[\"2027-02-11\",\"2027-02-18\",null,null,null,null,null,null,null,nul",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       },
       {
         "rota": "58b8057f",
         "tarih": "2027-01-15>2027-01-17",
-        "boyut": 1364021,
-        "veri": false,
-        "baslik": "Google Uçuş Arama",
-        "durum_kodu": 200,
-        "hata": "BosSayfa: Google boş/eksik sayfa döndürdü"
+        "boyut": 1812834,
+        "veri": true,
+        "bolum_sayisi": 2,
+        "veri_basi": "[[null,null,0,\"Ue8ta4KABvr2-eUPk-a0sAI\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       },
       {
         "rota": "58b8057f",
         "tarih": "2027-01-22>2027-01-24",
-        "boyut": 1802825,
+        "boyut": 1812883,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"EeIta5fsHtjnr8oPjtrI2Qw\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"W-8ta-v7KKHj2O8PhfzryAQ\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       }
     ]
@@ -408,7 +408,7 @@
       "son_hata": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
     }
   },
-  "guncelleme": "2026-12-25T03:24:23.104634+00:00",
+  "guncelleme": "2026-12-25T04:21:17.154550+00:00",
   "ozet": {
     "58b8057f": {
       "sorgu": 84,
@@ -416,7 +416,7 @@
     },
     "fdee3fa4": {
       "sorgu": 28,
-      "incelenen": 8498
+      "incelenen": 8519
     },
     "8d43b97a": {
       "sorgu": 420,
