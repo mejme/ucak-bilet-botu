@@ -67,7 +67,7 @@
           "kampanya": null
         },
         {
-          "fiyat": 2904.0,
+          "fiyat": 2872.0,
           "esik_altinda": false,
           "kalkis": "ADB",
           "varis": "SAW",
@@ -352,44 +352,73 @@
   ],
   "kampanya": [],
   "google": {
-    "zaman": "2026-12-26T16:26:24.894735+00:00",
-    "sorgu": 3,
-    "basarili": 0,
+    "zaman": "2026-12-26T20:41:59.174304+00:00",
+    "sorgu": 6,
+    "basarili": 1,
     "bulunan": 0,
-    "hata": 3,
+    "hata": 5,
     "son_hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü",
     "tani": [
       {
         "rota": "58b8057f",
-        "tarih": "2027-02-12>2027-02-14",
-        "boyut": 1800836,
+        "tarih": "2027-01-08>2027-01-10",
+        "boyut": 1855582,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"suova-TUF8PWj8oPzvvo8Aw\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"oiYwa-eHCa6i5LcP1PzlkAw\"],[[18,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[[[[[\"2027-01-07\",\"2027-01-13\",null,null,null,null,null,null,null,nul",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       },
       {
         "rota": "58b8057f",
-        "tarih": "2027-02-19>2027-02-21",
-        "boyut": 1800586,
+        "tarih": "2027-01-15>2027-01-17",
+        "boyut": 1801974,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"tuova9WdB9jnr8oPjtrI2Qw\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"rCYwa6rMMorf5LcP2fyp2AQ\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       },
       {
         "rota": "58b8057f",
-        "tarih": "2027-02-26>2027-02-28",
-        "boyut": 1800736,
+        "tarih": "2027-01-22>2027-01-24",
+        "boyut": 1860225,
+        "veri": true,
+        "hata_durumu": true,
+        "bicim": 2,
+        "deneme": 5,
+        "toplam_ucus": 0,
+        "uygun_ucus": 0
+      },
+      {
+        "rota": "58b8057f",
+        "tarih": "2027-01-29>2027-01-31",
+        "boyut": 1801708,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"veova4LGKsOs-eUPvtProQQ\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"yCYwa8ahFu2m5LcPoPDNkAg\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
+      },
+      {
+        "rota": "58b8057f",
+        "tarih": "2027-02-05>2027-02-07",
+        "boyut": 1802203,
+        "veri": true,
+        "bolum_sayisi": 2,
+        "veri_basi": "[[null,null,0,\"zyYwa7a0Fdar5LcPhNf0-QE\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
+      },
+      {
+        "rota": "8d43b97a",
+        "tarih": "2027-11-12>2027-11-14",
+        "boyut": 1855636,
+        "veri": true,
+        "bolum_sayisi": 2,
+        "veri_basi": "[[null,null,0,\"1SYwa4PZNLOB6OEPs5q3kQo\"],[[18,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[[[[[\"2027-01-07\",\"2027-01-13\",null,null,null,null,null,null,null,nul",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       }
     ]
   },
   "yerel": {
-    "zaman": "2026-12-26T13:08:51.187831+00:00",
+    "zaman": "2026-12-26T20:28:23.417212+00:00",
     "bilgisayar": "MehmetMSI",
     "google": {
       "sorgu": 69,
@@ -405,7 +434,7 @@
       "son_hata": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
     }
   },
-  "guncelleme": "2026-12-26T16:26:22.846355+00:00",
+  "guncelleme": "2026-12-26T20:41:57.686930+00:00",
   "ozet": {
     "58b8057f": {
       "sorgu": 84,
@@ -413,11 +442,11 @@
     },
     "fdee3fa4": {
       "sorgu": 28,
-      "incelenen": 8002
+      "incelenen": 7758
     },
     "8d43b97a": {
       "sorgu": 420,
-      "incelenen": 173
+      "incelenen": 96
     }
   }
 }
