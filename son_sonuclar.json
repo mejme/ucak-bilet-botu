@@ -7,18 +7,78 @@
       "esik": 2000.0,
       "secenekler": [
         {
-          "fiyat": 3006.0,
+          "fiyat": 2805.0,
           "esik_altinda": false,
           "kalkis": "ADB",
           "varis": "SAW",
           "sehir": "İstanbul (Sabiha Gökçen)",
           "ulke": "Türkiye",
-          "gidis": "2027-01-29",
-          "donus": "2027-01-31",
-          "havayolu": "AJet",
+          "gidis": "2027-01-08",
+          "donus": "2027-01-10",
+          "havayolu": "Pegasus",
           "aktarma": 0,
           "kaynak": "Google Flights",
-          "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMjkoAGoFEgNBREJyBRIDU0FXGhwSCjIwMjctMDEtMzEoAGoFEgNTQVdyBRIDQURCQgEBSAGYAQE=&hl=tr&curr=TRY&tfu=EgQIABABIgA",
+          "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMDgoAGoFEgNBREJyBRIDU0FXGhwSCjIwMjctMDEtMTAoAGoFEgNTQVdyBRIDQURCQgEBSAGYAQE=&hl=tr&curr=TRY&tfu=EgQIABABIgA",
+          "kampanya": null
+        },
+        {
+          "fiyat": 2805.0,
+          "esik_altinda": false,
+          "kalkis": "ADB",
+          "varis": "SAW",
+          "sehir": "İstanbul (Sabiha Gökçen)",
+          "ulke": "Türkiye",
+          "gidis": "2027-01-15",
+          "donus": "2027-01-17",
+          "havayolu": "Pegasus",
+          "aktarma": 0,
+          "kaynak": "Google Flights",
+          "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMTUoAGoFEgNBREJyBRIDU0FXGhwSCjIwMjctMDEtMTcoAGoFEgNTQVdyBRIDQURCQgEBSAGYAQE=&hl=tr&curr=TRY&tfu=EgQIABABIgA",
+          "kampanya": null
+        },
+        {
+          "fiyat": 2805.0,
+          "esik_altinda": false,
+          "kalkis": "ADB",
+          "varis": "SAW",
+          "sehir": "İstanbul (Sabiha Gökçen)",
+          "ulke": "Türkiye",
+          "gidis": "2027-02-12",
+          "donus": "2027-02-14",
+          "havayolu": "Pegasus",
+          "aktarma": 0,
+          "kaynak": "Google Flights",
+          "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMTIoAGoFEgNBREJyBRIDU0FXGhwSCjIwMjctMDItMTQoAGoFEgNTQVdyBRIDQURCQgEBSAGYAQE=&hl=tr&curr=TRY&tfu=EgQIABABIgA",
+          "kampanya": null
+        },
+        {
+          "fiyat": 2805.0,
+          "esik_altinda": false,
+          "kalkis": "ADB",
+          "varis": "SAW",
+          "sehir": "İstanbul (Sabiha Gökçen)",
+          "ulke": "Türkiye",
+          "gidis": "2027-02-19",
+          "donus": "2027-02-21",
+          "havayolu": "Pegasus",
+          "aktarma": 0,
+          "kaynak": "Google Flights",
+          "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMTkoAGoFEgNBREJyBRIDU0FXGhwSCjIwMjctMDItMjEoAGoFEgNTQVdyBRIDQURCQgEBSAGYAQE=&hl=tr&curr=TRY&tfu=EgQIABABIgA",
+          "kampanya": null
+        },
+        {
+          "fiyat": 2904.0,
+          "esik_altinda": false,
+          "kalkis": "ADB",
+          "varis": "SAW",
+          "sehir": "İstanbul (Sabiha Gökçen)",
+          "ulke": "Türkiye",
+          "gidis": "2027-01-22",
+          "donus": "2027-01-24",
+          "havayolu": "Pegasus",
+          "aktarma": 0,
+          "kaynak": "Google Flights",
+          "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMjIoAGoFEgNBREJyBRIDU0FXGhwSCjIwMjctMDEtMjQoAGoFEgNTQVdyBRIDQURCQgEBSAGYAQE=&hl=tr&curr=TRY&tfu=EgQIABABIgA",
           "kampanya": null
         }
       ]
@@ -37,7 +97,22 @@
       "esik": 3000.0,
       "secenekler": [
         {
-          "fiyat": 4515.0,
+          "fiyat": 4455.0,
+          "esik_altinda": false,
+          "kalkis": "ADB",
+          "varis": "GZT",
+          "sehir": "Gaziantep",
+          "ulke": "Türkiye",
+          "gidis": "2027-09-17",
+          "donus": "2027-09-19",
+          "havayolu": "SunExpress",
+          "aktarma": 0,
+          "kaynak": "Google Flights",
+          "link": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjctMDktMTcoAEARSBRqBRIDQURCcgUSA0daVBogEgoyMDI3LTA5LTE5KABAFUgWagUSA0daVHIFEgNBREJCAQFIAZgBAQ==&hl=tr&curr=TRY&tfu=EgQIABABIgA",
+          "kampanya": null
+        },
+        {
+          "fiyat": 4506.0,
           "esik_altinda": false,
           "kalkis": "ADB",
           "varis": "GZT",
@@ -52,7 +127,22 @@
           "kampanya": null
         },
         {
-          "fiyat": 5268.0,
+          "fiyat": 5006.0,
+          "esik_altinda": false,
+          "kalkis": "ADB",
+          "varis": "GZT",
+          "sehir": "Gaziantep",
+          "ulke": "Türkiye",
+          "gidis": "2027-07-23",
+          "donus": "2027-07-25",
+          "havayolu": "SunExpress",
+          "aktarma": 0,
+          "kaynak": "Google Flights",
+          "link": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjctMDctMjMoAEARSBRqBRIDQURCcgUSA0daVBogEgoyMDI3LTA3LTI1KABAFUgWagUSA0daVHIFEgNBREJCAQFIAZgBAQ==&hl=tr&curr=TRY&tfu=EgQIABABIgA",
+          "kampanya": null
+        },
+        {
+          "fiyat": 5256.0,
           "esik_altinda": false,
           "kalkis": "ADB",
           "varis": "GZT",
@@ -67,7 +157,7 @@
           "kampanya": null
         },
         {
-          "fiyat": 5268.0,
+          "fiyat": 5256.0,
           "esik_altinda": false,
           "kalkis": "ADB",
           "varis": "GZT",
@@ -79,36 +169,6 @@
           "aktarma": 0,
           "kaynak": "Google Flights",
           "link": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjctMDctMDIoAEARSBRqBRIDQURCcgUSA0daVBogEgoyMDI3LTA3LTA0KABAFUgWagUSA0daVHIFEgNBREJCAQFIAZgBAQ==&hl=tr&curr=TRY&tfu=EgQIABABIgA",
-          "kampanya": null
-        },
-        {
-          "fiyat": 6021.0,
-          "esik_altinda": false,
-          "kalkis": "ADB",
-          "varis": "GZT",
-          "sehir": "Gaziantep",
-          "ulke": "Türkiye",
-          "gidis": "2027-06-25",
-          "donus": "2027-06-27",
-          "havayolu": "SunExpress",
-          "aktarma": 0,
-          "kaynak": "Google Flights",
-          "link": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjctMDYtMjUoAEARSBRqBRIDQURCcgUSA0daVBogEgoyMDI3LTA2LTI3KABAFUgWagUSA0daVHIFEgNBREJCAQFIAZgBAQ==&hl=tr&curr=TRY&tfu=EgQIABABIgA",
-          "kampanya": null
-        },
-        {
-          "fiyat": 6221.0,
-          "esik_altinda": false,
-          "kalkis": "ADB",
-          "varis": "GZT",
-          "sehir": "Gaziantep",
-          "ulke": "Türkiye",
-          "gidis": "2027-06-18",
-          "donus": "2027-06-20",
-          "havayolu": "SunExpress",
-          "aktarma": 0,
-          "kaynak": "Google Flights",
-          "link": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjctMDYtMTgoAEARSBRqBRIDQURCcgUSA0daVBogEgoyMDI3LTA2LTIwKABAFUgWagUSA0daVHIFEgNBREJCAQFIAZgBAQ==&hl=tr&curr=TRY&tfu=EgQIABABIgA",
           "kampanya": null
         }
       ]
@@ -292,7 +352,7 @@
   ],
   "kampanya": [],
   "google": {
-    "zaman": "2026-12-26T11:46:43.090842+00:00",
+    "zaman": "2026-12-26T13:11:13.090281+00:00",
     "sorgu": 3,
     "basarili": 0,
     "bulunan": 0,
@@ -302,34 +362,34 @@
       {
         "rota": "58b8057f",
         "tarih": "2027-01-08>2027-01-10",
-        "boyut": 1800822,
+        "boyut": 1801279,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"JKkva6njGvr2-eUPk-a0sAI\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"8rwva5aCOOX_8LAPuqDMEA\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       },
       {
         "rota": "58b8057f",
         "tarih": "2027-01-15>2027-01-17",
-        "boyut": 1812863,
+        "boyut": 1812581,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"K6kva-26DMOs-eUPvtProQQ\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"_bwva4mcK8ySjvAPps2WgQU\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       },
       {
         "rota": "58b8057f",
         "tarih": "2027-01-22>2027-01-24",
-        "boyut": 1800830,
+        "boyut": 1801202,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"Lqkva9eZEt2mj8oPqPK82QY\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"Br0va4O3DoDFtvkP4omygQY\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       }
     ]
   },
   "yerel": {
-    "zaman": "2026-12-25T14:27:12.893847+00:00",
+    "zaman": "2026-12-26T13:08:51.187831+00:00",
     "bilgisayar": "MehmetMSI",
     "google": {
       "sorgu": 69,
@@ -345,19 +405,19 @@
       "son_hata": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
     }
   },
-  "guncelleme": "2026-12-26T12:18:39.349869+00:00",
+  "guncelleme": "2026-12-26T13:11:10.882506+00:00",
   "ozet": {
     "58b8057f": {
       "sorgu": 84,
-      "incelenen": 890
+      "incelenen": 900
     },
     "fdee3fa4": {
       "sorgu": 28,
-      "incelenen": 8142
+      "incelenen": 8156
     },
     "8d43b97a": {
       "sorgu": 420,
-      "incelenen": 168
+      "incelenen": 208
     }
   }
 }
