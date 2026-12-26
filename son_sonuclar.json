@@ -19,7 +19,7 @@
           "aktarma": 0,
           "kaynak": "Google Flights",
           "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMjkoAGoFEgNBREJyBRIDU0FXGhwSCjIwMjctMDEtMzEoAGoFEgNTQVdyBRIDQURCQgEBSAGYAQE=&hl=tr&curr=TRY&tfu=EgQIABABIgA",
-          "kampanya": "AJet"
+          "kampanya": null
         }
       ]
     },
@@ -290,9 +290,7 @@
       "fiyat_doviz": null
     }
   ],
-  "kampanya": [
-    "VF"
-  ],
+  "kampanya": [],
   "google": {
     "zaman": "2026-12-26T11:46:43.090842+00:00",
     "sorgu": 3,
@@ -347,19 +345,19 @@
       "son_hata": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
     }
   },
-  "guncelleme": "2026-12-26T11:46:41.142042+00:00",
+  "guncelleme": "2026-12-26T12:18:39.349869+00:00",
   "ozet": {
     "58b8057f": {
       "sorgu": 84,
-      "incelenen": 904
+      "incelenen": 890
     },
     "fdee3fa4": {
       "sorgu": 28,
-      "incelenen": 8128
+      "incelenen": 8142
     },
     "8d43b97a": {
       "sorgu": 420,
-      "incelenen": 196
+      "incelenen": 168
     }
   }
 }
