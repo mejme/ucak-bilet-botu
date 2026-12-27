@@ -148,12 +148,12 @@
           "varis": "GZT",
           "sehir": "Gaziantep",
           "ulke": "Türkiye",
-          "gidis": "2027-07-09",
-          "donus": "2027-07-11",
+          "gidis": "2027-07-02",
+          "donus": "2027-07-04",
           "havayolu": "SunExpress",
           "aktarma": 0,
           "kaynak": "Google Flights",
-          "link": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjctMDctMDkoAEARSBRqBRIDQURCcgUSA0daVBogEgoyMDI3LTA3LTExKABAFUgWagUSA0daVHIFEgNBREJCAQFIAZgBAQ==&hl=tr&curr=TRY&tfu=EgQIABABIgA",
+          "link": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjctMDctMDIoAEARSBRqBRIDQURCcgUSA0daVBogEgoyMDI3LTA3LTA0KABAFUgWagUSA0daVHIFEgNBREJCAQFIAZgBAQ==&hl=tr&curr=TRY&tfu=EgQIABABIgA",
           "kampanya": null
         },
         {
@@ -163,12 +163,12 @@
           "varis": "GZT",
           "sehir": "Gaziantep",
           "ulke": "Türkiye",
-          "gidis": "2027-07-02",
-          "donus": "2027-07-04",
+          "gidis": "2027-07-09",
+          "donus": "2027-07-11",
           "havayolu": "SunExpress",
           "aktarma": 0,
           "kaynak": "Google Flights",
-          "link": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjctMDctMDIoAEARSBRqBRIDQURCcgUSA0daVBogEgoyMDI3LTA3LTA0KABAFUgWagUSA0daVHIFEgNBREJCAQFIAZgBAQ==&hl=tr&curr=TRY&tfu=EgQIABABIgA",
+          "link": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjctMDctMDkoAEARSBRqBRIDQURCcgUSA0daVBogEgoyMDI3LTA3LTExKABAFUgWagUSA0daVHIFEgNBREJCAQFIAZgBAQ==&hl=tr&curr=TRY&tfu=EgQIABABIgA",
           "kampanya": null
         }
       ]
@@ -352,113 +352,120 @@
   ],
   "kampanya": [],
   "google": {
-    "zaman": "2026-12-27T00:08:21.203148+00:00",
+    "zaman": "2026-12-27T05:34:24.579458+00:00",
     "sorgu": 10,
-    "basarili": 5,
-    "bulunan": 1,
-    "hata": 5,
-    "son_hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü",
+    "basarili": 9,
+    "bulunan": 0,
+    "hata": 1,
+    "son_hata": "BosSayfa: Google boş/eksik sayfa döndürdü",
     "tani": [
       {
         "rota": "58b8057f",
-        "tarih": "2027-02-12>2027-02-14",
-        "boyut": 2323601,
-        "veri": true,
-        "b2": 4,
-        "b3": 10,
-        "bicim": 3,
-        "deneme": 5,
-        "toplam_ucus": 14,
-        "uygun_ucus": 14
-      },
-      {
-        "rota": "58b8057f",
-        "tarih": "2027-02-19>2027-02-21",
-        "boyut": 1800521,
-        "veri": true,
-        "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"B1cwa4OeG_r2-eUPk-a0sAI\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
-        "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
-      },
-      {
-        "rota": "58b8057f",
-        "tarih": "2027-02-26>2027-02-28",
-        "boyut": 1802204,
-        "veri": true,
-        "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"D1cwa6CnEaHj2O8PhfzryAQ\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
-        "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
-      },
-      {
-        "rota": "58b8057f",
-        "tarih": "2027-03-05>2027-03-07",
-        "boyut": 1849182,
+        "tarih": "2027-01-08>2027-01-10",
+        "boyut": 1851132,
         "veri": true,
         "hata_durumu": true,
         "bicim": 4,
-        "deneme": 7,
-        "toplam_ucus": 0,
-        "uygun_ucus": 0
-      },
-      {
-        "rota": "58b8057f",
-        "tarih": "2027-03-12>2027-03-14",
-        "boyut": 1848091,
-        "veri": true,
-        "hata_durumu": true,
-        "bicim": 2,
         "deneme": 8,
         "toplam_ucus": 0,
         "uygun_ucus": 0
       },
       {
-        "rota": "8d43b97a",
-        "tarih": "2027-12-17>2027-12-19",
-        "boyut": 1849202,
+        "rota": "58b8057f",
+        "tarih": "2027-01-15>2027-01-17",
+        "boyut": 1850720,
         "veri": true,
         "hata_durumu": true,
         "bicim": 1,
-        "deneme": 5,
+        "deneme": 4,
+        "toplam_ucus": 0,
+        "uygun_ucus": 0
+      },
+      {
+        "rota": "58b8057f",
+        "tarih": "2027-01-22>2027-01-24",
+        "boyut": 83815,
+        "veri": false,
+        "baslik": "Verifying...",
+        "durum_kodu": 200,
+        "hata": "BosSayfa: Google boş/eksik sayfa döndürdü"
+      },
+      {
+        "rota": "58b8057f",
+        "tarih": "2027-01-29>2027-01-31",
+        "boyut": 1862098,
+        "veri": true,
+        "hata_durumu": true,
+        "bicim": 4,
+        "deneme": 6,
+        "toplam_ucus": 0,
+        "uygun_ucus": 0
+      },
+      {
+        "rota": "58b8057f",
+        "tarih": "2027-02-05>2027-02-07",
+        "boyut": 1850435,
+        "veri": true,
+        "hata_durumu": true,
+        "bicim": 0,
+        "deneme": 2,
         "toplam_ucus": 0,
         "uygun_ucus": 0
       },
       {
         "rota": "8d43b97a",
-        "tarih": "2027-12-24>2027-12-26",
-        "boyut": 1849417,
+        "tarih": "2028-01-21>2028-01-23",
+        "boyut": 1851007,
         "veri": true,
         "hata_durumu": true,
-        "bicim": 1,
-        "deneme": 3,
+        "bicim": 0,
+        "deneme": 1,
         "toplam_ucus": 0,
         "uygun_ucus": 0
       },
       {
         "rota": "8d43b97a",
-        "tarih": "2027-12-31>2028-01-02",
-        "boyut": 1801208,
+        "tarih": "2028-01-28>2028-01-30",
+        "boyut": 1850640,
         "veri": true,
-        "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"Rlcwa66pCKHj2O8PhfzryAQ\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
-        "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
+        "hata_durumu": true,
+        "bicim": 0,
+        "deneme": 1,
+        "toplam_ucus": 0,
+        "uygun_ucus": 0
       },
       {
         "rota": "8d43b97a",
-        "tarih": "2028-01-07>2028-01-09",
-        "boyut": 1830787,
+        "tarih": "2028-02-04>2028-02-06",
+        "boyut": 1850716,
         "veri": true,
-        "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"TVcwa5L4OPnw2O8Pr5jtgQI\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
-        "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
+        "hata_durumu": true,
+        "bicim": 0,
+        "deneme": 2,
+        "toplam_ucus": 0,
+        "uygun_ucus": 0
       },
       {
         "rota": "8d43b97a",
-        "tarih": "2028-01-14>2028-01-16",
-        "boyut": 1812481,
+        "tarih": "2028-02-11>2028-02-13",
+        "boyut": 1851239,
         "veri": true,
-        "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"W1cwa-LZJvr2-eUPk-a0sAI\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
-        "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
+        "hata_durumu": true,
+        "bicim": 2,
+        "deneme": 4,
+        "toplam_ucus": 0,
+        "uygun_ucus": 0
+      },
+      {
+        "rota": "8d43b97a",
+        "tarih": "2028-02-18>2028-02-20",
+        "boyut": 1850234,
+        "veri": true,
+        "hata_durumu": true,
+        "bicim": 2,
+        "deneme": 1,
+        "toplam_ucus": 0,
+        "uygun_ucus": 0
       }
     ]
   },
@@ -479,19 +486,19 @@
       "son_hata": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
     }
   },
-  "guncelleme": "2026-12-27T00:08:19.004856+00:00",
+  "guncelleme": "2026-12-27T05:34:22.565341+00:00",
   "ozet": {
     "58b8057f": {
       "sorgu": 84,
-      "incelenen": 880
+      "incelenen": 879
     },
     "fdee3fa4": {
       "sorgu": 28,
-      "incelenen": 7672
+      "incelenen": 7566
     },
     "8d43b97a": {
       "sorgu": 420,
-      "incelenen": 96
+      "incelenen": 89
     }
   }
 }
