@@ -7,6 +7,21 @@
       "esik": 2000.0,
       "secenekler": [
         {
+          "fiyat": 2745.0,
+          "esik_altinda": false,
+          "kalkis": "ADB",
+          "varis": "SAW",
+          "sehir": "İstanbul Havalimanı",
+          "ulke": "Türkiye",
+          "gidis": "2027-02-26",
+          "donus": "2027-02-28",
+          "havayolu": "VF",
+          "aktarma": 0,
+          "kaynak": "Aviasales (de)",
+          "link": "https://www.aviasales.com/search/ADB2602SAW28021?t=VF18036525001803657300000080ADBSAW18038181001803822600000075SAWADB_1b10f57fc047b02fd753d6275c1f0d5f_4442&search_date=01012027&expected_price_uuid=01a2d2aa-020d-8030-a959-4ac443d985c7&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH1%7CR0%7CTBC1&itinerary_key=hPt8M4wdM7rYQYsAjL9moA&origin_airports=0,1&destination_airports=0,1&expected_price_source=share&expected_price_currency=try&expected_price=2745",
+          "kampanya": null
+        },
+        {
           "fiyat": 2802.0,
           "esik_altinda": false,
           "kalkis": "ADB",
@@ -34,21 +49,6 @@
           "aktarma": 0,
           "kaynak": "Google Flights",
           "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMDgoAGoFEgNBREJyBRIDU0FXGhwSCjIwMjctMDEtMTAoAGoFEgNTQVdyBRIDQURCQgEBSAGYAQE=&hl=tr&curr=TRY&tfu=EgQIABABIgA",
-          "kampanya": null
-        },
-        {
-          "fiyat": 2804.0,
-          "esik_altinda": false,
-          "kalkis": "ADB",
-          "varis": "SAW",
-          "sehir": "İstanbul (Sabiha Gökçen)",
-          "ulke": "Türkiye",
-          "gidis": "2027-02-26",
-          "donus": "2027-02-28",
-          "havayolu": "AJet",
-          "aktarma": 0,
-          "kaynak": "Google Flights",
-          "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjYoAGoFEgNBREJyBRIDU0FXGhwSCjIwMjctMDItMjgoAGoFEgNTQVdyBRIDQURCQgEBSAGYAQE=&hl=tr&curr=TRY&tfu=EgQIABABIgA",
           "kampanya": null
         },
         {
@@ -100,7 +100,7 @@
           "donus": "2027-01-06",
           "havayolu": "PC",
           "aktarma": 0,
-          "kaynak": "Aviasales (az)",
+          "kaynak": "Aviasales (ru)",
           "link": "https://www.aviasales.com/search/ADB0301SKP06011?t=VF17989941001798991400000075ADBSKP17992473001799316900001040SKPSAWADB_605f60b4b2df1fe1b2cef94c11f2270a_10945&search_date=27122026&expected_price_uuid=01a2b6dd-55ac-8030-6de6-8c7d44b9c596&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jv_FKlGN_EC0waFEmCxZgg&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=6906",
           "kampanya": null
         },
@@ -115,7 +115,7 @@
           "donus": "2027-01-05",
           "havayolu": "VF",
           "aktarma": 1,
-          "kaynak": "Aviasales (az)",
+          "kaynak": "Aviasales (ru)",
           "link": "https://www.aviasales.com/search/ADB0201TIA05011?t=VF17989308001798998600001250ADBSAWTIA17991558001799185800000380TIASAWADB_95e73e4829e0ed2a486ad33729666d1c_14753&search_date=29122026&expected_price_uuid=01a2bf3d-8ac1-8031-26a8-d574996f8008&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR1%7CTBC0&itinerary_key=AMJlDbabCljNR1FWiztd3A&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=9302",
           "kampanya": null
         },
@@ -130,7 +130,7 @@
           "donus": "2027-01-04",
           "havayolu": "PC",
           "aktarma": 0,
-          "kaynak": "Aviasales (az)",
+          "kaynak": "Aviasales (ru)",
           "link": "https://www.aviasales.com/search/ADB0201CAI04011?t=NP17988513001798854600000115ADBSPX17990643001799106000000635CAISAWADB_0a281587b467deecaf347dbb339f3c31_19461&search_date=31122026&expected_price_uuid=01a2cc6e-dfa7-8031-2303-9b27852b5a10&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0TTPa6aSkrhUnAbP2mRvZg&origin_airports=0&destination_airports=1&expected_price_source=share&expected_price_currency=try&expected_price=12026",
           "kampanya": null
         }
@@ -221,7 +221,7 @@
     }
   ],
   "hatalar": [
-    "Yerel Google taraması 31 saattir yapılmadı (bilgisayar kapalı olabilir). Bu sürede sadece Aviasales'e bakılıyor."
+    "Yerel Google taraması 37 saattir yapılmadı (bilgisayar kapalı olabilir). Bu sürede sadece Aviasales'e bakılıyor."
   ],
   "surum": 8,
   "radar": [
@@ -428,42 +428,69 @@
       "fiyat_doviz": null
     }
   ],
-  "kampanya": [
-    "TK"
-  ],
+  "kampanya": [],
   "google": {
-    "zaman": "2027-01-01T17:01:38.526238+00:00",
-    "sorgu": 3,
-    "basarili": 0,
+    "zaman": "2027-01-01T22:40:25.356269+00:00",
+    "sorgu": 6,
+    "basarili": 1,
     "bulunan": 0,
-    "hata": 3,
+    "hata": 5,
     "son_hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü",
     "tani": [
       {
         "rota": "58b8057f",
         "tarih": "2027-02-12>2027-02-14",
-        "boyut": 1813001,
+        "boyut": 1801627,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"99s3a721Idjnr8oPjtrI2Qw\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"Wis4a7OWPIL-5LcPjZXhgQ8\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       },
       {
         "rota": "58b8057f",
         "tarih": "2027-02-19>2027-02-21",
-        "boyut": 1801927,
+        "boyut": 1801879,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"-ts3a9rJNNjnr8oPjtrI2Qw\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"Zys4a8qBL6Wz5LcP3P6UyQU\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       },
       {
         "rota": "58b8057f",
         "tarih": "2027-02-26>2027-02-28",
-        "boyut": 1801898,
+        "boyut": 1852265,
+        "veri": true,
+        "hata_durumu": true,
+        "bicim": 3,
+        "deneme": 4,
+        "toplam_ucus": 0,
+        "uygun_ucus": 0
+      },
+      {
+        "rota": "58b8057f",
+        "tarih": "2027-03-05>2027-03-07",
+        "boyut": 1801866,
         "veri": true,
         "bolum_sayisi": 2,
-        "veri_basi": "[[null,null,0,\"CNw3a_DhNJ2_r8oPmtWb2Ak\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "veri_basi": "[[null,null,0,\"eCs4a_ueKNar5LcPhNf0-QE\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
+      },
+      {
+        "rota": "58b8057f",
+        "tarih": "2027-03-12>2027-03-14",
+        "boyut": 1801525,
+        "veri": true,
+        "bolum_sayisi": 2,
+        "veri_basi": "[[null,null,0,\"gis4a-XSKYPY5LcP7ZiWcA\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
+        "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
+      },
+      {
+        "rota": "8d43b97a",
+        "tarih": "2027-04-30>2027-05-02",
+        "boyut": 1802400,
+        "veri": true,
+        "bolum_sayisi": 2,
+        "veri_basi": "[[null,null,0,\"iSs4a5W1H62H5LcP_fzhyQI\"],[[8,null,null,null,null,null,null,null,[null,null,null,null,null,null,null,[8,9,10,11,12]]]]]",
         "hata": "KesfetSayfasi: Google aramayı yok sayıp keşfet sayfası döndürdü"
       }
     ]
@@ -485,15 +512,15 @@
       "son_hata": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
     }
   },
-  "guncelleme": "2027-01-01T17:01:36.130501+00:00",
+  "guncelleme": "2027-01-01T22:40:23.870016+00:00",
   "ozet": {
     "58b8057f": {
       "sorgu": 84,
-      "incelenen": 722
+      "incelenen": 812
     },
     "fdee3fa4": {
       "sorgu": 14,
-      "incelenen": 5718
+      "incelenen": 5511
     },
     "8d43b97a": {
       "sorgu": 420,
